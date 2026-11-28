@@ -2,7 +2,7 @@
 // NE PAS EDITER A LA MAIN. Genere par tools/build-i18n.js a partir de :
 //   i18n-common.js, i18n-home.js, i18n-blog.js, i18n-legal.js, i18n-product.js (traductions) + i18n-core.js (moteur, copie verbatim)
 // Regenerer : node tools/build-i18n.js — puis committer i18n.js.
-// Genere le 2026-11-28 — 5 langues x 1546 cles (fr).
+// Genere le 2026-11-28 — 5 langues x 1547 cles (fr).
 
 const TRANSLATIONS = {
   "fr": {
@@ -52,6 +52,7 @@ const TRANSLATIONS = {
     "cookie_more": "En savoir plus",
     "cookie_refuse": "Tout refuser",
     "cookie_accept": "Tout accepter",
+    "home_cat_8": "✦ Lingettes Intimes",
     "home_prod_42": "25 lingettes hydratantes avec lubrifiant et huiles – EasyGlide",
     "home_prod_41": "Gel Orgasmique Stimulant Féminin Bio au Calendula",
     "home_prod_40": "Gel Lubrifiant Anal Bio – Glisse Longue Durée",
@@ -1600,6 +1601,7 @@ const TRANSLATIONS = {
     "cookie_more": "Mehr erfahren",
     "cookie_refuse": "Alle ablehnen",
     "cookie_accept": "Alle akzeptieren",
+    "home_cat_8": "✦ Intimtücher",
     "home_prod_42": "25 Feuchtigkeitstücher mit Gleitmittel und Ölen – EasyGlide",
     "home_prod_41": "Bio-Orgasmus-Stimulationsgel für Frauen mit Calendula",
     "home_prod_40": "Bio-Analgleitgel – Langanhaltendes Gleiten",
@@ -3267,6 +3269,7 @@ const TRANSLATIONS = {
     "cookie_more": "Saber más",
     "cookie_refuse": "Rechazar todo",
     "cookie_accept": "Aceptar todo",
+    "home_cat_8": "✦ Toallitas Íntimas",
     "home_prod_42": "25 toallitas hidratantes con lubricante y aceites – EasyGlide",
     "home_prod_41": "Gel Orgásmico Estimulante Femenino Bio con Caléndula",
     "home_prod_40": "Gel Lubricante Anal Bio – Deslizamiento de Larga Duración",
@@ -4934,6 +4937,7 @@ const TRANSLATIONS = {
     "cookie_more": "Scopri di più",
     "cookie_refuse": "Rifiuta tutto",
     "cookie_accept": "Accetta tutto",
+    "home_cat_8": "✦ Salviette Intime",
     "home_prod_42": "25 salviette idratanti con lubrificante e oli – EasyGlide",
     "home_prod_41": "Gel Orgasmico Stimolante Femminile Bio alla Calendula",
     "home_prod_40": "Gel Lubrificante Anale Bio – Scorrevolezza a Lunga Durata",
@@ -6601,6 +6605,7 @@ const TRANSLATIONS = {
     "cookie_more": "Saber mais",
     "cookie_refuse": "Recusar tudo",
     "cookie_accept": "Aceitar tudo",
+    "home_cat_8": "✦ Toalhitas Íntimas",
     "home_prod_42": "25 toalhitas hidratantes com lubrificante e óleos – EasyGlide",
     "home_prod_41": "Gel Orgásmico Estimulante Feminino Bio com Calêndula",
     "home_prod_40": "Gel Lubrificante Anal Bio – Deslize de Longa Duração",
