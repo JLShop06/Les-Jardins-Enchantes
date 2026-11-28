@@ -2,7 +2,7 @@
 // NE PAS EDITER A LA MAIN. Genere par tools/build-i18n.js a partir de :
 //   i18n-common.js, i18n-home.js, i18n-blog.js, i18n-legal.js, i18n-product.js (traductions) + i18n-core.js (moteur, copie verbatim)
 // Regenerer : node tools/build-i18n.js — puis committer i18n.js.
-// Genere le 2026-11-28 — 5 langues x 1547 cles (fr).
+// Genere le 2026-11-28 — 5 langues x 1551 cles (fr).
 
 const TRANSLATIONS = {
   "fr": {
@@ -15,6 +15,7 @@ const TRANSLATIONS = {
     "menu_tous": "TOUS",
     "menu_gels_bio": "GELS LUBRIFIANTS BIO",
     "menu_huiles_massage": "HUILES DE MASSAGE BIO",
+    "menu_lingettes": "LINGETTES INTIMES",
     "menu_modes": "MODES",
     "menu_gels": "GELS LUBRIFIANTS",
     "menu_sextoys": "SEXTOYS",
@@ -52,6 +53,9 @@ const TRANSLATIONS = {
     "cookie_more": "En savoir plus",
     "cookie_refuse": "Tout refuser",
     "cookie_accept": "Tout accepter",
+    "home_wipe_p1": "Prêtes à l'emploi, nos lingettes intimes EasyGlide associent lubrifiant et huiles végétales d'amande douce, de coco et de chanvre pour une sensation immédiate de douceur et d'hydratation avant les rapports.",
+    "home_wipe_p2": "Sachet refermable de 25 lingettes, format discret à glisser dans un sac, à la maison comme en déplacement. Formule aux huiles végétales : compatibilité avec les préservatifs en latex non garantie.",
+    "home_wipe_cta": "Découvrir les lingettes EasyGlide",
     "home_cat_8": "✦ Lingettes Intimes",
     "home_prod_42": "25 lingettes hydratantes avec lubrifiant et huiles – EasyGlide",
     "home_prod_41": "Gel Orgasmique Stimulant Féminin Bio au Calendula",
@@ -1564,6 +1568,7 @@ const TRANSLATIONS = {
     "menu_tous": "ALLE",
     "menu_gels_bio": "BIO-GLEITGELE",
     "menu_huiles_massage": "BIO-MASSAGEÖLE",
+    "menu_lingettes": "INTIMTÜCHER",
     "menu_modes": "MODE",
     "menu_gels": "GLEITGELE",
     "menu_sextoys": "SEXSPIELZEUG",
@@ -1601,6 +1606,9 @@ const TRANSLATIONS = {
     "cookie_more": "Mehr erfahren",
     "cookie_refuse": "Alle ablehnen",
     "cookie_accept": "Alle akzeptieren",
+    "home_wipe_p1": "Unsere gebrauchsfertigen EasyGlide Intimtücher vereinen Gleitmittel und pflanzliche Öle aus Süßmandel, Kokos und Hanf für ein sofortiges Gefühl von Sanftheit und Feuchtigkeit vor dem Sex.",
+    "home_wipe_p2": "Wiederverschließbare Packung mit 25 Tüchern, diskretes Format für die Tasche, zu Hause wie unterwegs. Formel mit pflanzlichen Ölen: Verträglichkeit mit Latexkondomen nicht garantiert.",
+    "home_wipe_cta": "EasyGlide Tücher entdecken",
     "home_cat_8": "✦ Intimtücher",
     "home_prod_42": "25 Feuchtigkeitstücher mit Gleitmittel und Ölen – EasyGlide",
     "home_prod_41": "Bio-Orgasmus-Stimulationsgel für Frauen mit Calendula",
@@ -3232,6 +3240,7 @@ const TRANSLATIONS = {
     "menu_tous": "TODOS",
     "menu_gels_bio": "GELES LUBRICANTES BIO",
     "menu_huiles_massage": "ACEITES DE MASAJE BIO",
+    "menu_lingettes": "TOALLITAS ÍNTIMAS",
     "menu_modes": "MODA",
     "menu_gels": "GELES LUBRICANTES",
     "menu_sextoys": "JUGUETES SEXUALES",
@@ -3269,6 +3278,9 @@ const TRANSLATIONS = {
     "cookie_more": "Saber más",
     "cookie_refuse": "Rechazar todo",
     "cookie_accept": "Aceptar todo",
+    "home_wipe_p1": "Listas para usar, nuestras toallitas íntimas EasyGlide combinan lubricante y aceites vegetales de almendra dulce, coco y cáñamo para una sensación inmediata de suavidad e hidratación antes de las relaciones.",
+    "home_wipe_p2": "Bolsa resellable de 25 toallitas, formato discreto para llevar en el bolso, en casa o de viaje. Fórmula con aceites vegetales: compatibilidad con los preservativos de látex no garantizada.",
+    "home_wipe_cta": "Descubrir las toallitas EasyGlide",
     "home_cat_8": "✦ Toallitas Íntimas",
     "home_prod_42": "25 toallitas hidratantes con lubricante y aceites – EasyGlide",
     "home_prod_41": "Gel Orgásmico Estimulante Femenino Bio con Caléndula",
@@ -4900,6 +4912,7 @@ const TRANSLATIONS = {
     "menu_tous": "TUTTI",
     "menu_gels_bio": "GEL LUBRIFICANTI BIO",
     "menu_huiles_massage": "OLI DA MASSAGGIO BIO",
+    "menu_lingettes": "SALVIETTE INTIME",
     "menu_modes": "MODA",
     "menu_gels": "GEL LUBRIFICANTI",
     "menu_sextoys": "GIOCATTOLI EROTICI",
@@ -4937,6 +4950,9 @@ const TRANSLATIONS = {
     "cookie_more": "Scopri di più",
     "cookie_refuse": "Rifiuta tutto",
     "cookie_accept": "Accetta tutto",
+    "home_wipe_p1": "Pronte all'uso, le nostre salviette intime EasyGlide uniscono lubrificante e oli vegetali di mandorla dolce, cocco e canapa per una sensazione immediata di morbidezza e idratazione prima dei rapporti.",
+    "home_wipe_p2": "Confezione richiudibile da 25 salviette, formato discreto da portare in borsa, a casa come in viaggio. Formula con oli vegetali: compatibilità con i preservativi in lattice non garantita.",
+    "home_wipe_cta": "Scopri le salviette EasyGlide",
     "home_cat_8": "✦ Salviette Intime",
     "home_prod_42": "25 salviette idratanti con lubrificante e oli – EasyGlide",
     "home_prod_41": "Gel Orgasmico Stimolante Femminile Bio alla Calendula",
@@ -6568,6 +6584,7 @@ const TRANSLATIONS = {
     "menu_tous": "TODOS",
     "menu_gels_bio": "GÉIS LUBRIFICANTES BIO",
     "menu_huiles_massage": "ÓLEOS DE MASSAGEM BIO",
+    "menu_lingettes": "TOALHITAS ÍNTIMAS",
     "menu_modes": "MODA",
     "menu_gels": "GÉIS LUBRIFICANTES",
     "menu_sextoys": "BRINQUEDOS SEXUAIS",
@@ -6605,6 +6622,9 @@ const TRANSLATIONS = {
     "cookie_more": "Saber mais",
     "cookie_refuse": "Recusar tudo",
     "cookie_accept": "Aceitar tudo",
+    "home_wipe_p1": "Prontas a usar, as nossas toalhitas íntimas EasyGlide combinam lubrificante e óleos vegetais de amêndoa doce, coco e cânhamo para uma sensação imediata de suavidade e hidratação antes das relações.",
+    "home_wipe_p2": "Embalagem refechável com 25 toalhitas, formato discreto para levar na mala, em casa ou em viagem. Fórmula com óleos vegetais: compatibilidade com preservativos de látex não garantida.",
+    "home_wipe_cta": "Descobrir as toalhitas EasyGlide",
     "home_cat_8": "✦ Toalhitas Íntimas",
     "home_prod_42": "25 toalhitas hidratantes com lubrificante e óleos – EasyGlide",
     "home_prod_41": "Gel Orgásmico Estimulante Feminino Bio com Calêndula",
