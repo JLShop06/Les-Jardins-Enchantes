@@ -42,10 +42,15 @@ const cheerio = require("cheerio");
 
 const ROOT = path.join(__dirname, "..");
 const BASE = "https://les-jardins-enchantes.com";
-const LANGS = ["pt", "it", "es", "de"];
+const LANGS = ["pt", "it", "es", "de", "en"];
 const ALL_LANGS = ["fr", ...LANGS];
-const OG_LOCALE = { fr: "fr_FR", pt: "pt_PT", it: "it_IT", es: "es_ES", de: "de_DE" };
+const OG_LOCALE = { fr: "fr_FR", pt: "pt_PT", it: "it_IT", es: "es_ES", de: "de_DE", en: "en_GB" };
 const CHECK_ONLY = process.argv.includes("--check");
+/* --only=en (ou --only=en,de) : ne regenere que ces langues. Les autres dossiers
+   restent intacts (utile quand des corrections ont ete faites a la main dans
+   des pages deja generees), mais comptent toujours pour hreflang et sitemap. */
+const ONLY_ARG = (process.argv.find((a) => a.startsWith("--only=")) || "").slice(7);
+const ONLY = ONLY_ARG ? ONLY_ARG.split(",") : null;
 
 /* Pages jamais traduites ni indexees (techniques, verification, interne). */
 const EXCLUDE = new Set([
@@ -171,6 +176,35 @@ function applyDict($, dict, frDict) {
     if (val == null || val === "") return;
     if (typeof val === "string" && /<[a-z][\s\S]*>/i.test(val)) $el.html(val);
     else $el.text(val);
+  });
+}
+
+/* Blocs ecrits en dur en francais (sans cle data-i18n) : traduction optionnelle
+   par langue via tools/phrases-<lang>.json (cle = contenu HTML exact du bloc
+   francais, ou "@alt:<texte>" pour un attribut alt). Les pages sources ne sont
+   jamais modifiees : la traduction ne s'applique qu'a la page generee. */
+const PHRASES = {};
+function loadPhrases(lang) {
+  if (PHRASES[lang] !== undefined) return PHRASES[lang];
+  const p = path.join(__dirname, `phrases-${lang}.json`);
+  PHRASES[lang] = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : null;
+  return PHRASES[lang];
+}
+
+function applyPhrases($, lang) {
+  const map = loadPhrases(lang);
+  if (!map) return;
+  $("body *").each((i, el) => {
+    const $el = $(el);
+    if (el.name === "script" || el.name === "style") return;
+    if (el.name === "img") {
+      const alt = $el.attr("alt");
+      if (alt && map["@alt:" + alt] != null) $el.attr("alt", map["@alt:" + alt]);
+      return;
+    }
+    if ($el.attr("data-i18n") != null || $el.closest("[data-i18n]").length) return;
+    const h = ($el.html() || "").trim();
+    if (h && map[h] != null && h !== "_readme") $el.html(map[h]);
   });
 }
 
@@ -333,6 +367,7 @@ function buildPage(srcHtml, file, lang, T, overrides, availableLangs, generatedF
 
   $("html").attr("lang", lang);
   applyDict($, dict, T.fr);
+  applyPhrases($, lang);
 
   const title = deriveTitle($, file, lang, overrides);
   const description = deriveDescription($, file, lang, overrides);
@@ -472,6 +507,7 @@ function main() {
       report.skipped.push(file);
     }
     for (const lang of langs) {
+      if (ONLY && !ONLY.includes(lang)) continue;
       const { html: out, title, description } = buildPage(
         html, file, lang, T, overrides, avail, generatedByLang[lang]
       );
@@ -528,4 +564,6 @@ function main() {
   console.log("");
 }
 
-main();
+if (require.main === module) main();
+
+module.exports = { buildPage, loadTranslations, loadMetaOverrides, urlFor, LANGS };

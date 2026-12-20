@@ -425,3 +425,18 @@ Vercel sert les `.js` avec `max-age=86400`. Les pages appellent `cart.js` avec u
 - `node tools/build-i18n.js` : le fallback `i18n.js` n'a pas les clés `home_bio_*` / `home_oil_*` (impossible à régénérer depuis github.dev, le fichier fait 890 Ko).
 - Sur `/de/ /es/ /it/ /pt/`, `coffret-bien-etre-intime-bio`, `gel_lubrifiant_bio_neutre_sans_parfum`, `contact`, `faq` et `livraison` pointent encore vers le français : ces pages n'existent pas traduites, il faut d'abord les créer.
 - Reformuler dans la FAQ de l'accueil les deux phrases génériques sur les lubrifiants à base d'eau « compatibles préservatifs », placées juste sous une question sur les gels bio maison — un lecteur ou une IA peut faire le raccourci.
+
+🇬🇧 Chantier n°30 (20/12/2026) — ajout de l'anglais (/en/)
+Ce qui a été fait
+
+Le français reste la langue par défaut (racine du site, x-default). Les langues existantes (pt, it, es, de) sont conservées et n'ont pas été régénérées : seules leurs balises hreflang, leur sélecteur de langue (bouton EN) et le numéro de cache de cart.js ont été modifiés.
+
+i18n : clé `en` ajoutée dans les 5 fichiers de section (common 47, home 76, blog 680, legal 239, product 662 clés), i18n.js régénéré (6 langues). Prix au format anglais (€6.90), contenu traduit fidèlement, aucun texte français modifié.
+Pages : 65 pages sous /en/ — 56 générées par `node tools/build-static-i18n.js --only=en`, 9 écrites à la main comme pour les autres langues (5 huiles de massage + 4 guides gel lubrifiant), jamais écrasées par le build.
+tools/phrases-en.json : traduction des blocs écrits en dur en français sans clé data-i18n (cartes blog, ingrédients des gels bio, encarts Orgie…), appliquée uniquement aux pages /en/ générées. Les pages sources FR ne sont pas touchées.
+tools/build-static-i18n.js : langue `en` (og:locale en_GB), option `--only=en` pour ne régénérer qu'une langue (le build complet écrasait des corrections faites à la main dans /de/ /es/ /it/ /pt/, ex. bloc entreprise/téléphone des CGV), export des fonctions pour les scripts.
+i18n-core.js : `en` ajouté au sélecteur et aux libellés Contact/Livraison/FAQ ; menus « Catégories / Langue » traduits selon la langue ; la détection automatique par la langue du navigateur ignore l'anglais (sinon Googlebot, en anglais, aurait reçu la page FR traduite à la volée).
+SEO / GEO : hreflang `en` réciproque sur toutes les pages (FR + 4 langues + EN), sitemap 398 URL (65 en anglais), meta title/description EN dans tools/meta-i18n.json, llms.txt : ligne « Version anglaise » + section « English version » avec questions/réponses en anglais.
+Cache : I18N_VER et `cart.js?v=` passés à 20261220a sur toutes les pages.
+
+Reste à faire (existant dans toutes les langues, pas propre à l'anglais) : le bloc « Disponibilité / Livraison / Garantie » ajouté par cart.js sous le bouton panier et le JSON-LD produit restent en français ; les pages coffret, gel sans parfum, contact, livraison, faq et 3 articles de blog n'existent qu'en français.

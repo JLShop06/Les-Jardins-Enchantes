@@ -16,6 +16,10 @@
     "de": {
       "title": "Sextoys & Bio-Gleitgel | Les Jardins Enchantés",
       "description": "Onlineshop für Sextoys, intime Bio-Gleitgele mit Yuka 100/100, Massageöle und Klitoris-Stimulatoren. Diskreter Versand nach Deutschland und Europa."
+    },
+    "en": {
+      "title": "Sex Toys & Organic Lubricant Gel | Les Jardins Enchantés",
+      "description": "Online shop for sex toys, organic intimate lubricant gels rated Yuka 100/100, massage oils and clitoral stimulators. Discreet delivery in France and Europe."
     }
   },
   "cookies.html": {
@@ -30,6 +34,9 @@
     },
     "de": {
       "description": "Cookie-Richtlinie von Les Jardins Enchantés: keine Werbe-Cookies, nur die technisch notwendigen Cookies für den Betrieb der Website."
+    },
+    "en": {
+      "description": "Les Jardins Enchantés cookie policy: no advertising cookies, only the technical cookies strictly necessary for the website to work."
     }
   },
   "mini-robe-noire.html": {
@@ -44,6 +51,9 @@
     },
     "de": {
       "description": "Sexy schwarzes Minikleid aus elastischem Stoff, tiefer Rückenausschnitt, figurbetonter Schnitt, lange Ärmel und Zweiwege-Reißverschluss."
+    },
+    "en": {
+      "description": "Sexy little black dress in stretch fabric, plunging open back, bodycon cut, long sleeves and two-way zip."
     }
   },
   "blog-gel-lubrifiant-aromatise.html": {
@@ -58,6 +68,9 @@
     },
     "de": {
       "title": "Aromatisiertes Gleitgel: Genuss und Vorsichtsmaßnahmen"
+    },
+    "en": {
+      "title": "Flavoured Lubricant Gel: Pleasure and Precautions"
     }
   },
   "blog-choisir-premier-sextoy.html": {
@@ -72,6 +85,9 @@
     },
     "de": {
       "title": "Das erste Sextoy wählen: Ratgeber für Einsteiger"
+    },
+    "en": {
+      "title": "Choosing Your First Sex Toy: A Beginner's Guide"
     }
   },
   "blog-lubrifiant-eau-vs-bio.html": {
@@ -86,6 +102,9 @@
     },
     "de": {
       "title": "Gleitgel auf Wasserbasis oder Bio: was wählen?"
+    },
+    "en": {
+      "title": "Water-Based or Organic Lubricant: Which to Choose?"
     }
   },
   "blog-gel-lubrifiant-bio.html": {
@@ -100,6 +119,9 @@
     },
     "de": {
       "title": "Bio-Gleitgel: der komplette Ratgeber zur Wahl"
+    },
+    "en": {
+      "title": "Organic Lubricant Gel: The Complete Buying Guide"
     }
   },
   "orgie-pinacolada.html": {
@@ -114,6 +136,9 @@
     },
     "de": {
       "title": "Gleitgel Piña Colada Orgie 50 ml"
+    },
+    "en": {
+      "title": "Orgie Piña Colada Lubricant Gel 50 ml"
     }
   },
   "pink-star-choco-fraise.html": {
@@ -128,6 +153,9 @@
     },
     "de": {
       "title": "Pink Star Erdbeere-Weiße Schokolade – Gleitgel"
+    },
+    "en": {
+      "title": "Pink Star Strawberry-White Chocolate Lubricant Gel"
     }
   },
   "robe-longue-noire-argentee.html": {
@@ -142,6 +170,9 @@
     },
     "de": {
       "title": "Langes schwarz-silbernes Kleid mit tiefem Ausschnitt"
+    },
+    "en": {
+      "title": "Long Black & Silver Dress with Plunging Neckline"
     }
   },
   "tanga-taille-haute-dentelle-bleue.html": {
@@ -156,6 +187,9 @@
     },
     "de": {
       "title": "High-Waist-Tanga aus blauer Spitze, verstellbar"
+    },
+    "en": {
+      "title": "High-Waisted Lace Thong, Adjustable Lacing"
     }
   },
   "blog-secheresse-intime-40-ans.html": {
@@ -174,6 +208,10 @@
     "de": {
       "title": "Scheidentrockenheit ab 40: Ursachen und Lösungen",
       "description": "Warum Scheidentrockenheit schon vor der Menopause auftritt, die häufigen Ursachen, gute Gewohnheiten im Alltag und die Wahl eines duftfreien Gleitmittels."
+    },
+    "en": {
+      "title": "Vaginal Dryness from 40: Causes and Solutions",
+      "description": "Why vaginal dryness often appears before menopause, common causes, good daily habits and choosing a fragrance-free lubricant."
     }
   },
   "blog-lubrifiant-apres-50-ans.html": {
@@ -192,6 +230,10 @@
     "de": {
       "title": "Welches Gleitmittel nach 50? Der Ratgeber",
       "description": "Wasser-, Silikon- oder Ölbasis, Osmolalität, duftfreie Rezepturen: die Kriterien für die richtige Wahl und was man auf empfindlicher Schleimhaut meidet."
+    },
+    "en": {
+      "title": "Which Lubricant to Choose After 50? The Guide",
+      "description": "Water, silicone or oil base, osmolality, fragrance-free formulas: the criteria for choosing well and what to avoid on sensitive mucous membranes."
     }
   },
   "blog-perimenopause-secheresse-intime.html": {
@@ -210,6 +252,10 @@
     "de": {
       "title": "Perimenopause und Scheidentrockenheit verstehen",
       "description": "Dauer der Perimenopause, warum die Schleimhaut zuerst reagiert, begleitende Anzeichen und konkrete Schritte gegen Trockenheit für mehr Komfort."
+    },
+    "en": {
+      "title": "Perimenopause and Vaginal Dryness Explained",
+      "description": "How long perimenopause lasts, why the mucosa reacts first, associated signs and concrete steps against dryness for more comfort."
     }
   },
   "blog-huile-coco-lubrifiant.html": {
@@ -228,6 +274,10 @@
     "de": {
       "title": "Kokosöl als Gleitmittel: gute oder schlechte Idee?",
       "description": "Kokosöl als Gleitmittel: Vorteile, Grenzen (Latexkondome, Intimflora, Flecken) und der Unterschied zu einem Bio-Gleitgel."
+    },
+    "en": {
+      "title": "Coconut Oil as a Lubricant: Good or Bad Idea?",
+      "description": "Coconut oil as a lubricant: advantages, limits (latex condoms, intimate flora, stains) and the difference with an organic lubricant gel."
     }
   },
   "blog-lubrifiant-preservatif-compatibilite.html": {
@@ -246,6 +296,10 @@
     "de": {
       "title": "Gleitmittel und Kondom: welche sind verträglich?",
       "description": "Welches Gleitmittel mit Kondom? Wasser-, Silikon- oder Ölbasis: Verträglichkeitstabelle, Kondommaterialien, Sextoys und die wichtigsten Sicherheitsregeln."
+    },
+    "en": {
+      "title": "Lubricant and Condoms: Which Combinations Work?",
+      "description": "Which lubricant with a condom? Water, silicone or oil base: compatibility table, condom materials, sex toys and the key safety rules."
     }
   },
   "blog-huile-massage-bio-couple.html": {
@@ -264,6 +318,10 @@
     "de": {
       "title": "Bio-Massageöl: richtig auswählen und zu zweit anwenden",
       "description": "Bio-Massageöl richtig wählen (Zusammensetzung, Textur, Duft) und eine Massage zu zweit in 6 Schritten. Vorsichtsmaßnahmen und Verträglichkeit mit Kondomen."
+    },
+    "en": {
+      "title": "Organic Massage Oil: Choosing and Using It as a Couple",
+      "description": "How to choose an organic massage oil (ingredients, texture, scent) and a couple's massage in 6 steps. Precautions and condom compatibility."
     }
   },
   "blog-irritation-lubrifiant.html": {
@@ -282,6 +340,10 @@
     "de": {
       "title": "Reizung nach einem Gleitmittel: Ursachen und Lösungen",
       "description": "Brennen, Juckreiz oder Rötung nach einem Gleitmittel? Häufige Ursachen, richtige Schritte, wann zum Arzt und wie man ein verträglicheres Produkt wählt."
+    },
+    "en": {
+      "title": "Irritation After Using a Lubricant: Causes and Solutions",
+      "description": "Burning, itching or redness after a lubricant? Common causes, the right steps, when to see a doctor and how to choose a better-tolerated product."
     }
   },
   "blog-conservation-lubrifiant.html": {
@@ -300,6 +362,10 @@
     "de": {
       "title": "Wie lange ist ein Gleitmittel haltbar?",
       "description": "Haltbarkeitsdatum, Frist nach dem Öffnen, richtige Lagerung und Anzeichen für ein abgelaufenes Gleitmittel: der Ratgeber für sichere Anwendung."
+    },
+    "en": {
+      "title": "How Long Does a Lubricant Keep?",
+      "description": "Use-by date, period after opening, proper storage and signs of an expired lubricant: the guide to using it safely."
     }
   },
   "gel-lubrifiant-anal-bio.html": {
@@ -318,6 +384,10 @@
     "de": {
       "title": "Bio-Analgleitgel 100 ml | Les Jardins Enchantés",
       "description": "Bio-Analgleitgel 100 ml mit langanhaltendem Gleiten: Pflanzenöle, Sheabutter, Bienenwachs, Aloe Vera, Vitamin E. Ohne Duft und Parabene. Made in France. 19,99 €."
+    },
+    "en": {
+      "title": "Organic Anal Lubricant Gel 100 ml | Les Jardins Enchantés",
+      "description": "Organic anal lubricant gel 100 ml, long-lasting glide: plant oils, shea butter, beeswax, aloe vera, vitamin E. Fragrance-free. Made in France. €19.99."
     }
   },
   "gel-stimulant-feminin-bio-calendula.html": {
@@ -336,6 +406,10 @@
     "de": {
       "title": "Bio-Stimulationsgel Frauen Calendula 50 ml | Les Jardins Enchantés",
       "description": "Bio-Orgasmus-Stimulationsgel für Frauen mit Calendula, 50 ml: Sonnenblumenöl, Bienenwachs, Vitamin E. Ohne Duft und Alkohol. Made in France. 17,49 €."
+    },
+    "en": {
+      "title": "Organic Female Stimulating Gel with Calendula 50 ml",
+      "description": "Organic female orgasm stimulating gel with calendula, 50 ml: sunflower oil, beeswax, vitamin E. Fragrance- and alcohol-free. Made in France. €17.49."
     }
   },
   "lingettes-hydratantes-lubrifiant-easyglide.html": {
@@ -354,6 +428,10 @@
     "de": {
       "title": "Feuchtigkeitstücher EasyGlide x25 | Les Jardins Enchantés",
       "description": "25 Intimtücher EasyGlide mit Gleitmittel und pflanzlichen Ölen: sofortige Sanftheit und Feuchtigkeit vor dem Sex. Wiederverschließbar. 8,99 €."
+    },
+    "en": {
+      "title": "EasyGlide Moisturising Wipes x25 | Les Jardins Enchantés",
+      "description": "25 EasyGlide intimate wipes with lubricant and plant oils: instant softness and moisture before sex. Resealable pack. €8.99."
     }
   },
   "lingettes-nettoyantes-sextoys-easyglide.html": {
@@ -372,6 +450,10 @@
     "de": {
       "title": "Sextoy-Reinigungstücher x25 | Les Jardins Enchantés",
       "description": "25 EasyGlide Reinigungstücher für Sextoys und Intim-Accessoires, sanfte Formel mit Aloe Vera, wiederverschließbare Packung. 8,99 €."
+    },
+    "en": {
+      "title": "Sex Toy Cleaning Wipes x25 | Les Jardins Enchantés",
+      "description": "25 EasyGlide cleaning wipes for sex toys and intimate accessories, gentle aloe vera formula, resealable pack. €8.99."
     }
   }
 }

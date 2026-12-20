@@ -22,7 +22,7 @@ const cheerio = require("cheerio");
 
 const ROOT = path.join(__dirname, "..");
 const BASE = "https://les-jardins-enchantes.com";
-const LANGS = ["pt", "it", "es", "de"];
+const LANGS = ["pt", "it", "es", "de", "en"];
 
 const errors = [];
 const warnings = [];

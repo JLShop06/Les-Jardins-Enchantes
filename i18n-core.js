@@ -29,17 +29,19 @@ window.t = function(key){
 
 
 function getLang() {
-  /* Pages prerendues /pt/, /es/, /de/, /it/ : la langue du chemin fait foi.
+  /* Pages prerendues /pt/, /es/, /de/, /it/, /en/ : la langue du chemin fait foi.
      Sans cela, un visiteur (ou Googlebot, navigator.language = en) recevait la
      page traduite puis le JS la repassait en francais. */
-  var pathLang = ((location.pathname || "").match(/^\/(pt|es|de|it)(\/|$)/) || [])[1];
+  var pathLang = ((location.pathname || "").match(/^\/(pt|es|de|it|en)(\/|$)/) || [])[1];
   if (pathLang && TRANSLATIONS[pathLang]) { try { localStorage.setItem("lang", pathLang); } catch(e){} return pathLang; }
   var params = new URLSearchParams(location.search);
   var urlLang = (params.get("lang") || "").slice(0, 2).toLowerCase();
   if (urlLang && TRANSLATIONS[urlLang]) { try { localStorage.setItem("lang", urlLang); } catch(e){} return urlLang; }
   const saved = localStorage.getItem("lang");
   const browser = (navigator.language || "fr").slice(0, 2).toLowerCase();
-  return saved || (TRANSLATIONS[browser] ? browser : "fr");
+  /* "en" exclu de la detection navigateur : la langue par defaut reste le francais
+     (Googlebot a navigator.language = en et doit recevoir la page FR telle quelle). */
+  return saved || ((TRANSLATIONS[browser] && browser !== "en") ? browser : "fr");
 }
 
 function applyTranslations() {
@@ -105,9 +107,9 @@ if (document.readyState === "loading") {
 
 /* ==== Menus deroulants Langue + Categories (epure, responsive, premium mobile, additif) ==== */
 (function(){
-  var SUPPORTED = ['fr','pt','es','it','de'];
-  var LANG_ORDER = ['fr','pt','es','de','it'];
-  var LABELS = { fr:'FR', pt:'PT', es:'ES', it:'IT', de:'DE' };
+  var SUPPORTED = ['fr','pt','es','it','de','en'];
+  var LANG_ORDER = ['fr','pt','es','de','it','en'];
+  var LABELS = { fr:'FR', pt:'PT', es:'ES', it:'IT', de:'DE', en:'EN' };
 
   window.setLang = function(lang){
     if (SUPPORTED.indexOf(lang) === -1) lang = 'fr';
@@ -208,6 +210,9 @@ if (document.readyState === "loading") {
     injectCss();
     var header=document.querySelector('.lux-header');
     var catDD=null, langDD=null;
+    /* Libelles des deux menus deroulants, selon la langue de la page. */
+    var __DDL={fr:['Cat\u00e9gories','Langue'],en:['Categories','Language'],de:['Kategorien','Sprache'],es:['Categor\u00edas','Idioma'],it:['Categorie','Lingua'],pt:['Categorias','Idioma']};
+    var __ddl=__DDL[(typeof getLang==='function')?getLang():'fr']||__DDL.fr;
 
     document.querySelectorAll('.cat-nav').forEach(function(nav){
       if (nav.dataset.ddReady) return; nav.dataset.ddReady='1';
@@ -216,7 +221,7 @@ if (document.readyState === "loading") {
         var key=a.getAttribute('data-i18n')||'';
         return '<a class="dd__item" href="'+a.getAttribute('href')+'"'+(key?' data-i18n="'+key+'"':'')+'>'+a.textContent+'</a>';
       }).join('');
-      catDD=makeDD('dd--cat','Cat\u00e9gories',items);
+      catDD=makeDD('dd--cat',__ddl[0],items);
       nav.textContent=''; nav.appendChild(catDD);
     });
 
@@ -226,7 +231,7 @@ if (document.readyState === "loading") {
       var items=LANG_ORDER.map(function(l){
         return '<button type="button" class="dd__item'+(l===cur?' is-active':'')+'" data-lang="'+l+'">'+LABELS[l]+'</button>';
       }).join('');
-      langDD=makeDD('dd--lang','Langue',items);
+      langDD=makeDD('dd--lang',__ddl[1],items);
       box.textContent=''; box.appendChild(langDD);
       langDD.querySelectorAll('.dd__item').forEach(function(b){ b.addEventListener('click',function(ev){ ev.stopPropagation(); window.setLang(b.getAttribute('data-lang')); }); });
     });
@@ -274,7 +279,8 @@ if (document.readyState === "loading") {
     pt: { menu: 'CONTACTO', footer: 'Contacto' },
     es: { menu: 'CONTACTO', footer: 'Contacto' },
     it: { menu: 'CONTATTI', footer: 'Contatti' },
-    de: { menu: 'KONTAKT', footer: 'Kontakt' }
+    de: { menu: 'KONTAKT', footer: 'Kontakt' },
+    en: { menu: 'CONTACT', footer: 'Contact' }
   };
   try {
     window.TRANSLATIONS = window.TRANSLATIONS || {};
@@ -328,14 +334,16 @@ if (document.readyState === "loading") {
       pt: { menu: 'ENTREGA', footer: 'Entrega' },
       es: { menu: 'ENVÍO', footer: 'Envío' },
       it: { menu: 'SPEDIZIONE', footer: 'Spedizione' },
-      de: { menu: 'VERSAND', footer: 'Versand' }
+      de: { menu: 'VERSAND', footer: 'Versand' },
+      en: { menu: 'SHIPPING', footer: 'Shipping' }
     } },
     { file: 'faq.html', key: 'page_faq', labels: {
       fr: { menu: 'FAQ', footer: 'FAQ' },
       pt: { menu: 'FAQ', footer: 'FAQ' },
       es: { menu: 'FAQ', footer: 'FAQ' },
       it: { menu: 'FAQ', footer: 'FAQ' },
-      de: { menu: 'FAQ', footer: 'FAQ' }
+      de: { menu: 'FAQ', footer: 'FAQ' },
+      en: { menu: 'FAQ', footer: 'FAQ' }
     } }
   ];
 
@@ -392,7 +400,7 @@ if (document.readyState === "loading") {
 
 /* >>> hreflang + canonical par langue (P2-20) >>> */
 (function () {
-  var LANGS = ["fr", "pt", "it", "es", "de"];
+  var LANGS = ["fr", "pt", "it", "es", "de", "en"];
   try {
     var head = document.head; if (!head) return;
     var can = head.querySelector('link[rel="canonical"]');
