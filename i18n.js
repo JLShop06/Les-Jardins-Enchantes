@@ -10156,7 +10156,9 @@ function getLang() {
      Sans cela, un visiteur (ou Googlebot, navigator.language = en) recevait la
      page traduite puis le JS la repassait en francais. */
   var pathLang = ((location.pathname || "").match(/^\/(pt|es|de|it|en)(\/|$)/) || [])[1];
-  if (pathLang && TRANSLATIONS[pathLang]) { try { localStorage.setItem("lang", pathLang); } catch(e){} return pathLang; }
+  /* La langue du chemin fait foi meme si son dictionnaire n'est pas encore
+     charge : la page prerendue est deja traduite dans le HTML. */
+  if (pathLang) { try { localStorage.setItem("lang", pathLang); } catch(e){} return pathLang; }
   var params = new URLSearchParams(location.search);
   var urlLang = (params.get("lang") || "").slice(0, 2).toLowerCase();
   if (urlLang && TRANSLATIONS[urlLang]) { try { localStorage.setItem("lang", urlLang); } catch(e){} return urlLang; }
@@ -10169,8 +10171,11 @@ function getLang() {
 
 function applyTranslations() {
   const lang = getLang();
-  const dict = TRANSLATIONS[lang] || TRANSLATIONS.fr;
   document.documentElement.lang = lang;
+  /* Page prerendue dont le dictionnaire n'est pas encore charge : ne surtout
+     pas reappliquer le francais par-dessus le HTML deja traduit. */
+  if (!TRANSLATIONS[lang] && lang !== "fr") return;
+  const dict = TRANSLATIONS[lang] || TRANSLATIONS.fr;
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const key = el.getAttribute("data-i18n");
     if (dict[key]) { var __v = dict[key]; if (typeof __v === "string" && /<[a-z][\s\S]*>/i.test(__v)) { el.innerHTML = __v; } else { el.textContent = __v; } }
