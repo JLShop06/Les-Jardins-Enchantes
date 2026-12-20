@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&amp;family=Inter:wght@200;300;400;500&amp;display=swap" rel="stylesheet">
-<script src="/cart.js?v=20261220c" defer=""></script>
+<script src="/cart.js?v=20261220d" defer=""></script>
 <style>
 /* Styles scopes a la page de retractation : reutilisent les tokens du design system (--or, --blanc, Inter) */
 .retract-form{max-width:680px;margin:0 auto}
@@ -57,13 +57,13 @@
 <meta name="twitter:description" content="De conformidad con los artículos L221-21 y D221-5 del Código de Consumo, puede renunciar a su contrato directamente en línea, sin tener que crear una cuenta…"></head>
 
 <body>
-<script src="/compliance.js"></script>
+<script src="/compliance.js?v=20261220d"></script>
 
 <header class="lux-header">
 <a href="/es/index" style="text-decoration:none;">
 <div class="lux-logo">Les Jardins Enchantés</div>
 </a>
-<nav class="cat-nav" aria-label="Catégories">
+<nav class="cat-nav" aria-label="Categorías">
 <a href="/es/index" class="cat-nav__link" data-i18n="menu_tous">TODOS</a>
 <a href="/es/index#gel-lubrifiant-bio" class="cat-nav__link" data-i18n="menu_gels_bio">GELES LUBRICANTES BIO</a>
 <a href="/es/index#huiles-massage-bio" class="cat-nav__link" data-i18n="menu_huiles_massage">ACEITES DE MASAJE BIO</a>
@@ -74,7 +74,7 @@
 <a href="/es/index#deguisements" class="cat-nav__link" data-i18n="menu_deguisements">DISFRACES</a>
 <a href="/es/index#cockrings" class="cat-nav__link" data-i18n="menu_cockrings">ANILLOS PENEANOS</a>
 </nav>
-<div class="lang-switch" aria-label="Choix de langue / Language">
+<div class="lang-switch" aria-label="Idioma / Language">
 <a class="lang-switch__btn" href="/retractation" hreflang="fr" lang="fr" rel="alternate" data-lang="fr" title="Français">FR</a>
 <a class="lang-switch__btn" href="/pt/retractation" hreflang="pt" lang="pt" rel="alternate" data-lang="pt" title="Português">PT</a>
 <a class="lang-switch__btn is-active" href="/es/retractation" hreflang="es" lang="es" rel="alternate" data-lang="es" title="Español" aria-current="true">ES</a>
@@ -158,7 +158,7 @@
 <a href="/es/confidentialite" data-i18n="footer_confid">Confidencialidad</a>
 <a href="/es/cookies" data-i18n="footer_cookies">Cookies</a>
 <a href="/es/mentions-legales" data-i18n="footer_mentions">Aviso legal</a>
-<a href="/es/retractation">Renoncer au contrat</a>
+<a href="/es/retractation">Desistir del contrato</a>
 </footer>
 
 <script>
@@ -262,11 +262,11 @@
 <span><span id="cart-total">0.00</span> €</span>
 </div>
 <!-- Champ e-mail requis pour appliquer la réduction de bienvenue (vérifiée côté serveur) -->
-<input id="cart-email" type="email" required="" placeholder="Votre e-mail (pour votre commande)" style="width:100%;padding:12px 14px;margin:10px 0;border:1px solid #caa86a;border-radius:8px;background:transparent;color:inherit;font-family:Georgia,serif;box-sizing:border-box;">
+<input id="cart-email" type="email" required="" placeholder="Su correo electrónico (para su pedido)" style="width:100%;padding:12px 14px;margin:10px 0;border:1px solid #caa86a;border-radius:8px;background:transparent;color:inherit;font-family:Georgia,serif;box-sizing:border-box;">
 <!-- Récapitulatif détaillé (sous-total / réduction / livraison / total) -->
 <div id="cart-summary" style="margin:10px 0;font-size:14px;line-height:1.9;"></div>
 <button id="checkout-btn" onclick="checkout()" style="width:100%;background:none;border:1px solid #caa86a;color:#caa86a;font-family:'Inter',sans-serif;font-size:11px;letter-spacing:4px;padding:16px;cursor:pointer;transition:0.3s;">PAYER</button>
-<button onclick="clearCart();closeCart();" style="width:100%;background:none;border:none;color:rgba(202,168,106,0.4);font-family:'Inter',sans-serif;font-size:10px;letter-spacing:3px;padding:12px;cursor:pointer;margin-top:8px;">VIDER LE PANIER</button>
+<button onclick="clearCart();closeCart();" style="width:100%;background:none;border:none;color:rgba(202,168,106,0.4);font-family:'Inter',sans-serif;font-size:10px;letter-spacing:3px;padding:12px;cursor:pointer;margin-top:8px;">VACIAR EL CARRITO</button>
 </div>
 </div>
 </div>

@@ -1,3 +1,4 @@
+var __GL={fr:['Photo du produit en grand','Fermer','Photo precedente','Photo suivante'],en:['Enlarged product photo','Close','Previous photo','Next photo'],de:['Produktfoto vergrößert','Schließen','Vorheriges Foto','Nächstes Foto'],es:['Foto del producto ampliada','Cerrar','Foto anterior','Foto siguiente'],it:['Foto del prodotto ingrandita','Chiudi','Foto precedente','Foto successiva'],pt:['Foto do produto ampliada','Fechar','Foto anterior','Foto seguinte']};function __lg(){try{var m=location.pathname.match(/^\/(pt|es|de|it|en)(\/|$)/);if(m)return m[1];var l=(localStorage.getItem('lang')||document.documentElement.lang||'fr').slice(0,2);return l;}catch(e){return 'fr';}}function __gl(i){var l=__lg();return (__GL[l]||__GL.fr)[i];}
 /* Galerie produit : clic vignette = elle passe en grand, clic grande photo = plein ecran.
    Charge uniquement sur les fiches qui appellent ce script. Aucune dependance. */
 (function () {
@@ -57,13 +58,13 @@
     box.className = 'lje-lightbox';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-modal', 'true');
-    box.setAttribute('aria-label', 'Photo du produit en grand');
+    box.setAttribute('aria-label', __gl(0));
     boxImg = document.createElement('img');
     box.appendChild(boxImg);
 
     var close_ = document.createElement('button');
     close_.className = 'lje-lb-close';
-    close_.setAttribute('aria-label', 'Fermer');
+    close_.setAttribute('aria-label', __gl(1));
     close_.innerHTML = '&times;';
     close_.onclick = close;
     box.appendChild(close_);
@@ -72,7 +73,7 @@
       ['prev', 'next'].forEach(function (dir) {
         var b = document.createElement('button');
         b.className = 'lje-lb-nav lje-lb-' + dir;
-        b.setAttribute('aria-label', dir === 'prev' ? 'Photo precedente' : 'Photo suivante');
+        b.setAttribute('aria-label', dir === 'prev' ? __gl(2) : __gl(3));
         b.innerHTML = dir === 'prev' ? '&#8249;' : '&#8250;';
         b.onclick = function (e) { e.stopPropagation(); show(index + (dir === 'prev' ? -1 : 1)); };
         box.appendChild(b);

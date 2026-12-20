@@ -449,6 +449,14 @@ tools/phrases-de|es|it|pt.json : les corrections faites à la main dans /de/ /es
 cart.js : bloc d'infos sous « Ajouter au panier » (disponibilité, livraison, discrétion, paiement, garantie, retour + liens), récapitulatif du panier (sous-total, livraison, −10 % 1re commande, total), réassurance (colis neutre, acceptation des CGV), champ e-mail et messages d'erreur traduits selon la langue de la page (dictionnaire `__LJE_CX`) ; liens /livraison et /cgv vers la bonne langue.
 JSON-LD : localizeJsonLd() traduit maintenant les textes des données structurées (FAQ, produits, articles, fil d'Ariane « Accueil ») à partir des dictionnaires, des phrases et de tools/ld-i18n.json ; tools/localize-ld-manual.js fait de même pour les pages écrites à la main.
 Sitemap 438 URL, hreflang réciproques, llms.txt mis à jour. Cache : I18N_VER et `cart.js?v=` passés à 20261220c.
-Ordre de build : `node tools/build-i18n.js` → `node tools/build-static-i18n.js` → `node tools/localize-ld-manual.js`.
+Ordre de build : `node tools/build-i18n.js` → `node tools/build-static-i18n.js` → `node tools/localize-ld-manual.js` → `node tools/fix-residue-i18n.js` → `node tools/build-cart-names.js`.
+
+🧹 Chantier n°32 (20/12/2026) — passe de nettoyage « zéro français » dans les 5 langues
+Objectif : sur une page anglaise tout est en anglais, sur une page italienne tout est en italien, etc.
+tools/fix-residue-i18n.js (nouveau, à lancer après le build) : remplace dans /de /en /es /it /pt les blocs data-i18n restés en français (menus, bandeau, panier des pages écrites à la main), les textes et attributs (alt, aria-label, title, placeholder) listés dans tools/residue-i18n.json (90 entrées : noms de produits des images, titres de sections, liens), et redirige les liens internes vers la même page dans la langue. Pages françaises jamais touchées.
+tools/build-cart-names.js (nouveau) : table des 43 noms de produits traduits injectée dans cart.js ; le panier affiche le nom dans la langue de la page (le nom envoyé à Stripe reste le nom FR).
+cart.js : messages « ajouté au panier », « panier vide », « choisir une taille », mot « Taille », libellés des boutons +/−/× traduits. gallery.js (visionneuse photos) et compliance.js (bandeau cookies) : libellés d'accessibilité traduits.
+Contrôle : plus aucun texte français identique à la page FR dans les pages traduites (restent seulement adresses, noms propres : CNIL, CNPM, domaine). Panier testé dans les 5 langues.
+Cache : cart.js, gallery.js et compliance.js versionnés 20261220d sur toutes les pages.
 
 Reste à faire (existant dans toutes les langues, pas propre à l'anglais) : le bloc « Disponibilité / Livraison / Garantie » ajouté par cart.js sous le bouton panier et le JSON-LD produit restent en français ; les pages coffret, gel sans parfum, contact, livraison, faq et 3 articles de blog n'existent qu'en français.

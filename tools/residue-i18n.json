@@ -1,0 +1,622 @@
+{
+ "_readme": "Textes francais restes dans les pages traduites -> traduction. Applique par tools/fix-residue-i18n.js.",
+ "Catégories": {
+  "en": "Categories",
+  "de": "Kategorien",
+  "es": "Categorías",
+  "it": "Categorie",
+  "pt": "Categorias"
+ },
+ "Choix de langue / Language": {
+  "en": "Language",
+  "de": "Sprache / Language",
+  "es": "Idioma / Language",
+  "it": "Lingua / Language",
+  "pt": "Idioma / Language"
+ },
+ "VIDER LE PANIER": {
+  "en": "EMPTY CART",
+  "de": "WARENKORB LEEREN",
+  "es": "VACIAR EL CARRITO",
+  "it": "SVUOTA IL CARRELLO",
+  "pt": "ESVAZIAR O CARRINHO"
+ },
+ "Votre e-mail (pour votre commande)": {
+  "en": "Your email (for your order)",
+  "de": "Ihre E-Mail (für Ihre Bestellung)",
+  "es": "Su correo electrónico (para su pedido)",
+  "it": "La tua e-mail (per il tuo ordine)",
+  "pt": "O seu e-mail (para a sua encomenda)"
+ },
+ "Gel Bio Sans Parfum": {
+  "en": "Unscented Organic Gel",
+  "de": "Bio-Gel ohne Duft",
+  "es": "Gel bio sin perfume",
+  "it": "Gel bio senza profumo",
+  "pt": "Gel bio sem perfume"
+ },
+ "Gel Lubrifiant Cannabis Orgie": {
+  "en": "Orgie Cannabis Lubricant Gel",
+  "de": "Gleitgel Cannabis Orgie",
+  "es": "Gel lubricante Cannabis Orgie",
+  "it": "Gel lubrificante Cannabis Orgie",
+  "pt": "Gel lubrificante Cannabis Orgie"
+ },
+ "Produits similaires": {
+  "en": "Similar products",
+  "de": "Ähnliche Produkte",
+  "es": "Productos similares",
+  "it": "Prodotti simili",
+  "pt": "Produtos semelhantes"
+ },
+ "Ingredients naturels et biologiques": {
+  "en": "Natural and organic ingredients",
+  "de": "Natürliche und biologische Inhaltsstoffe",
+  "es": "Ingredientes naturales y biológicos",
+  "it": "Ingredienti naturali e biologici",
+  "pt": "Ingredientes naturais e biológicos"
+ },
+ "Coffret Bien-être Intime Bio": {
+  "en": "Organic Intimate Wellbeing Gift Box",
+  "de": "Bio-Geschenkset Intimes Wohlbefinden",
+  "es": "Cofre Bienestar Íntimo Bio",
+  "it": "Cofanetto Benessere Intimo Bio",
+  "pt": "Coffret Bem-estar Íntimo Bio"
+ },
+ "Huile de Massage Monoï BIO": {
+  "en": "ORGANIC Monoï Massage Oil",
+  "de": "BIO-Massageöl Monoï",
+  "es": "Aceite de masaje Monoï BIO",
+  "it": "Olio da massaggio Monoï BIO",
+  "pt": "Óleo de massagem Monoï BIO"
+ },
+ "Huile de Massage Noix de Coco BIO": {
+  "en": "ORGANIC Coconut Massage Oil",
+  "de": "BIO-Massageöl Kokos",
+  "es": "Aceite de masaje Coco BIO",
+  "it": "Olio da massaggio Cocco BIO",
+  "pt": "Óleo de massagem Coco BIO"
+ },
+ "Huile de Massage Fruit de la Passion BIO": {
+  "en": "ORGANIC Passion Fruit Massage Oil",
+  "de": "BIO-Massageöl Passionsfrucht",
+  "es": "Aceite de masaje Fruta de la Pasión BIO",
+  "it": "Olio da massaggio Frutto della Passione BIO",
+  "pt": "Óleo de massagem Maracujá BIO"
+ },
+ "Huile de Massage Pêche Blanche BIO": {
+  "en": "ORGANIC White Peach Massage Oil",
+  "de": "BIO-Massageöl Weißer Pfirsich",
+  "es": "Aceite de masaje Melocotón Blanco BIO",
+  "it": "Olio da massaggio Pesca Bianca BIO",
+  "pt": "Óleo de massagem Pêssego Branco BIO"
+ },
+ "Huile de Massage Barbe à Papa BIO": {
+  "en": "ORGANIC Candy Floss Massage Oil",
+  "de": "BIO-Massageöl Zuckerwatte",
+  "es": "Aceite de masaje Algodón de Azúcar BIO",
+  "it": "Olio da massaggio Zucchero Filato BIO",
+  "pt": "Óleo de massagem Algodão-Doce BIO"
+ },
+ "Pourquoi choisir ce gel lubrifiant intime ?": {
+  "en": "Why choose this intimate lubricant gel?",
+  "de": "Warum dieses Intim-Gleitgel wählen?",
+  "es": "¿Por qué elegir este gel lubricante íntimo?",
+  "it": "Perché scegliere questo gel lubrificante intimo?",
+  "pt": "Porquê escolher este gel lubrificante íntimo?"
+ },
+ "Pourquoi ce gel lubrifiant intime ?": {
+  "en": "Why this intimate lubricant gel?",
+  "de": "Warum dieses Intim-Gleitgel?",
+  "es": "¿Por qué este gel lubricante íntimo?",
+  "it": "Perché questo gel lubrificante intimo?",
+  "pt": "Porquê este gel lubrificante íntimo?"
+ },
+ "Stimulateur Le Flateur": {
+  "en": "Le Flateur Stimulator",
+  "de": "Stimulator Le Flateur",
+  "es": "Estimulador Le Flateur",
+  "it": "Stimolatore Le Flateur",
+  "pt": "Estimulador Le Flateur"
+ },
+ "Gel Lubrifiant Intime Cannabis Orgie – gel intime lubrifiant à base d'eau": {
+  "en": "Orgie Cannabis Intimate Lubricant Gel – water-based intimate lubricant",
+  "de": "Intim-Gleitgel Cannabis Orgie – Intimgel auf Wasserbasis",
+  "es": "Gel lubricante íntimo Cannabis Orgie – gel íntimo a base de agua",
+  "it": "Gel lubrificante intimo Cannabis Orgie – gel intimo a base d'acqua",
+  "pt": "Gel lubrificante íntimo Cannabis Orgie – gel íntimo à base de água"
+ },
+ "Gel Lubrifiant Cannabis Orgie – texture douce non collante": {
+  "en": "Orgie Cannabis Lubricant Gel – soft, non-sticky texture",
+  "de": "Gleitgel Cannabis Orgie – sanfte, nicht klebende Textur",
+  "es": "Gel lubricante Cannabis Orgie – textura suave no pegajosa",
+  "it": "Gel lubrificante Cannabis Orgie – texture morbida non appiccicosa",
+  "pt": "Gel lubrificante Cannabis Orgie – textura suave não pegajosa"
+ },
+ "Un lubrifiant bio caramel beurre sale d exception certifie et approuve Yuka": {
+  "en": "An exceptional organic salted caramel lubricant, certified and approved by Yuka",
+  "de": "Ein außergewöhnliches Bio-Gleitmittel Salzkaramell, zertifiziert und von Yuka empfohlen",
+  "es": "Un lubricante bio de caramelo salado excepcional, certificado y aprobado por Yuka",
+  "it": "Un lubrificante bio al caramello salato eccezionale, certificato e approvato da Yuka",
+  "pt": "Um lubrificante bio de caramelo salgado excecional, certificado e aprovado pelo Yuka"
+ },
+ "Pourquoi choisir ce lubrifiant bio caramel beurre sale ?": {
+  "en": "Why choose this organic salted caramel lubricant?",
+  "de": "Warum dieses Bio-Gleitmittel Salzkaramell wählen?",
+  "es": "¿Por qué elegir este lubricante bio de caramelo salado?",
+  "it": "Perché scegliere questo lubrificante bio al caramello salato?",
+  "pt": "Porquê escolher este lubrificante bio de caramelo salgado?"
+ },
+ "Gel Lubrifiant Glisse Bio Caramel Beurre Salé Divine Xtases 100ml pompe - certifie Bio Organic Yuka 100/100 Fabrique en France": {
+  "en": "Divine Xtases Organic Salted Caramel Glide Lubricant Gel 100ml pump – Bio Organic certified, Yuka 100/100, made in France",
+  "de": "Bio-Gleitgel Salzkaramell Divine Xtases 100 ml Pumpe – Bio Organic zertifiziert, Yuka 100/100, hergestellt in Frankreich",
+  "es": "Gel lubricante deslizante bio caramelo salado Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100, fabricado en Francia",
+  "it": "Gel lubrificante scorrevole bio caramello salato Divine Xtases 100 ml pompa – certificato Bio Organic, Yuka 100/100, prodotto in Francia",
+  "pt": "Gel lubrificante deslizante bio caramelo salgado Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100, fabricado em França"
+ },
+ "Un lubrifiant bio d exception certifie et approuve Yuka": {
+  "en": "An exceptional organic lubricant, certified and approved by Yuka",
+  "de": "Ein außergewöhnliches Bio-Gleitmittel, zertifiziert und von Yuka empfohlen",
+  "es": "Un lubricante bio excepcional, certificado y aprobado por Yuka",
+  "it": "Un lubrificante bio eccezionale, certificato e approvato da Yuka",
+  "pt": "Um lubrificante bio excecional, certificado e aprovado pelo Yuka"
+ },
+ "Apaisante et protectrice": {
+  "en": "Soothing and protective",
+  "de": "Beruhigend und schützend",
+  "es": "Calmante y protectora",
+  "it": "Lenitiva e protettiva",
+  "pt": "Calmante e protetora"
+ },
+ "Apaisant pour peaux sensibles": {
+  "en": "Soothing for sensitive skin",
+  "de": "Beruhigend für empfindliche Haut",
+  "es": "Calmante para pieles sensibles",
+  "it": "Lenitivo per pelli sensibili",
+  "pt": "Calmante para peles sensíveis"
+ },
+ "Gel Lubrifiant Glisse Bio Coco Divine Xtases 100ml pompe - certifie Bio Organic Yuka 100/100": {
+  "en": "Divine Xtases Organic Coconut Glide Lubricant Gel 100ml pump – Bio Organic certified, Yuka 100/100",
+  "de": "Bio-Gleitgel Kokos Divine Xtases 100 ml Pumpe – Bio Organic zertifiziert, Yuka 100/100",
+  "es": "Gel lubricante deslizante bio coco Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100",
+  "it": "Gel lubrificante scorrevole bio cocco Divine Xtases 100 ml pompa – certificato Bio Organic, Yuka 100/100",
+  "pt": "Gel lubrificante deslizante bio coco Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100"
+ },
+ "Un lubrifiant bio framboise d exception certifie et approuve Yuka": {
+  "en": "An exceptional organic raspberry lubricant, certified and approved by Yuka",
+  "de": "Ein außergewöhnliches Bio-Gleitmittel Himbeere, zertifiziert und von Yuka empfohlen",
+  "es": "Un lubricante bio de frambuesa excepcional, certificado y aprobado por Yuka",
+  "it": "Un lubrificante bio al lampone eccezionale, certificato e approvato da Yuka",
+  "pt": "Um lubrificante bio de framboesa excecional, certificado e aprovado pelo Yuka"
+ },
+ "Pourquoi choisir ce lubrifiant bio neutre framboise ?": {
+  "en": "Why choose this organic raspberry lubricant?",
+  "de": "Warum dieses Bio-Gleitmittel Himbeere wählen?",
+  "es": "¿Por qué elegir este lubricante bio de frambuesa?",
+  "it": "Perché scegliere questo lubrificante bio al lampone?",
+  "pt": "Porquê escolher este lubrificante bio de framboesa?"
+ },
+ "Gel Lubrifiant Glisse Bio Framboise Divine Xtases 100ml pompe - certifie Bio Organic Yuka 100/100 Fabrique en France": {
+  "en": "Divine Xtases Organic Raspberry Glide Lubricant Gel 100ml pump – Bio Organic certified, Yuka 100/100, made in France",
+  "de": "Bio-Gleitgel Himbeere Divine Xtases 100 ml Pumpe – Bio Organic zertifiziert, Yuka 100/100, hergestellt in Frankreich",
+  "es": "Gel lubricante deslizante bio frambuesa Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100, fabricado en Francia",
+  "it": "Gel lubrificante scorrevole bio lampone Divine Xtases 100 ml pompa – certificato Bio Organic, Yuka 100/100, prodotto in Francia",
+  "pt": "Gel lubrificante deslizante bio framboesa Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100, fabricado em França"
+ },
+ "Un lubrifiant bio monoi d exception certifie et approuve Yuka": {
+  "en": "An exceptional organic monoi lubricant, certified and approved by Yuka",
+  "de": "Ein außergewöhnliches Bio-Gleitmittel Monoi, zertifiziert und von Yuka empfohlen",
+  "es": "Un lubricante bio de monoi excepcional, certificado y aprobado por Yuka",
+  "it": "Un lubrificante bio al monoi eccezionale, certificato e approvato da Yuka",
+  "pt": "Um lubrificante bio de monoi excecional, certificado e aprovado pelo Yuka"
+ },
+ "Pourquoi choisir ce lubrifiant bio monoi ?": {
+  "en": "Why choose this organic monoi lubricant?",
+  "de": "Warum dieses Bio-Gleitmittel Monoi wählen?",
+  "es": "¿Por qué elegir este lubricante bio de monoi?",
+  "it": "Perché scegliere questo lubrificante bio al monoi?",
+  "pt": "Porquê escolher este lubrificante bio de monoi?"
+ },
+ "Gel Lubrifiant Glisse Bio Monoi Divine Xtases 100ml pompe - certifie Bio Organic Yuka 100/100 Fabrique en France": {
+  "en": "Divine Xtases Organic Monoi Glide Lubricant Gel 100ml pump – Bio Organic certified, Yuka 100/100, made in France",
+  "de": "Bio-Gleitgel Monoi Divine Xtases 100 ml Pumpe – Bio Organic zertifiziert, Yuka 100/100, hergestellt in Frankreich",
+  "es": "Gel lubricante deslizante bio monoi Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100, fabricado en Francia",
+  "it": "Gel lubrificante scorrevole bio monoi Divine Xtases 100 ml pompa – certificato Bio Organic, Yuka 100/100, prodotto in Francia",
+  "pt": "Gel lubrificante deslizante bio monoi Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100, fabricado em França"
+ },
+ "Un lubrifiant bio vanille d exception certifie et approuve Yuka": {
+  "en": "An exceptional organic vanilla lubricant, certified and approved by Yuka",
+  "de": "Ein außergewöhnliches Bio-Gleitmittel Vanille, zertifiziert und von Yuka empfohlen",
+  "es": "Un lubricante bio de vainilla excepcional, certificado y aprobado por Yuka",
+  "it": "Un lubrificante bio alla vaniglia eccezionale, certificato e approvato da Yuka",
+  "pt": "Um lubrificante bio de baunilha excecional, certificado e aprovado pelo Yuka"
+ },
+ "Pourquoi choisir ce lubrifiant bio neutre vanille ?": {
+  "en": "Why choose this organic vanilla lubricant?",
+  "de": "Warum dieses Bio-Gleitmittel Vanille wählen?",
+  "es": "¿Por qué elegir este lubricante bio de vainilla?",
+  "it": "Perché scegliere questo lubrificante bio alla vaniglia?",
+  "pt": "Porquê escolher este lubrificante bio de baunilha?"
+ },
+ "Gel Lubrifiant Glisse Bio Vanille Divine Xtases 100ml pompe - certifie Bio Organic Yuka 100/100 Fabrique en France": {
+  "en": "Divine Xtases Organic Vanilla Glide Lubricant Gel 100ml pump – Bio Organic certified, Yuka 100/100, made in France",
+  "de": "Bio-Gleitgel Vanille Divine Xtases 100 ml Pumpe – Bio Organic zertifiziert, Yuka 100/100, hergestellt in Frankreich",
+  "es": "Gel lubricante deslizante bio vainilla Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100, fabricado en Francia",
+  "it": "Gel lubrificante scorrevole bio vaniglia Divine Xtases 100 ml pompa – certificato Bio Organic, Yuka 100/100, prodotto in Francia",
+  "pt": "Gel lubrificante deslizante bio baunilha Divine Xtases 100 ml bomba – certificado Bio Organic, Yuka 100/100, fabricado em França"
+ },
+ "Aller au contenu": {
+  "en": "Skip to content",
+  "de": "Zum Inhalt springen",
+  "es": "Ir al contenido",
+  "it": "Vai al contenuto",
+  "pt": "Ir para o conteúdo"
+ },
+ "LIVRAISON": {
+  "en": "DELIVERY",
+  "de": "VERSAND",
+  "es": "ENVÍO",
+  "it": "SPEDIZIONE",
+  "pt": "ENTREGA"
+ },
+ "Livraison": {
+  "en": "Delivery",
+  "de": "Versand",
+  "es": "Envío",
+  "it": "Spedizione",
+  "pt": "Entrega"
+ },
+ "Gel Lubrifiant Bio parfum Coco Divine Xtases 100ml certifie Bio Organic Yuka 100/100": {
+  "en": "Divine Xtases Organic Coconut Lubricant Gel 100ml, Bio Organic certified, Yuka 100/100",
+  "de": "Bio-Gleitgel Kokos Divine Xtases 100 ml, Bio Organic zertifiziert, Yuka 100/100",
+  "es": "Gel lubricante bio aroma coco Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100",
+  "it": "Gel lubrificante bio al cocco Divine Xtases 100 ml, certificato Bio Organic, Yuka 100/100",
+  "pt": "Gel lubrificante bio aroma coco Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100"
+ },
+ "Gel Lubrifiant Bio Vanille Divine Xtases 100ml certifie Bio Organic Yuka 100/100": {
+  "en": "Divine Xtases Organic Vanilla Lubricant Gel 100ml, Bio Organic certified, Yuka 100/100",
+  "de": "Bio-Gleitgel Vanille Divine Xtases 100 ml, Bio Organic zertifiziert, Yuka 100/100",
+  "es": "Gel lubricante bio vainilla Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100",
+  "it": "Gel lubrificante bio alla vaniglia Divine Xtases 100 ml, certificato Bio Organic, Yuka 100/100",
+  "pt": "Gel lubrificante bio baunilha Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100"
+ },
+ "Gel Lubrifiant Bio Neutre Sans Parfum Divine Xtases 100ml certifie Bio Organic Yuka 100/100": {
+  "en": "Divine Xtases Unscented Organic Lubricant Gel 100ml, Bio Organic certified, Yuka 100/100",
+  "de": "Bio-Gleitgel neutral ohne Duft Divine Xtases 100 ml, Bio Organic zertifiziert, Yuka 100/100",
+  "es": "Gel lubricante bio neutro sin perfume Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100",
+  "it": "Gel lubrificante bio neutro senza profumo Divine Xtases 100 ml, certificato Bio Organic, Yuka 100/100",
+  "pt": "Gel lubrificante bio neutro sem perfume Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100"
+ },
+ "Gel lubrifiant anal bio 100 ml glisse longue durée fabriqué en France": {
+  "en": "Organic anal lubricant gel 100 ml, long-lasting glide, made in France",
+  "de": "Bio-Anal-Gleitgel 100 ml, lang anhaltendes Gleiten, hergestellt in Frankreich",
+  "es": "Gel lubricante anal bio 100 ml, deslizamiento duradero, fabricado en Francia",
+  "it": "Gel lubrificante anale bio 100 ml, scorrimento duraturo, prodotto in Francia",
+  "pt": "Gel lubrificante anal bio 100 ml, deslize duradouro, fabricado em França"
+ },
+ "Gel orgasmique stimulant féminin bio au calendula 50 ml fabriqué en France": {
+  "en": "Organic female stimulating orgasm gel with calendula 50 ml, made in France",
+  "de": "Bio-Stimulationsgel für Frauen mit Calendula 50 ml, hergestellt in Frankreich",
+  "es": "Gel orgásmico estimulante femenino bio con caléndula 50 ml, fabricado en Francia",
+  "it": "Gel orgasmico stimolante femminile bio alla calendula 50 ml, prodotto in Francia",
+  "pt": "Gel orgásmico estimulante feminino bio com calêndula 50 ml, fabricado em França"
+ },
+ "Gel Lubrifiant Bio Neutre Framboise Divine Xtases 100ml certifie Bio Organic Yuka 100/100": {
+  "en": "Divine Xtases Organic Raspberry Lubricant Gel 100ml, Bio Organic certified, Yuka 100/100",
+  "de": "Bio-Gleitgel Himbeere Divine Xtases 100 ml, Bio Organic zertifiziert, Yuka 100/100",
+  "es": "Gel lubricante bio frambuesa Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100",
+  "it": "Gel lubrificante bio al lampone Divine Xtases 100 ml, certificato Bio Organic, Yuka 100/100",
+  "pt": "Gel lubrificante bio framboesa Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100"
+ },
+ "Gel Lubrifiant Bio Neutre Monoi Divine Xtases 100ml certifie Bio Organic Yuka 100/100": {
+  "en": "Divine Xtases Organic Monoi Lubricant Gel 100ml, Bio Organic certified, Yuka 100/100",
+  "de": "Bio-Gleitgel Monoi Divine Xtases 100 ml, Bio Organic zertifiziert, Yuka 100/100",
+  "es": "Gel lubricante bio monoi Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100",
+  "it": "Gel lubrificante bio al monoi Divine Xtases 100 ml, certificato Bio Organic, Yuka 100/100",
+  "pt": "Gel lubrificante bio monoi Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100"
+ },
+ "Gel Lubrifiant Bio Caramel Beurre Sale Divine Xtases 100ml certifie Bio Organic Yuka 100/100": {
+  "en": "Divine Xtases Organic Salted Caramel Lubricant Gel 100ml, Bio Organic certified, Yuka 100/100",
+  "de": "Bio-Gleitgel Salzkaramell Divine Xtases 100 ml, Bio Organic zertifiziert, Yuka 100/100",
+  "es": "Gel lubricante bio caramelo salado Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100",
+  "it": "Gel lubrificante bio al caramello salato Divine Xtases 100 ml, certificato Bio Organic, Yuka 100/100",
+  "pt": "Gel lubrificante bio caramelo salgado Divine Xtases 100 ml, certificado Bio Organic, Yuka 100/100"
+ },
+ "Coffret bien-être intime bio - huile de massage comestible, lubrifiant naturel et préservatifs ultra-fins, fabriqué en France": {
+  "en": "Organic intimate wellbeing gift box – edible massage oil, natural lubricant and ultra-thin condoms, made in France",
+  "de": "Bio-Geschenkset intimes Wohlbefinden – essbares Massageöl, natürliches Gleitmittel und ultradünne Kondome, hergestellt in Frankreich",
+  "es": "Cofre bienestar íntimo bio – aceite de masaje comestible, lubricante natural y preservativos ultrafinos, fabricado en Francia",
+  "it": "Cofanetto benessere intimo bio – olio da massaggio commestibile, lubrificante naturale e preservativi ultrasottili, prodotto in Francia",
+  "pt": "Coffret bem-estar íntimo bio – óleo de massagem comestível, lubrificante natural e preservativos ultrafinos, fabricado em França"
+ },
+ "Huile de massage Monoï BIO 100ml Divine Xtases comestible hydratante à l'argan fabriquée en France": {
+  "en": "Divine Xtases ORGANIC Monoï massage oil 100ml, edible and moisturising with argan, made in France",
+  "de": "BIO-Massageöl Monoï Divine Xtases 100 ml, essbar und feuchtigkeitsspendend mit Argan, hergestellt in Frankreich",
+  "es": "Aceite de masaje Monoï BIO 100 ml Divine Xtases, comestible e hidratante con argán, fabricado en Francia",
+  "it": "Olio da massaggio Monoï BIO 100 ml Divine Xtases, commestibile e idratante all'argan, prodotto in Francia",
+  "pt": "Óleo de massagem Monoï BIO 100 ml Divine Xtases, comestível e hidratante com argão, fabricado em França"
+ },
+ "Huile de massage Noix de Coco BIO 100ml Divine Xtases comestible hydratante à la noix de coco fabriquée en France": {
+  "en": "Divine Xtases ORGANIC Coconut massage oil 100ml, edible and moisturising with coconut, made in France",
+  "de": "BIO-Massageöl Kokos Divine Xtases 100 ml, essbar und feuchtigkeitsspendend mit Kokos, hergestellt in Frankreich",
+  "es": "Aceite de masaje Coco BIO 100 ml Divine Xtases, comestible e hidratante con coco, fabricado en Francia",
+  "it": "Olio da massaggio Cocco BIO 100 ml Divine Xtases, commestibile e idratante al cocco, prodotto in Francia",
+  "pt": "Óleo de massagem Coco BIO 100 ml Divine Xtases, comestível e hidratante com coco, fabricado em França"
+ },
+ "Huile de massage Fruit de la Passion BIO 100ml Divine Xtases comestible hydratante fabriquée en France": {
+  "en": "Divine Xtases ORGANIC Passion Fruit massage oil 100ml, edible and moisturising, made in France",
+  "de": "BIO-Massageöl Passionsfrucht Divine Xtases 100 ml, essbar und feuchtigkeitsspendend, hergestellt in Frankreich",
+  "es": "Aceite de masaje Fruta de la Pasión BIO 100 ml Divine Xtases, comestible e hidratante, fabricado en Francia",
+  "it": "Olio da massaggio Frutto della Passione BIO 100 ml Divine Xtases, commestibile e idratante, prodotto in Francia",
+  "pt": "Óleo de massagem Maracujá BIO 100 ml Divine Xtases, comestível e hidratante, fabricado em França"
+ },
+ "Huile de massage Pêche Blanche BIO 100ml Divine Xtases comestible hydratante fabriquée en France": {
+  "en": "Divine Xtases ORGANIC White Peach massage oil 100ml, edible and moisturising, made in France",
+  "de": "BIO-Massageöl Weißer Pfirsich Divine Xtases 100 ml, essbar und feuchtigkeitsspendend, hergestellt in Frankreich",
+  "es": "Aceite de masaje Melocotón Blanco BIO 100 ml Divine Xtases, comestible e hidratante, fabricado en Francia",
+  "it": "Olio da massaggio Pesca Bianca BIO 100 ml Divine Xtases, commestibile e idratante, prodotto in Francia",
+  "pt": "Óleo de massagem Pêssego Branco BIO 100 ml Divine Xtases, comestível e hidratante, fabricado em França"
+ },
+ "Huile de massage Barbe à Papa BIO 100ml Divine Xtases comestible hydratante fabriquée en France": {
+  "en": "Divine Xtases ORGANIC Candy Floss massage oil 100ml, edible and moisturising, made in France",
+  "de": "BIO-Massageöl Zuckerwatte Divine Xtases 100 ml, essbar und feuchtigkeitsspendend, hergestellt in Frankreich",
+  "es": "Aceite de masaje Algodón de Azúcar BIO 100 ml Divine Xtases, comestible e hidratante, fabricado en Francia",
+  "it": "Olio da massaggio Zucchero Filato BIO 100 ml Divine Xtases, commestibile e idratante, prodotto in Francia",
+  "pt": "Óleo de massagem Algodão-Doce BIO 100 ml Divine Xtases, comestível e hidratante, fabricado em França"
+ },
+ "Lingettes hydratantes intimes EasyGlide avec lubrifiant et huiles végétales, sachet refermable de 25 lingettes": {
+  "en": "EasyGlide moisturising intimate wipes with lubricant and plant oils, resealable pack of 25 wipes",
+  "de": "EasyGlide feuchtigkeitsspendende Intimtücher mit Gleitmittel und Pflanzenölen, wiederverschließbarer Beutel mit 25 Tüchern",
+  "es": "Toallitas íntimas hidratantes EasyGlide con lubricante y aceites vegetales, bolsa resellable de 25 toallitas",
+  "it": "Salviette intime idratanti EasyGlide con lubrificante e oli vegetali, confezione richiudibile da 25 salviette",
+  "pt": "Toalhetes íntimos hidratantes EasyGlide com lubrificante e óleos vegetais, embalagem refechável de 25 toalhetes"
+ },
+ "Lingettes nettoyantes EasyGlide pour sextoys à l'aloe vera, sachet refermable de 25 lingettes": {
+  "en": "EasyGlide sex toy cleansing wipes with aloe vera, resealable pack of 25 wipes",
+  "de": "EasyGlide Reinigungstücher für Sextoys mit Aloe vera, wiederverschließbarer Beutel mit 25 Tüchern",
+  "es": "Toallitas limpiadoras EasyGlide para juguetes sexuales con aloe vera, bolsa resellable de 25 toallitas",
+  "it": "Salviette detergenti EasyGlide per sex toys all'aloe vera, confezione richiudibile da 25 salviette",
+  "pt": "Toalhetes de limpeza EasyGlide para brinquedos sexuais com aloé vera, embalagem refechável de 25 toalhetes"
+ },
+ "Gel Lubrifiant Intime Cannabis Premium Orgie 50ml": {
+  "en": "Orgie Premium Cannabis Intimate Lubricant Gel 50ml",
+  "de": "Intim-Gleitgel Cannabis Premium Orgie 50 ml",
+  "es": "Gel lubricante íntimo Cannabis Premium Orgie 50 ml",
+  "it": "Gel lubrificante intimo Cannabis Premium Orgie 50 ml",
+  "pt": "Gel lubrificante íntimo Cannabis Premium Orgie 50 ml"
+ },
+ "Gel Lubrifiant Intime Barbe à Papa Premium Orgie 100ml": {
+  "en": "Orgie Premium Candy Floss Intimate Lubricant Gel 100ml",
+  "de": "Intim-Gleitgel Zuckerwatte Premium Orgie 100 ml",
+  "es": "Gel lubricante íntimo Algodón de Azúcar Premium Orgie 100 ml",
+  "it": "Gel lubrificante intimo Zucchero Filato Premium Orgie 100 ml",
+  "pt": "Gel lubrificante íntimo Algodão-Doce Premium Orgie 100 ml"
+ },
+ "Gel Lubrifiant Intime Chocolat Premium Orgie 100ml": {
+  "en": "Orgie Premium Chocolate Intimate Lubricant Gel 100ml",
+  "de": "Intim-Gleitgel Schokolade Premium Orgie 100 ml",
+  "es": "Gel lubricante íntimo Chocolate Premium Orgie 100 ml",
+  "it": "Gel lubrificante intimo Cioccolato Premium Orgie 100 ml",
+  "pt": "Gel lubrificante íntimo Chocolate Premium Orgie 100 ml"
+ },
+ "Gel Lubrifiant Intime Fraise Premium Orgie 100ml": {
+  "en": "Orgie Premium Strawberry Intimate Lubricant Gel 100ml",
+  "de": "Intim-Gleitgel Erdbeere Premium Orgie 100 ml",
+  "es": "Gel lubricante íntimo Fresa Premium Orgie 100 ml",
+  "it": "Gel lubrificante intimo Fragola Premium Orgie 100 ml",
+  "pt": "Gel lubrificante íntimo Morango Premium Orgie 100 ml"
+ },
+ "Gel Lubrifiant Intime Pink Star Sangria 60ml": {
+  "en": "Pink Star Sangria Intimate Lubricant Gel 60ml",
+  "de": "Intim-Gleitgel Pink Star Sangria 60 ml",
+  "es": "Gel lubricante íntimo Pink Star Sangría 60 ml",
+  "it": "Gel lubrificante intimo Pink Star Sangria 60 ml",
+  "pt": "Gel lubrificante íntimo Pink Star Sangria 60 ml"
+ },
+ "Gel Lubrifiant Intime Pink Star Cerise 60ml": {
+  "en": "Pink Star Cherry Intimate Lubricant Gel 60ml",
+  "de": "Intim-Gleitgel Pink Star Kirsche 60 ml",
+  "es": "Gel lubricante íntimo Pink Star Cereza 60 ml",
+  "it": "Gel lubrificante intimo Pink Star Ciliegia 60 ml",
+  "pt": "Gel lubrificante íntimo Pink Star Cereja 60 ml"
+ },
+ "Gel Lubrifiant Intime Pink Star Fraise Chocolat 60ml": {
+  "en": "Pink Star Strawberry-Chocolate Intimate Lubricant Gel 60ml",
+  "de": "Intim-Gleitgel Pink Star Erdbeer-Schoko 60 ml",
+  "es": "Gel lubricante íntimo Pink Star Fresa-Chocolate 60 ml",
+  "it": "Gel lubrificante intimo Pink Star Fragola-Cioccolato 60 ml",
+  "pt": "Gel lubrificante íntimo Pink Star Morango-Chocolate 60 ml"
+ },
+ "Gel Lubrifiant Intime Orgie Piña Colada 50ml France": {
+  "en": "Orgie Piña Colada Intimate Lubricant Gel 50ml",
+  "de": "Intim-Gleitgel Orgie Piña Colada 50 ml",
+  "es": "Gel lubricante íntimo Orgie Piña Colada 50 ml",
+  "it": "Gel lubrificante intimo Orgie Piña Colada 50 ml",
+  "pt": "Gel lubrificante íntimo Orgie Piña Colada 50 ml"
+ },
+ "Le Flateur Stimulateur Clitoridien Silencieux Premium France": {
+  "en": "Le Flateur premium silent clitoral stimulator",
+  "de": "Le Flateur leiser Premium-Klitorisstimulator",
+  "es": "Le Flateur estimulador de clítoris silencioso premium",
+  "it": "Le Flateur stimolatore clitorideo silenzioso premium",
+  "pt": "Le Flateur estimulador de clitóris silencioso premium"
+ },
+ "Le Flateur – Stimulateur Clitoridien Silencieux vue principale": {
+  "en": "Le Flateur – silent clitoral stimulator, main view",
+  "de": "Le Flateur – leiser Klitorisstimulator, Hauptansicht",
+  "es": "Le Flateur – estimulador de clítoris silencioso, vista principal",
+  "it": "Le Flateur – stimolatore clitorideo silenzioso, vista principale",
+  "pt": "Le Flateur – estimulador de clitóris silencioso, vista principal"
+ },
+ "Gel Lubrifiant Intime Chocolat Orgie – gel lubrifiant intime gourmand": {
+  "en": "Orgie Chocolate Intimate Lubricant Gel – indulgent intimate lubricant",
+  "de": "Intim-Gleitgel Schokolade Orgie – genussvolles Intim-Gleitgel",
+  "es": "Gel lubricante íntimo Chocolate Orgie – gel lubricante íntimo goloso",
+  "it": "Gel lubrificante intimo Cioccolato Orgie – gel lubrificante intimo goloso",
+  "pt": "Gel lubrificante íntimo Chocolate Orgie – gel lubrificante íntimo guloso"
+ },
+ "Gel Lubrifiant Intime Chocolat Orgie – texture douce non collante": {
+  "en": "Orgie Chocolate Intimate Lubricant Gel – soft, non-sticky texture",
+  "de": "Intim-Gleitgel Schokolade Orgie – sanfte, nicht klebende Textur",
+  "es": "Gel lubricante íntimo Chocolate Orgie – textura suave no pegajosa",
+  "it": "Gel lubrificante intimo Cioccolato Orgie – texture morbida non appiccicosa",
+  "pt": "Gel lubrificante íntimo Chocolate Orgie – textura suave não pegajosa"
+ },
+ "Gel Lubrifiant Intime Chocolat Orgie – vue packaging complet": {
+  "en": "Orgie Chocolate Intimate Lubricant Gel – full packaging view",
+  "de": "Intim-Gleitgel Schokolade Orgie – Ansicht der Verpackung",
+  "es": "Gel lubricante íntimo Chocolate Orgie – vista del embalaje completo",
+  "it": "Gel lubrificante intimo Cioccolato Orgie – vista della confezione completa",
+  "pt": "Gel lubrificante íntimo Chocolate Orgie – vista da embalagem completa"
+ },
+ "Gel Lubrifiant Intime Fraise Orgie – gel lubrifiant intime gourmand": {
+  "en": "Orgie Strawberry Intimate Lubricant Gel – indulgent intimate lubricant",
+  "de": "Intim-Gleitgel Erdbeere Orgie – genussvolles Intim-Gleitgel",
+  "es": "Gel lubricante íntimo Fresa Orgie – gel lubricante íntimo goloso",
+  "it": "Gel lubrificante intimo Fragola Orgie – gel lubrificante intimo goloso",
+  "pt": "Gel lubrificante íntimo Morango Orgie – gel lubrificante íntimo guloso"
+ },
+ "Gel Lubrifiant Intime Fraise Orgie – texture douce non collante": {
+  "en": "Orgie Strawberry Intimate Lubricant Gel – soft, non-sticky texture",
+  "de": "Intim-Gleitgel Erdbeere Orgie – sanfte, nicht klebende Textur",
+  "es": "Gel lubricante íntimo Fresa Orgie – textura suave no pegajosa",
+  "it": "Gel lubrificante intimo Fragola Orgie – texture morbida non appiccicosa",
+  "pt": "Gel lubrificante íntimo Morango Orgie – textura suave não pegajosa"
+ },
+ "Gel Lubrifiant Intime Fraise Orgie – vue packaging complet": {
+  "en": "Orgie Strawberry Intimate Lubricant Gel – full packaging view",
+  "de": "Intim-Gleitgel Erdbeere Orgie – Ansicht der Verpackung",
+  "es": "Gel lubricante íntimo Fresa Orgie – vista del embalaje completo",
+  "it": "Gel lubrificante intimo Fragola Orgie – vista della confezione completa",
+  "pt": "Gel lubrificante íntimo Morango Orgie – vista da embalagem completa"
+ },
+ "Gel Lubrifiant Intime Barbe à Papa Orgie – gel lubrifiant intime gourmand": {
+  "en": "Orgie Candy Floss Intimate Lubricant Gel – indulgent intimate lubricant",
+  "de": "Intim-Gleitgel Zuckerwatte Orgie – genussvolles Intim-Gleitgel",
+  "es": "Gel lubricante íntimo Algodón de Azúcar Orgie – gel lubricante íntimo goloso",
+  "it": "Gel lubrificante intimo Zucchero Filato Orgie – gel lubrificante intimo goloso",
+  "pt": "Gel lubrificante íntimo Algodão-Doce Orgie – gel lubrificante íntimo guloso"
+ },
+ "Gel Lubrifiant Intime Barbe à Papa Orgie – texture douce non collante": {
+  "en": "Orgie Candy Floss Intimate Lubricant Gel – soft, non-sticky texture",
+  "de": "Intim-Gleitgel Zuckerwatte Orgie – sanfte, nicht klebende Textur",
+  "es": "Gel lubricante íntimo Algodón de Azúcar Orgie – textura suave no pegajosa",
+  "it": "Gel lubrificante intimo Zucchero Filato Orgie – texture morbida non appiccicosa",
+  "pt": "Gel lubrificante íntimo Algodão-Doce Orgie – textura suave não pegajosa"
+ },
+ "Gel Lubrifiant Intime Barbe à Papa Orgie – vue packaging complet": {
+  "en": "Orgie Candy Floss Intimate Lubricant Gel – full packaging view",
+  "de": "Intim-Gleitgel Zuckerwatte Orgie – Ansicht der Verpackung",
+  "es": "Gel lubricante íntimo Algodón de Azúcar Orgie – vista del embalaje completo",
+  "it": "Gel lubrificante intimo Zucchero Filato Orgie – vista della confezione completa",
+  "pt": "Gel lubrificante íntimo Algodão-Doce Orgie – vista da embalagem completa"
+ },
+ "Gel Lubrifiant Intime Orgie Piña Colada – vue principale": {
+  "en": "Orgie Piña Colada Intimate Lubricant Gel – main view",
+  "de": "Intim-Gleitgel Orgie Piña Colada – Hauptansicht",
+  "es": "Gel lubricante íntimo Orgie Piña Colada – vista principal",
+  "it": "Gel lubrificante intimo Orgie Piña Colada – vista principale",
+  "pt": "Gel lubrificante íntimo Orgie Piña Colada – vista principal"
+ },
+ "Gel lubrifiant intime Pink Star Fraise Chocolat vue principale": {
+  "en": "Pink Star Strawberry-Chocolate intimate lubricant gel, main view",
+  "de": "Intim-Gleitgel Pink Star Erdbeer-Schoko, Hauptansicht",
+  "es": "Gel lubricante íntimo Pink Star Fresa-Chocolate, vista principal",
+  "it": "Gel lubrificante intimo Pink Star Fragola-Cioccolato, vista principale",
+  "pt": "Gel lubrificante íntimo Pink Star Morango-Chocolate, vista principal"
+ },
+ "Gel lubrifiant intime Pink Star Sangria vue principale": {
+  "en": "Pink Star Sangria intimate lubricant gel, main view",
+  "de": "Intim-Gleitgel Pink Star Sangria, Hauptansicht",
+  "es": "Gel lubricante íntimo Pink Star Sangría, vista principal",
+  "it": "Gel lubrificante intimo Pink Star Sangria, vista principale",
+  "pt": "Gel lubrificante íntimo Pink Star Sangria, vista principal"
+ },
+ "Gel lubrifiant intime Pink Star Cerise vue principale": {
+  "en": "Pink Star Cherry intimate lubricant gel, main view",
+  "de": "Intim-Gleitgel Pink Star Kirsche, Hauptansicht",
+  "es": "Gel lubricante íntimo Pink Star Cereza, vista principal",
+  "it": "Gel lubrificante intimo Pink Star Ciliegia, vista principale",
+  "pt": "Gel lubrificante íntimo Pink Star Cereja, vista principal"
+ },
+ "Renoncer au contrat": {
+  "en": "Withdraw from the contract",
+  "de": "Vom Vertrag zurücktreten",
+  "es": "Desistir del contrato",
+  "it": "Recedere dal contratto",
+  "pt": "Desistir do contrato"
+ },
+ "Tanga taille haute en dentelle bleue femme lacé au dos": {
+  "en": "Women's high-waisted blue lace thong, laced at the back",
+  "de": "Hoch geschnittener Damen-Tanga aus blauer Spitze mit Schnürung am Rücken",
+  "es": "Tanga de talle alto de encaje azul para mujer, con cordones en la espalda",
+  "it": "Tanga a vita alta in pizzo blu da donna, allacciato sul retro",
+  "pt": "Tanga de cintura alta em renda azul para mulher, atado nas costas"
+ },
+ "Huile de massage Barbe à Papa BIO 100ml Divine Xtases comestible hydratante à la cire d'abeille fabriquée en France": {
+  "en": "Divine Xtases ORGANIC Candy Floss massage oil 100ml, edible and moisturising with beeswax, made in France",
+  "de": "BIO-Massageöl Zuckerwatte Divine Xtases 100 ml, essbar und feuchtigkeitsspendend mit Bienenwachs, hergestellt in Frankreich",
+  "es": "Aceite de masaje Algodón de Azúcar BIO 100 ml Divine Xtases, comestible e hidratante con cera de abeja, fabricado en Francia",
+  "it": "Olio da massaggio Zucchero Filato BIO 100 ml Divine Xtases, commestibile e idratante alla cera d'api, prodotto in Francia",
+  "pt": "Óleo de massagem Algodão-Doce BIO 100 ml Divine Xtases, comestível e hidratante com cera de abelha, fabricado em França"
+ },
+ "Huile de massage Fruit de la Passion BIO 100ml Divine Xtases comestible hydratante à l'huile de fruit de la passion fabriquée en France": {
+  "en": "Divine Xtases ORGANIC Passion Fruit massage oil 100ml, edible and moisturising with passion fruit oil, made in France",
+  "de": "BIO-Massageöl Passionsfrucht Divine Xtases 100 ml, essbar und feuchtigkeitsspendend mit Passionsfruchtöl, hergestellt in Frankreich",
+  "es": "Aceite de masaje Fruta de la Pasión BIO 100 ml Divine Xtases, comestible e hidratante con aceite de fruta de la pasión, fabricado en Francia",
+  "it": "Olio da massaggio Frutto della Passione BIO 100 ml Divine Xtases, commestibile e idratante all'olio di frutto della passione, prodotto in Francia",
+  "pt": "Óleo de massagem Maracujá BIO 100 ml Divine Xtases, comestível e hidratante com óleo de maracujá, fabricado em França"
+ },
+ "LABELLISÉE NATURE ET PROGRÈS": {
+  "en": "NATURE ET PROGRÈS LABEL",
+  "de": "MIT NATURE-ET-PROGRÈS-LABEL",
+  "es": "CON SELLO NATURE ET PROGRÈS",
+  "it": "MARCHIO NATURE ET PROGRÈS",
+  "pt": "SELO NATURE ET PROGRÈS"
+ },
+ "Huile de massage Pêche Blanche BIO 100ml Divine Xtases comestible hydratante à l'huile de pêche blanche fabriquée en France": {
+  "en": "Divine Xtases ORGANIC White Peach massage oil 100ml, edible and moisturising with white peach oil, made in France",
+  "de": "BIO-Massageöl Weißer Pfirsich Divine Xtases 100 ml, essbar und feuchtigkeitsspendend mit Pfirsichöl, hergestellt in Frankreich",
+  "es": "Aceite de masaje Melocotón Blanco BIO 100 ml Divine Xtases, comestible e hidratante con aceite de melocotón blanco, fabricado en Francia",
+  "it": "Olio da massaggio Pesca Bianca BIO 100 ml Divine Xtases, commestibile e idratante all'olio di pesca bianca, prodotto in Francia",
+  "pt": "Óleo de massagem Pêssego Branco BIO 100 ml Divine Xtases, comestível e hidratante com óleo de pêssego branco, fabricado em França"
+ },
+ "Adresse : 10 Avenue du Maréchal Foch, 06190 Roquebrune-Cap-Martin, France": {
+  "de": "Anschrift: 10 Avenue du Maréchal Foch, 06190 Roquebrune-Cap-Martin, Frankreich"
+ },
+ "Le Flateur vue 1": {
+  "en": "Le Flateur view 1",
+  "de": "Le Flateur Ansicht 1",
+  "es": "Le Flateur vista 1",
+  "it": "Le Flateur vista 1",
+  "pt": "Le Flateur vista 1"
+ },
+ "Le Flateur vue 2": {
+  "en": "Le Flateur view 2",
+  "de": "Le Flateur Ansicht 2",
+  "es": "Le Flateur vista 2",
+  "it": "Le Flateur vista 2",
+  "pt": "Le Flateur vista 2"
+ },
+ "Le Flateur vue 3": {
+  "en": "Le Flateur view 3",
+  "de": "Le Flateur Ansicht 3",
+  "es": "Le Flateur vista 3",
+  "it": "Le Flateur vista 3",
+  "pt": "Le Flateur vista 3"
+ },
+ "Le Flateur vue 4": {
+  "en": "Le Flateur view 4",
+  "de": "Le Flateur Ansicht 4",
+  "es": "Le Flateur vista 4",
+  "it": "Le Flateur vista 4",
+  "pt": "Le Flateur vista 4"
+ },
+ "Le Flateur vue 5": {
+  "en": "Le Flateur view 5",
+  "de": "Le Flateur Ansicht 5",
+  "es": "Le Flateur vista 5",
+  "it": "Le Flateur vista 5",
+  "pt": "Le Flateur vista 5"
+ }
+}

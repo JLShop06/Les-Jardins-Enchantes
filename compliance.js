@@ -134,7 +134,7 @@
     var bar = document.createElement('div');
     bar.className = 'lje-cookie-bar';
     bar.setAttribute('role', 'region');
-    bar.setAttribute('aria-label', 'Bandeau de consentement aux cookies');
+    bar.setAttribute('aria-label', ({fr:'Bandeau de consentement aux cookies',en:'Cookie consent banner',de:'Cookie-Einwilligungsbanner',es:'Aviso de consentimiento de cookies',it:'Banner di consenso ai cookie',pt:'Aviso de consentimento de cookies'})[(function(){try{var m=location.pathname.match(/^\/(pt|es|de|it|en)(\/|$)/);return m?m[1]:(localStorage.getItem('lang')||'fr');}catch(e){return 'fr';}})()]||'Bandeau de consentement aux cookies');
     bar.innerHTML = ''
       + '<div class="lje-cookie-inner">'
       + '  <div class="lje-cookie-text">'
