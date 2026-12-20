@@ -521,5 +521,27 @@
       "title": "Lubrificante bio: ler o rótulo e a composição",
       "description": "Descodificar a lista INCI de um lubrificante bio, identificar os ingredientes a evitar, compreender os selos e saber se a fórmula é compatível com preservativos."
     }
+  },
+  "blog-quantite-lubrifiant.html": {
+    "pt": {
+      "title": "Quanto lubrificante usar e como aplicá-lo bem?",
+      "description": "Que quantidade de lubrificante usar, como aplicá-lo, quando voltar a aplicar e os erros comuns a evitar: o guia prático para um conforto ideal."
+    },
+    "it": {
+      "title": "Quanto lubrificante usare e come applicarlo bene?",
+      "description": "Quanto lubrificante usare, come applicarlo, quando aggiungerne e gli errori comuni da evitare: la guida pratica per un comfort ottimale."
+    },
+    "es": {
+      "title": "¿Cuánto lubricante usar y cómo aplicarlo bien?",
+      "description": "Qué cantidad de lubricante usar, cómo aplicarlo, cuándo volver a aplicarlo y los errores frecuentes que evitar: la guía práctica para un confort óptimo."
+    },
+    "de": {
+      "title": "Wie viel Gleitmittel verwenden und wie richtig auftragen?",
+      "description": "Wie viel Gleitmittel, wie auftragen, wann nachlegen und welche häufigen Fehler vermeiden: der praktische Ratgeber für optimalen Komfort."
+    },
+    "en": {
+      "title": "How Much Lubricant to Use and How to Apply It",
+      "description": "How much lubricant to use, how to apply it, when to reapply and common mistakes to avoid: the practical guide to optimal comfort."
+    }
   }
 }
