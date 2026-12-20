@@ -1,0 +1,500 @@
+{
+ "_readme": "Textes FR propres aux donnees structurees JSON-LD -> traductions. Utilise par tools/build-static-i18n.js (localizeJsonLd).",
+ "Cockrings & Anneaux vibrants": {
+  "en": "Cock rings & vibrating rings",
+  "de": "Penisringe & Vibrationsringe",
+  "es": "Anillos peneanos y anillos vibradores",
+  "it": "Anelli fallici e anelli vibranti",
+  "pt": "Anéis penianos e anéis vibratórios"
+ },
+ "Plugs & Jeux anaux": {
+  "en": "Plugs & anal play",
+  "de": "Plugs & Analspiele",
+  "es": "Plugs y juegos anales",
+  "it": "Plug e giochi anali",
+  "pt": "Plugs e jogos anais"
+ },
+ "Un lubrifiant à base d'eau, compatible avec tous les matériaux y compris le silicone.": {
+  "en": "A water-based lubricant, compatible with all materials including silicone.",
+  "de": "Ein Gleitmittel auf Wasserbasis, verträglich mit allen Materialien einschließlich Silikon.",
+  "es": "Un lubricante a base de agua, compatible con todos los materiales, incluida la silicona.",
+  "it": "Un lubrificante a base d'acqua, compatibile con tutti i materiali, compreso il silicone.",
+  "pt": "Um lubrificante à base de água, compatível com todos os materiais, incluindo o silicone."
+ },
+ "Avant et après chaque usage avec de l'eau tiède et un savon doux, puis séchez-le et rangez-le au sec.": {
+  "en": "Before and after each use with lukewarm water and a mild soap, then dry it and store it somewhere dry.",
+  "de": "Vor und nach jeder Anwendung mit lauwarmem Wasser und milder Seife reinigen, dann trocknen und trocken aufbewahren.",
+  "es": "Antes y después de cada uso con agua tibia y un jabón suave; después, séquelo y guárdelo en un lugar seco.",
+  "it": "Prima e dopo ogni utilizzo con acqua tiepida e un sapone delicato, poi asciugalo e riponilo all'asciutto.",
+  "pt": "Antes e depois de cada utilização com água morna e um sabão suave; depois, seque-o e guarde-o num local seco."
+ },
+ "Oui, la livraison se fait dans un emballage neutre pour préserver votre confidentialité.": {
+  "en": "Yes, delivery is made in plain packaging to protect your privacy.",
+  "de": "Ja, die Lieferung erfolgt in einer neutralen Verpackung, um Ihre Privatsphäre zu schützen.",
+  "es": "Sí, la entrega se realiza en un embalaje neutro para preservar su confidencialidad.",
+  "it": "Sì, la consegna avviene in un imballaggio neutro per tutelare la tua riservatezza.",
+  "pt": "Sim, a entrega é feita numa embalagem neutra para preservar a sua confidencialidade."
+ },
+ "Comment choisir son premier sextoy": {
+  "en": "How to choose your first sex toy",
+  "de": "Wie wählt man sein erstes Sextoy",
+  "es": "Cómo elegir tu primer juguete sexual",
+  "it": "Come scegliere il tuo primo sex toy",
+  "pt": "Como escolher o seu primeiro brinquedo sexual"
+ },
+ "Oui. En positionnant le moteur vers l'avant, un anneau vibrant stimule le clitoris pendant le rapport, pour un plaisir partagé.": {
+  "en": "Yes. With the motor positioned towards the front, a vibrating ring stimulates the clitoris during intercourse, for shared pleasure.",
+  "de": "Ja. Wenn der Motor nach vorne zeigt, stimuliert ein Vibrationsring beim Verkehr die Klitoris – für gemeinsamen Genuss.",
+  "es": "Sí. Con el motor orientado hacia delante, un anillo vibrador estimula el clítoris durante la relación, para un placer compartido.",
+  "it": "Sì. Posizionando il motore in avanti, un anello vibrante stimola il clitoride durante il rapporto, per un piacere condiviso.",
+  "pt": "Sim. Com o motor virado para a frente, um anel vibratório estimula o clitóris durante a relação, para um prazer partilhado."
+ },
+ "Privilégiez un anneau en silicone extensible qui s'adapte à la plupart des morphologies. Il doit être ferme mais jamais douloureux.": {
+  "en": "Choose a stretchy silicone ring that adapts to most body types. It should be firm but never painful.",
+  "de": "Wählen Sie einen dehnbaren Silikonring, der sich den meisten Körperformen anpasst. Er sollte fest sitzen, aber niemals schmerzen.",
+  "es": "Elija un anillo de silicona elástica que se adapte a la mayoría de las morfologías. Debe quedar firme pero nunca doloroso.",
+  "it": "Scegli un anello in silicone elastico che si adatti alla maggior parte delle morfologie. Deve essere aderente ma mai doloroso.",
+  "pt": "Prefira um anel de silicone extensível que se adapte à maioria das morfologias. Deve ficar firme, mas nunca doloroso."
+ },
+ "Gel lubrifiant aromatisé": {
+  "en": "Flavoured lubricant gel",
+  "de": "Aromatisiertes Gleitgel",
+  "es": "Gel lubricante aromatizado",
+  "it": "Gel lubrificante aromatizzato",
+  "pt": "Gel lubrificante aromatizado"
+ },
+ "Oui, les gels lubrifiants bio Divine Xtases sont compatibles avec la majorité des sextoys.": {
+  "en": "Yes, Divine Xtases organic lubricant gels are compatible with most sex toys.",
+  "de": "Ja, die Bio-Gleitgele von Divine Xtases sind mit den meisten Sextoys verträglich.",
+  "es": "Sí, los geles lubricantes bio Divine Xtases son compatibles con la mayoría de los juguetes sexuales.",
+  "it": "Sì, i gel lubrificanti bio Divine Xtases sono compatibili con la maggior parte dei sex toys.",
+  "pt": "Sim, os géis lubrificantes bio Divine Xtases são compatíveis com a maioria dos brinquedos sexuais."
+ },
+ "Oui, sa formule sans parabènes, PEG, phénoxyéthanol ni colorants, enrichie en aloe vera et karité, convient aux peaux sensibles.": {
+  "en": "Yes, its formula free from parabens, PEG, phenoxyethanol and colourants, enriched with aloe vera and shea, suits sensitive skin.",
+  "de": "Ja, die Formel ohne Parabene, PEG, Phenoxyethanol und Farbstoffe, angereichert mit Aloe vera und Sheabutter, eignet sich für empfindliche Haut.",
+  "es": "Sí, su fórmula sin parabenos, PEG, fenoxietanol ni colorantes, enriquecida con aloe vera y karité, es apta para pieles sensibles.",
+  "it": "Sì, la sua formula senza parabeni, PEG, fenossietanolo né coloranti, arricchita con aloe vera e karité, è adatta alle pelli sensibili.",
+  "pt": "Sim, a sua fórmula sem parabenos, PEG, fenoxietanol nem corantes, enriquecida com aloé vera e karité, é adequada para peles sensíveis."
+ },
+ "Neutre sans parfum pour la discrétion, ou coco, vanille, framboise, monoï et caramel beurre salé. Tous ont la même base bio.": {
+  "en": "Unscented neutral for discretion, or coconut, vanilla, raspberry, monoï and salted caramel. All share the same organic base.",
+  "de": "Neutral ohne Duft für Diskretion, oder Kokos, Vanille, Himbeere, Monoï und Salzkaramell. Alle haben dieselbe Bio-Basis.",
+  "es": "Neutro sin perfume para mayor discreción, o coco, vainilla, frambuesa, monoï y caramelo salado. Todos tienen la misma base bio.",
+  "it": "Neutro senza profumo per la discrezione, oppure cocco, vaniglia, lampone, monoï e caramello salato. Tutti hanno la stessa base bio.",
+  "pt": "Neutro sem perfume para mais discrição, ou coco, baunilha, framboesa, monoï e caramelo salgado. Todos têm a mesma base bio."
+ },
+ "Gel Lubrifiant Bio : le guide complet": {
+  "en": "Organic Lubricant Gel: the complete guide",
+  "de": "Bio-Gleitgel: der komplette Ratgeber",
+  "es": "Gel lubricante bio: la guía completa",
+  "it": "Gel lubrificante bio: la guida completa",
+  "pt": "Gel lubrificante bio: o guia completo"
+ },
+ "Peut-on utiliser une huile de massage avec un préservatif ?": {
+  "en": "Can you use a massage oil with a condom?",
+  "de": "Kann man ein Massageöl mit einem Kondom verwenden?",
+  "es": "¿Se puede usar un aceite de masaje con un preservativo?",
+  "it": "Si può usare un olio da massaggio con il preservativo?",
+  "pt": "Pode usar-se um óleo de massagem com preservativo?"
+ },
+ "Non. Les corps gras fragilisent le latex et augmentent le risque de rupture. Si vous utilisez un préservatif, interrompez le massage, lavez la zone et passez à un lubrifiant à base d'eau.": {
+  "en": "No. Fats weaken latex and increase the risk of breakage. If you are using a condom, stop the massage, wash the area and switch to a water-based lubricant.",
+  "de": "Nein. Fettstoffe schwächen Latex und erhöhen das Risiko, dass das Kondom reißt. Wenn Sie ein Kondom verwenden, unterbrechen Sie die Massage, waschen Sie die Stelle und wechseln Sie zu einem Gleitmittel auf Wasserbasis.",
+  "es": "No. Las grasas debilitan el látex y aumentan el riesgo de rotura. Si utiliza un preservativo, interrumpa el masaje, lave la zona y pase a un lubricante a base de agua.",
+  "it": "No. I grassi indeboliscono il lattice e aumentano il rischio di rottura. Se usi un preservativo, interrompi il massaggio, lava la zona e passa a un lubrificante a base d'acqua.",
+  "pt": "Não. As gorduras fragilizam o látex e aumentam o risco de rutura. Se usar preservativo, interrompa a massagem, lave a zona e passe para um lubrificante à base de água."
+ },
+ "Une huile de massage peut-elle servir de lubrifiant intime ?": {
+  "en": "Can a massage oil be used as an intimate lubricant?",
+  "de": "Kann ein Massageöl als Intim-Gleitmittel dienen?",
+  "es": "¿Un aceite de masaje puede servir de lubricante íntimo?",
+  "it": "Un olio da massaggio può fare da lubrificante intimo?",
+  "pt": "Um óleo de massagem pode servir de lubrificante íntimo?"
+ },
+ "Ce n'est pas son usage. Une huile de massage est conçue pour la peau, pas pour les muqueuses internes. Pour la lubrification intime, utilisez un gel prévu pour cela.": {
+  "en": "That is not what it is for. A massage oil is designed for the skin, not for internal mucous membranes. For intimate lubrication, use a gel made for that purpose.",
+  "de": "Dafür ist es nicht gedacht. Ein Massageöl ist für die Haut bestimmt, nicht für die inneren Schleimhäute. Verwenden Sie für die intime Befeuchtung ein dafür vorgesehenes Gel.",
+  "es": "No es su uso. Un aceite de masaje está pensado para la piel, no para las mucosas internas. Para la lubricación íntima, utilice un gel previsto para ello.",
+  "it": "Non è il suo uso. Un olio da massaggio è pensato per la pelle, non per le mucose interne. Per la lubrificazione intima, usa un gel previsto a questo scopo.",
+  "pt": "Não é esse o seu uso. Um óleo de massagem foi concebido para a pele, não para as mucosas internas. Para a lubrificação íntima, utilize um gel próprio para isso."
+ },
+ "Les huiles de massage Divine Xtases sont-elles comestibles ?": {
+  "en": "Are Divine Xtases massage oils edible?",
+  "de": "Sind die Massageöle von Divine Xtases essbar?",
+  "es": "¿Los aceites de masaje Divine Xtases son comestibles?",
+  "it": "Gli oli da massaggio Divine Xtases sono commestibili?",
+  "pt": "Os óleos de massagem Divine Xtases são comestíveis?"
+ },
+ "Oui, les cinq parfums sont comestibles et formulés pour être sans danger au contact des lèvres.": {
+  "en": "Yes, all five scents are edible and formulated to be safe on contact with the lips.",
+  "de": "Ja, alle fünf Düfte sind essbar und so formuliert, dass sie bei Kontakt mit den Lippen unbedenklich sind.",
+  "es": "Sí, los cinco aromas son comestibles y están formulados para ser seguros en contacto con los labios.",
+  "it": "Sì, tutte e cinque le fragranze sono commestibili e formulate per essere sicure a contatto con le labbra.",
+  "pt": "Sim, os cinco aromas são comestíveis e formulados para serem seguros em contacto com os lábios."
+ },
+ "Non, la texture est fluide, non grasse et ne tache pas les draps. Une serviette reste néanmoins conseillée pour masser sereinement.": {
+  "en": "No, the texture is fluid, non-greasy and does not stain sheets. A towel is still recommended so you can massage with peace of mind.",
+  "de": "Nein, die Textur ist flüssig, nicht fettend und hinterlässt keine Flecken auf der Bettwäsche. Ein Handtuch ist dennoch empfehlenswert, um entspannt zu massieren.",
+  "es": "No, la textura es fluida, no grasa y no mancha las sábanas. Aun así, se recomienda una toalla para masajear con tranquilidad.",
+  "it": "No, la texture è fluida, non grassa e non macchia le lenzuola. Un asciugamano resta comunque consigliato per massaggiare in tutta tranquillità.",
+  "pt": "Não, a textura é fluida, não oleosa e não mancha os lençóis. Ainda assim, recomenda-se uma toalha para massajar com tranquilidade."
+ },
+ "Quel parfum choisir pour un massage à deux ?": {
+  "en": "Which scent should you choose for a couples massage?",
+  "de": "Welchen Duft wählt man für eine Paarmassage?",
+  "es": "¿Qué aroma elegir para un masaje en pareja?",
+  "it": "Quale fragranza scegliere per un massaggio di coppia?",
+  "pt": "Que aroma escolher para uma massagem a dois?"
+ },
+ "La noix de coco est la plus consensuelle quand les goûts diffèrent, le monoï pour une ambiance d'évasion, le fruit de la passion pour une soirée plus joueuse, la pêche blanche pour un parfum discret et la barbe à papa pour une note franchement gourmande.": {
+  "en": "Coconut is the safest choice when tastes differ, monoï for a getaway mood, passion fruit for a more playful evening, white peach for a subtle scent and candy floss for a truly indulgent note.",
+  "de": "Kokos ist die sicherste Wahl, wenn die Geschmäcker auseinandergehen, Monoï für Urlaubsstimmung, Passionsfrucht für einen verspielteren Abend, weißer Pfirsich für einen dezenten Duft und Zuckerwatte für eine richtig süße Note.",
+  "es": "El coco es el más consensuado cuando los gustos difieren, el monoï para un ambiente de evasión, la fruta de la pasión para una velada más juguetona, el melocotón blanco para un aroma discreto y el algodón de azúcar para una nota francamente golosa.",
+  "it": "Il cocco è il più condiviso quando i gusti sono diversi, il monoï per un'atmosfera di evasione, il frutto della passione per una serata più giocosa, la pesca bianca per un profumo discreto e lo zucchero filato per una nota decisamente golosa.",
+  "pt": "O coco é o mais consensual quando os gostos diferem, o monoï para um ambiente de evasão, o maracujá para uma noite mais brincalhona, o pêssego branco para um aroma discreto e o algodão-doce para uma nota francamente gulosa."
+ },
+ "Quelle quantité d'huile faut-il utiliser ?": {
+  "en": "How much oil should you use?",
+  "de": "Wie viel Öl sollte man verwenden?",
+  "es": "¿Qué cantidad de aceite hay que usar?",
+  "it": "Quanto olio bisogna usare?",
+  "pt": "Que quantidade de óleo se deve usar?"
+ },
+ "Deux à trois pressions de pompe suffisent pour commencer, à réchauffer entre les paumes. On en rajoute ensuite au fil du massage plutôt que tout au début.": {
+  "en": "Two to three pumps are enough to start, warmed between the palms. Then add more as the massage goes on rather than all at the beginning.",
+  "de": "Zwei bis drei Pumpstöße genügen für den Anfang, zwischen den Handflächen angewärmt. Im Laufe der Massage nachlegen statt alles zu Beginn aufzutragen.",
+  "es": "Dos o tres pulsaciones de la bomba bastan para empezar, calentadas entre las palmas. Luego se añade más a lo largo del masaje en lugar de todo al principio.",
+  "it": "Due o tre pressioni della pompa bastano per iniziare, da scaldare tra i palmi. Se ne aggiunge poi durante il massaggio piuttosto che tutto all'inizio.",
+  "pt": "Duas a três pressões da bomba chegam para começar, aquecidas entre as palmas. Depois acrescenta-se ao longo da massagem em vez de tudo no início."
+ },
+ "Oui, grâce à sa texture riche en corps gras, le gel bio offre une glisse plus durable qu'un lubrifiant à base d'eau.": {
+  "en": "Yes, thanks to its texture rich in fats, the organic gel gives a longer-lasting glide than a water-based lubricant.",
+  "de": "Ja, dank seiner fettreichen Textur bietet das Bio-Gel ein länger anhaltendes Gleiten als ein Gleitmittel auf Wasserbasis.",
+  "es": "Sí, gracias a su textura rica en grasas, el gel bio ofrece un deslizamiento más duradero que un lubricante a base de agua.",
+  "it": "Sì, grazie alla sua texture ricca di grassi, il gel bio offre uno scorrimento più duraturo di un lubrificante a base d'acqua.",
+  "pt": "Sim, graças à sua textura rica em gorduras, o gel bio oferece um deslize mais duradouro do que um lubrificante à base de água."
+ },
+ "Le lubrifiant bio Divine Xtases, enrichi en aloe vera et karité et sans parabènes, est pensé pour les peaux sensibles.": {
+  "en": "The Divine Xtases organic lubricant, enriched with aloe vera and shea and free from parabens, is designed for sensitive skin.",
+  "de": "Das Bio-Gleitmittel von Divine Xtases, angereichert mit Aloe vera und Sheabutter und frei von Parabenen, ist für empfindliche Haut gedacht.",
+  "es": "El lubricante bio Divine Xtases, enriquecido con aloe vera y karité y sin parabenos, está pensado para pieles sensibles.",
+  "it": "Il lubrificante bio Divine Xtases, arricchito con aloe vera e karité e senza parabeni, è pensato per le pelli sensibili.",
+  "pt": "O lubrificante bio Divine Xtases, enriquecido com aloé vera e karité e sem parabenos, foi pensado para peles sensíveis."
+ },
+ "Oui, on peut garder un lubrifiant à base d'eau pour les usages avec préservatif et un gel bio pour les moments sans.": {
+  "en": "Yes, you can keep a water-based lubricant for use with condoms and an organic gel for moments without.",
+  "de": "Ja, man kann ein Gleitmittel auf Wasserbasis für die Anwendung mit Kondom und ein Bio-Gel für Momente ohne Kondom bereithalten.",
+  "es": "Sí, se puede tener un lubricante a base de agua para el uso con preservativo y un gel bio para los momentos sin él.",
+  "it": "Sì, si può tenere un lubrificante a base d'acqua per l'uso con il preservativo e un gel bio per i momenti senza.",
+  "pt": "Sim, pode ter um lubrificante à base de água para usar com preservativo e um gel bio para os momentos sem."
+ },
+ "Lubrifiant à base d'eau ou bio : lequel choisir": {
+  "en": "Water-based or organic lubricant: which one to choose",
+  "de": "Gleitmittel auf Wasserbasis oder Bio: welches wählen",
+  "es": "Lubricante a base de agua o bio: cuál elegir",
+  "it": "Lubrificante a base d'acqua o bio: quale scegliere",
+  "pt": "Lubrificante à base de água ou bio: qual escolher"
+ },
+ "Un lubrifiant à base d'eau. Il est compatible avec toutes les matières de préservatifs et avec tous les sextoys. Un lubrifiant à base de silicone convient aussi au latex, mais pas aux sextoys en silicone.": {
+  "en": "A water-based lubricant. It is compatible with all condom materials and all sex toys. A silicone-based lubricant also suits latex, but not silicone sex toys.",
+  "de": "Ein Gleitmittel auf Wasserbasis. Es ist mit allen Kondommaterialien und allen Sextoys verträglich. Ein Gleitmittel auf Silikonbasis eignet sich ebenfalls für Latex, aber nicht für Sextoys aus Silikon.",
+  "es": "Un lubricante a base de agua. Es compatible con todos los materiales de preservativos y con todos los juguetes sexuales. Un lubricante a base de silicona también es apto para el látex, pero no para los juguetes de silicona.",
+  "it": "Un lubrificante a base d'acqua. È compatibile con tutti i materiali dei preservativi e con tutti i sex toys. Un lubrificante a base di silicone è adatto anche al lattice, ma non ai sex toys in silicone.",
+  "pt": "Um lubrificante à base de água. É compatível com todos os materiais de preservativos e com todos os brinquedos sexuais. Um lubrificante à base de silicone também serve para o látex, mas não para brinquedos de silicone."
+ },
+ "Pourquoi ne peut-on pas utiliser d'huile avec un préservatif en latex ?": {
+  "en": "Why can't you use oil with a latex condom?",
+  "de": "Warum darf man kein Öl mit einem Latexkondom verwenden?",
+  "es": "¿Por qué no se puede usar aceite con un preservativo de látex?",
+  "it": "Perché non si può usare l'olio con un preservativo in lattice?",
+  "pt": "Porque não se pode usar óleo com um preservativo de látex?"
+ },
+ "Les corps gras dégradent la structure du latex en quelques minutes. Le préservatif perd sa résistance et le risque de rupture augmente, sans que rien ne soit visible.": {
+  "en": "Fats degrade the structure of latex within minutes. The condom loses its strength and the risk of breakage increases, without anything being visible.",
+  "de": "Fettstoffe zersetzen die Struktur von Latex innerhalb weniger Minuten. Das Kondom verliert seine Belastbarkeit und das Risiko, dass es reißt, steigt, ohne dass etwas zu sehen ist.",
+  "es": "Las grasas degradan la estructura del látex en pocos minutos. El preservativo pierde resistencia y el riesgo de rotura aumenta, sin que nada sea visible.",
+  "it": "I grassi degradano la struttura del lattice in pochi minuti. Il preservativo perde resistenza e il rischio di rottura aumenta, senza che nulla sia visibile.",
+  "pt": "As gorduras degradam a estrutura do látex em poucos minutos. O preservativo perde resistência e o risco de rutura aumenta, sem que nada seja visível."
+ },
+ "Non. Leur base grasse (cire d'abeille, huiles végétales, beurre de karité) les rend incompatibles avec le latex. Ils restent compatibles avec la majorité des sextoys.": {
+  "en": "No. Their oily base (beeswax, vegetable oils, shea butter) makes them incompatible with latex. They remain compatible with most sex toys.",
+  "de": "Nein. Ihre fetthaltige Basis (Bienenwachs, Pflanzenöle, Sheabutter) macht sie mit Latex unverträglich. Mit den meisten Sextoys bleiben sie verträglich.",
+  "es": "No. Su base grasa (cera de abeja, aceites vegetales, manteca de karité) los hace incompatibles con el látex. Siguen siendo compatibles con la mayoría de los juguetes sexuales.",
+  "it": "No. La loro base grassa (cera d'api, oli vegetali, burro di karité) li rende incompatibili con il lattice. Restano compatibili con la maggior parte dei sex toys.",
+  "pt": "Não. A sua base gorda (cera de abelha, óleos vegetais, manteiga de karité) torna-os incompatíveis com o látex. Continuam compatíveis com a maioria dos brinquedos sexuais."
+ },
+ "Oui, avec tous les matériaux : silicone, verre, acier, ABS. C'est la base la plus polyvalente.": {
+  "en": "Yes, with all materials: silicone, glass, steel, ABS. It is the most versatile base.",
+  "de": "Ja, mit allen Materialien: Silikon, Glas, Stahl, ABS. Es ist die vielseitigste Basis.",
+  "es": "Sí, con todos los materiales: silicona, vidrio, acero, ABS. Es la base más polivalente.",
+  "it": "Sì, con tutti i materiali: silicone, vetro, acciaio, ABS. È la base più versatile.",
+  "pt": "Sim, com todos os materiais: silicone, vidro, aço, ABS. É a base mais versátil."
+ },
+ "Peut-on utiliser un lubrifiant silicone sur un sextoy en silicone ?": {
+  "en": "Can you use a silicone lubricant on a silicone sex toy?",
+  "de": "Kann man ein Silikon-Gleitmittel mit einem Sextoy aus Silikon verwenden?",
+  "es": "¿Se puede usar un lubricante de silicona con un juguete de silicona?",
+  "it": "Si può usare un lubrificante al silicone su un sex toy in silicone?",
+  "pt": "Pode usar-se um lubrificante de silicone num brinquedo de silicone?"
+ },
+ "Non. Le lubrifiant silicone attaque la surface du jouet, qui devient collante puis poreuse de façon irréversible. Utilisez un lubrifiant à base d'eau.": {
+  "en": "No. Silicone lubricant attacks the surface of the toy, which becomes sticky and then porous, irreversibly. Use a water-based lubricant.",
+  "de": "Nein. Silikon-Gleitmittel greift die Oberfläche des Toys an, die klebrig und dann dauerhaft porös wird. Verwenden Sie ein Gleitmittel auf Wasserbasis.",
+  "es": "No. El lubricante de silicona ataca la superficie del juguete, que se vuelve pegajosa y luego porosa de forma irreversible. Utilice un lubricante a base de agua.",
+  "it": "No. Il lubrificante al silicone intacca la superficie del giocattolo, che diventa appiccicosa e poi porosa in modo irreversibile. Usa un lubrificante a base d'acqua.",
+  "pt": "Não. O lubrificante de silicone ataca a superfície do brinquedo, que fica pegajosa e depois porosa de forma irreversível. Utilize um lubrificante à base de água."
+ },
+ "Les préservatifs en polyuréthane acceptent-ils les corps gras ?": {
+  "en": "Do polyurethane condoms tolerate fats?",
+  "de": "Vertragen Kondome aus Polyurethan Fettstoffe?",
+  "es": "¿Los preservativos de poliuretano toleran las grasas?",
+  "it": "I preservativi in poliuretano tollerano i grassi?",
+  "pt": "Os preservativos de poliuretano toleram gorduras?"
+ },
+ "Le polyuréthane est réputé insensible aux corps gras, contrairement au latex et au polyisoprène. Vérifiez toutefois toujours la notice du fabricant, qui reste la référence.": {
+  "en": "Polyurethane is considered unaffected by fats, unlike latex and polyisoprene. Always check the manufacturer's leaflet, however, as it remains the reference.",
+  "de": "Polyurethan gilt als unempfindlich gegenüber Fettstoffen, anders als Latex und Polyisopren. Prüfen Sie dennoch immer die Packungsbeilage des Herstellers, die maßgeblich bleibt.",
+  "es": "El poliuretano se considera insensible a las grasas, a diferencia del látex y del poliisopreno. Aun así, consulte siempre el prospecto del fabricante, que sigue siendo la referencia.",
+  "it": "Il poliuretano è ritenuto insensibile ai grassi, a differenza del lattice e del poliisoprene. Controlla comunque sempre il foglietto del produttore, che resta il riferimento.",
+  "pt": "O poliuretano é considerado insensível às gorduras, ao contrário do látex e do poli-isopreno. Verifique, no entanto, sempre o folheto do fabricante, que continua a ser a referência."
+ },
+ "Blog Les Jardins Enchantés": {
+  "en": "Les Jardins Enchantés Blog",
+  "de": "Blog Les Jardins Enchantés",
+  "es": "Blog Les Jardins Enchantés",
+  "it": "Blog Les Jardins Enchantés",
+  "pt": "Blog Les Jardins Enchantés"
+ },
+ "Conseils et guides sur le bien-être intime et le choix des lubrifiants et sextoys.": {
+  "en": "Advice and guides on intimate wellbeing and choosing lubricants and sex toys.",
+  "de": "Tipps und Ratgeber zu intimem Wohlbefinden und zur Wahl von Gleitmitteln und Sextoys.",
+  "es": "Consejos y guías sobre el bienestar íntimo y la elección de lubricantes y juguetes sexuales.",
+  "it": "Consigli e guide sul benessere intimo e sulla scelta di lubrificanti e sex toys.",
+  "pt": "Conselhos e guias sobre o bem-estar íntimo e a escolha de lubrificantes e brinquedos sexuais."
+ },
+ "Huile de massage bio : bien la choisir et l'utiliser en couple": {
+  "en": "Organic massage oil: how to choose it and use it as a couple",
+  "de": "Bio-Massageöl: richtig wählen und als Paar anwenden",
+  "es": "Aceite de masaje bio: cómo elegirlo y usarlo en pareja",
+  "it": "Olio da massaggio bio: sceglierlo bene e usarlo in coppia",
+  "pt": "Óleo de massagem bio: escolhê-lo bem e usá-lo a dois"
+ },
+ "Lubrifiant et préservatif : quelles compatibilités ?": {
+  "en": "Lubricant and condoms: which are compatible?",
+  "de": "Gleitmittel und Kondom: was ist verträglich?",
+  "es": "Lubricante y preservativo: ¿qué compatibilidades?",
+  "it": "Lubrificante e preservativo: quali compatibilità?",
+  "pt": "Lubrificante e preservativo: que compatibilidades?"
+ },
+ "Gels Lubrifiants Bio": {
+  "en": "Organic Lubricant Gels",
+  "de": "Bio-Gleitgele",
+  "es": "Geles lubricantes bio",
+  "it": "Gel lubrificanti bio",
+  "pt": "Géis lubrificantes bio"
+ },
+ "Gel Lubrifiant Anal Bio 100 ml": {
+  "en": "Organic Anal Lubricant Gel 100 ml",
+  "de": "Bio-Anal-Gleitgel 100 ml",
+  "es": "Gel lubricante anal bio 100 ml",
+  "it": "Gel lubrificante anale bio 100 ml",
+  "pt": "Gel lubrificante anal bio 100 ml"
+ },
+ "Gel Stimulant Féminin Bio au Calendula 50 ml": {
+  "en": "Organic Female Stimulating Gel with Calendula 50 ml",
+  "de": "Bio-Stimulationsgel für Frauen mit Calendula 50 ml",
+  "es": "Gel estimulante femenino bio con caléndula 50 ml",
+  "it": "Gel stimolante femminile bio alla calendula 50 ml",
+  "pt": "Gel estimulante feminino bio com calêndula 50 ml"
+ },
+ "Gel Lubrifiant Glisse Bio Caramel Beurre Salé Divine Xtases 100ml": {
+  "en": "Divine Xtases Organic Salted Caramel Glide Lubricant Gel 100ml",
+  "de": "Bio-Gleitgel Salzkaramell Divine Xtases 100 ml",
+  "es": "Gel lubricante deslizante bio caramelo salado Divine Xtases 100 ml",
+  "it": "Gel lubrificante scorrevole bio caramello salato Divine Xtases 100 ml",
+  "pt": "Gel lubrificante deslizante bio caramelo salgado Divine Xtases 100 ml"
+ },
+ "Gel Lubrifiant Glisse Bio Coco Divine Xtases 100ml": {
+  "en": "Divine Xtases Organic Coconut Glide Lubricant Gel 100ml",
+  "de": "Bio-Gleitgel Kokos Divine Xtases 100 ml",
+  "es": "Gel lubricante deslizante bio coco Divine Xtases 100 ml",
+  "it": "Gel lubrificante scorrevole bio cocco Divine Xtases 100 ml",
+  "pt": "Gel lubrificante deslizante bio coco Divine Xtases 100 ml"
+ },
+ "Gel Lubrifiant Glisse Bio Framboise Divine Xtases 100ml": {
+  "en": "Divine Xtases Organic Raspberry Glide Lubricant Gel 100ml",
+  "de": "Bio-Gleitgel Himbeere Divine Xtases 100 ml",
+  "es": "Gel lubricante deslizante bio frambuesa Divine Xtases 100 ml",
+  "it": "Gel lubrificante scorrevole bio lampone Divine Xtases 100 ml",
+  "pt": "Gel lubrificante deslizante bio framboesa Divine Xtases 100 ml"
+ },
+ "Gel Lubrifiant Glisse Bio Monoi Divine Xtases 100ml": {
+  "en": "Divine Xtases Organic Monoi Glide Lubricant Gel 100ml",
+  "de": "Bio-Gleitgel Monoi Divine Xtases 100 ml",
+  "es": "Gel lubricante deslizante bio monoi Divine Xtases 100 ml",
+  "it": "Gel lubrificante scorrevole bio monoi Divine Xtases 100 ml",
+  "pt": "Gel lubrificante deslizante bio monoi Divine Xtases 100 ml"
+ },
+ "Gel Lubrifiant Glisse Bio Vanille Divine Xtases 100ml": {
+  "en": "Divine Xtases Organic Vanilla Glide Lubricant Gel 100ml",
+  "de": "Bio-Gleitgel Vanille Divine Xtases 100 ml",
+  "es": "Gel lubricante deslizante bio vainilla Divine Xtases 100 ml",
+  "it": "Gel lubrificante scorrevole bio vaniglia Divine Xtases 100 ml",
+  "pt": "Gel lubrificante deslizante bio baunilha Divine Xtases 100 ml"
+ },
+ "Boutique sextoys France premium : gel lubrifiant intime bio, huile de massage intime, stimulateurs clitoridiens silencieux, vibromasseurs, cockrings vibrants, masturbateurs homme. Certifiés Bio Organic Yuka 100/100. Livraison offerte dès 75 € d'achat.": {
+  "en": "Premium French sex toy shop: organic intimate lubricant gel, intimate massage oil, silent clitoral stimulators, vibrators, vibrating cock rings, male masturbators. Bio Organic certified, Yuka 100/100. Free shipping from €75.",
+  "de": "Premium-Sextoy-Shop aus Frankreich: Bio-Intim-Gleitgel, Intim-Massageöl, leise Klitorisstimulatoren, Vibratoren, vibrierende Penisringe, Masturbatoren für Männer. Bio Organic zertifiziert, Yuka 100/100. Kostenloser Versand ab 75 €.",
+  "es": "Tienda de juguetes sexuales premium de Francia: gel lubricante íntimo bio, aceite de masaje íntimo, estimuladores de clítoris silenciosos, vibradores, anillos vibradores, masturbadores masculinos. Certificados Bio Organic, Yuka 100/100. Envío gratis a partir de 75 €.",
+  "it": "Negozio di sex toys premium dalla Francia: gel lubrificante intimo bio, olio da massaggio intimo, stimolatori clitoridei silenziosi, vibratori, anelli fallici vibranti, masturbatori maschili. Certificati Bio Organic, Yuka 100/100. Spedizione gratuita da 75 €.",
+  "pt": "Loja de brinquedos sexuais premium de França: gel lubrificante íntimo bio, óleo de massagem íntimo, estimuladores de clitóris silenciosos, vibradores, anéis penianos vibratórios, masturbadores masculinos. Certificados Bio Organic, Yuka 100/100. Entrega grátis a partir de 75 €."
+ },
+ "Le gel lubrifiant s'applique sur les zones intimes externes et sur les accessoires pour faciliter le glissement et améliorer le confort. Quelques gouttes suffisent, à renouveler si besoin. Les gels à base d'eau sont compatibles avec les préservatifs et la plupart des sextoys, contrairement aux gels à base de silicone qui peuvent endommager les jouets en silicone.": {
+  "en": "Lubricant gel is applied to the external intimate areas and to accessories to make gliding easier and improve comfort. A few drops are enough, reapplied if needed. Water-based gels are compatible with condoms and most sex toys, unlike silicone-based gels, which can damage silicone toys.",
+  "de": "Gleitgel wird auf die äußeren Intimbereiche und auf Accessoires aufgetragen, um das Gleiten zu erleichtern und den Komfort zu verbessern. Einige Tropfen genügen, bei Bedarf nachlegen. Gele auf Wasserbasis sind mit Kondomen und den meisten Sextoys verträglich, im Gegensatz zu Gelen auf Silikonbasis, die Silikon-Toys beschädigen können.",
+  "es": "El gel lubricante se aplica sobre las zonas íntimas externas y sobre los accesorios para facilitar el deslizamiento y mejorar la comodidad. Bastan unas gotas, que se renuevan si es necesario. Los geles a base de agua son compatibles con los preservativos y con la mayoría de los juguetes íntimos, a diferencia de los geles a base de silicona, que pueden dañar los juguetes de silicona.",
+  "it": "Il gel lubrificante si applica sulle zone intime esterne e sugli accessori per facilitare lo scorrimento e migliorare il comfort. Bastano poche gocce, da rinnovare se necessario. I gel a base d'acqua sono compatibili con i preservativi e con la maggior parte dei sex toys, a differenza dei gel a base di silicone che possono danneggiare i giocattoli in silicone.",
+  "pt": "O gel lubrificante aplica-se nas zonas íntimas externas e nos acessórios para facilitar o deslize e melhorar o conforto. Algumas gotas chegam, a renovar se necessário. Os géis à base de água são compatíveis com os preservativos e com a maioria dos brinquedos íntimos, ao contrário dos géis à base de silicone, que podem danificar os brinquedos de silicone."
+ },
+ "Le rôle d'un gel lubrifiant est de réduire les frictions et d'apporter une sensation de glissement plus naturelle et confortable. Il aide à limiter les inconforts liés à la sécheresse et rend les moments intimes plus agréables.": {
+  "en": "The role of a lubricant gel is to reduce friction and provide a more natural, comfortable gliding sensation. It helps limit discomfort linked to dryness and makes intimate moments more pleasant.",
+  "de": "Ein Gleitgel soll die Reibung verringern und für ein natürlicheres, angenehmeres Gleitgefühl sorgen. Es hilft, Beschwerden durch Trockenheit zu lindern, und macht intime Momente angenehmer.",
+  "es": "La función de un gel lubricante es reducir la fricción y aportar una sensación de deslizamiento más natural y confortable. Ayuda a limitar las molestias ligadas a la sequedad y hace más agradables los momentos íntimos.",
+  "it": "La funzione di un gel lubrificante è ridurre l'attrito e offrire una sensazione di scorrimento più naturale e confortevole. Aiuta a limitare i fastidi legati alla secchezza e rende più piacevoli i momenti intimi.",
+  "pt": "A função de um gel lubrificante é reduzir o atrito e proporcionar uma sensação de deslize mais natural e confortável. Ajuda a limitar os desconfortos ligados à secura e torna os momentos íntimos mais agradáveis."
+ },
+ "Comment choisir un bon lubrifiant intime bio ?": {
+  "en": "How do you choose a good organic intimate lubricant?",
+  "de": "Wie wählt man ein gutes Bio-Intim-Gleitmittel?",
+  "es": "¿Cómo elegir un buen lubricante íntimo bio?",
+  "it": "Come scegliere un buon lubrificante intimo bio?",
+  "pt": "Como escolher um bom lubrificante íntimo bio?"
+ },
+ "Pour choisir un bon lubrifiant intime bio, privilégiez une composition courte et naturelle, une base à l'eau compatible avec les préservatifs, et une certification bio. Chez Les Jardins Enchantés, nos gels lubrifiants bio sont fabriqués en France et affichent une note Yuka de 100/100, gage d'une composition saine.": {
+  "en": "To choose a good organic intimate lubricant, go for a short, natural ingredient list, a water base compatible with condoms, and an organic certification. At Les Jardins Enchantés, our organic lubricant gels are made in France and have a Yuka score of 100/100, a sign of a healthy formula.",
+  "de": "Für ein gutes Bio-Intim-Gleitmittel achten Sie auf eine kurze, natürliche Zusammensetzung, eine mit Kondomen verträgliche Wasserbasis und eine Bio-Zertifizierung. Bei Les Jardins Enchantés werden unsere Bio-Gleitgele in Frankreich hergestellt und erreichen bei Yuka 100/100 – ein Zeichen für eine gesunde Zusammensetzung.",
+  "es": "Para elegir un buen lubricante íntimo bio, priorice una composición corta y natural, una base de agua compatible con los preservativos y una certificación bio. En Les Jardins Enchantés, nuestros geles lubricantes bio se fabrican en Francia y tienen una puntuación Yuka de 100/100, garantía de una composición sana.",
+  "it": "Per scegliere un buon lubrificante intimo bio, privilegia una composizione breve e naturale, una base acquosa compatibile con i preservativi e una certificazione bio. Da Les Jardins Enchantés, i nostri gel lubrificanti bio sono prodotti in Francia e hanno un punteggio Yuka di 100/100, garanzia di una composizione sana.",
+  "pt": "Para escolher um bom lubrificante íntimo bio, privilegie uma composição curta e natural, uma base de água compatível com os preservativos e uma certificação bio. Na Les Jardins Enchantés, os nossos géis lubrificantes bio são fabricados em França e têm uma classificação Yuka de 100/100, garantia de uma composição saudável."
+ },
+ "Quel type de gel facilite les rapports intimes ?": {
+  "en": "Which type of gel makes intimate moments easier?",
+  "de": "Welches Gel erleichtert intime Momente?",
+  "es": "¿Qué tipo de gel facilita las relaciones íntimas?",
+  "it": "Quale tipo di gel facilita i rapporti intimi?",
+  "pt": "Que tipo de gel facilita as relações íntimas?"
+ },
+ "Les gels lubrifiants à base d'eau sont les plus polyvalents pour faciliter les rapports intimes : ils offrent une sensation naturelle, sont doux pour la peau et compatibles avec les préservatifs comme avec la plupart des accessoires intimes.": {
+  "en": "Water-based lubricant gels are the most versatile for making intimate moments easier: they offer a natural feel, are gentle on the skin and compatible with condoms as well as most intimate accessories.",
+  "de": "Gleitgele auf Wasserbasis sind am vielseitigsten, um intime Momente zu erleichtern: Sie bieten ein natürliches Gefühl, sind hautfreundlich und mit Kondomen sowie den meisten Intim-Accessoires verträglich.",
+  "es": "Los geles lubricantes a base de agua son los más polivalentes para facilitar las relaciones íntimas: ofrecen una sensación natural, son suaves con la piel y compatibles con los preservativos y con la mayoría de los accesorios íntimos.",
+  "it": "I gel lubrificanti a base d'acqua sono i più versatili per facilitare i rapporti intimi: offrono una sensazione naturale, sono delicati sulla pelle e compatibili con i preservativi e con la maggior parte degli accessori intimi.",
+  "pt": "Os géis lubrificantes à base de água são os mais versáteis para facilitar as relações íntimas: oferecem uma sensação natural, são suaves para a pele e compatíveis com os preservativos e com a maioria dos acessórios íntimos."
+ },
+ "Vos gels lubrifiants sont-ils vraiment bio ?": {
+  "en": "Are your lubricant gels really organic?",
+  "de": "Sind Ihre Gleitgele wirklich bio?",
+  "es": "¿Sus geles lubricantes son realmente bio?",
+  "it": "I vostri gel lubrificanti sono davvero bio?",
+  "pt": "Os vossos géis lubrificantes são mesmo bio?"
+ },
+ "Oui. Nos gels lubrifiants sont bio, fabriqués en France et notés Yuka 100/100. Leur composition privilégie des ingrédients d'origine naturelle, sans additifs superflus, pour respecter les zones intimes.": {
+  "en": "Yes. Our lubricant gels are organic, made in France and rated Yuka 100/100. Their formula favours ingredients of natural origin, with no unnecessary additives, to respect intimate areas.",
+  "de": "Ja. Unsere Gleitgele sind bio, in Frankreich hergestellt und bei Yuka mit 100/100 bewertet. Ihre Zusammensetzung setzt auf Inhaltsstoffe natürlichen Ursprungs ohne überflüssige Zusätze, um die Intimbereiche zu schonen.",
+  "es": "Sí. Nuestros geles lubricantes son bio, fabricados en Francia y con una puntuación Yuka de 100/100. Su composición prioriza ingredientes de origen natural, sin aditivos superfluos, para respetar las zonas íntimas.",
+  "it": "Sì. I nostri gel lubrificanti sono bio, prodotti in Francia e valutati 100/100 su Yuka. La loro composizione privilegia ingredienti di origine naturale, senza additivi superflui, per rispettare le zone intime.",
+  "pt": "Sim. Os nossos géis lubrificantes são bio, fabricados em França e com classificação Yuka 100/100. A sua composição privilegia ingredientes de origem natural, sem aditivos supérfluos, para respeitar as zonas íntimas."
+ },
+ "Oui, toutes nos commandes sont expédiées dans un colis neutre et discret, sans aucune mention du contenu ni du nom de la boutique à l'extérieur. Votre vie privée est préservée.": {
+  "en": "Yes, all our orders are shipped in a plain, discreet parcel, with no mention of the contents or the shop's name on the outside. Your privacy is protected.",
+  "de": "Ja, alle unsere Bestellungen werden in einem neutralen, diskreten Paket versandt, ohne Hinweis auf den Inhalt oder den Namen des Shops auf der Außenseite. Ihre Privatsphäre bleibt geschützt.",
+  "es": "Sí, todos nuestros pedidos se envían en un paquete neutro y discreto, sin ninguna mención del contenido ni del nombre de la tienda en el exterior. Su privacidad está protegida.",
+  "it": "Sì, tutti i nostri ordini vengono spediti in un pacco neutro e discreto, senza alcuna indicazione del contenuto né del nome del negozio all'esterno. La tua privacy è tutelata.",
+  "pt": "Sim, todas as nossas encomendas são enviadas numa embalagem neutra e discreta, sem qualquer menção do conteúdo nem do nome da loja no exterior. A sua privacidade está protegida."
+ },
+ "Mini robe noire sexy extensible": {
+  "en": "Stretchy sexy little black dress",
+  "de": "Sexy dehnbares kleines Schwarzes",
+  "es": "Minivestido negro sexy elástico",
+  "it": "Mini abito nero sexy elasticizzato",
+  "pt": "Mini vestido preto sexy extensível"
+ },
+ "Gel Lubrifiant Intime Orgie Piña Colada": {
+  "en": "Orgie Piña Colada Intimate Lubricant Gel",
+  "de": "Intim-Gleitgel Orgie Piña Colada",
+  "es": "Gel lubricante íntimo Orgie Piña Colada",
+  "it": "Gel lubrificante intimo Orgie Piña Colada",
+  "pt": "Gel lubrificante íntimo Orgie Piña Colada"
+ },
+ "Gel Lubrifiant Intime Pink Star Fraise-Chocolat 60ml": {
+  "en": "Pink Star Strawberry-Chocolate Intimate Lubricant Gel 60ml",
+  "de": "Intim-Gleitgel Pink Star Erdbeer-Schoko 60 ml",
+  "es": "Gel lubricante íntimo Pink Star fresa-chocolate 60 ml",
+  "it": "Gel lubrificante intimo Pink Star fragola-cioccolato 60 ml",
+  "pt": "Gel lubrificante íntimo Pink Star morango-chocolate 60 ml"
+ },
+ "Gel Lubrifiant Intime Pink Star Cerise 60ml": {
+  "en": "Pink Star Cherry Intimate Lubricant Gel 60ml",
+  "de": "Intim-Gleitgel Pink Star Kirsche 60 ml",
+  "es": "Gel lubricante íntimo Pink Star cereza 60 ml",
+  "it": "Gel lubrificante intimo Pink Star ciliegia 60 ml",
+  "pt": "Gel lubrificante íntimo Pink Star cereja 60 ml"
+ },
+ "Robe longue noire argentée à décolleté plongeant": {
+  "en": "Long black and silver dress with plunging neckline",
+  "de": "Langes schwarz-silbernes Kleid mit tiefem Ausschnitt",
+  "es": "Vestido largo negro y plateado con escote pronunciado",
+  "it": "Abito lungo nero e argento con scollatura profonda",
+  "pt": "Vestido comprido preto e prateado com decote profundo"
+ },
+ "Tanga taille haute en dentelle bleue": {
+  "en": "High-waisted blue lace thong",
+  "de": "Hoch geschnittener Tanga aus blauer Spitze",
+  "es": "Tanga de talle alto de encaje azul",
+  "it": "Tanga a vita alta in pizzo blu",
+  "pt": "Tanga de cintura alta em renda azul"
+ },
+ "Huile de massage barbe à papa BIO comestible, sensuelle et érotique, pensée pour les massages en couple. Texture fluide et non grasse, ne tache pas les draps, facile à rincer. Formule hydratante enrichie en cire d'abeille BIO. Fabriquée en France, certifiée Bio Organic. Sans huile minérale, sans paraben, sans phénoxyéthanol, sans huile de palme, sans colorant. Notée 100/100 sur Yuka. Flacon pompe 100 ml.": {
+  "en": "Edible ORGANIC candy floss massage oil, sensual and erotic, designed for couples massage. Fluid, non-greasy texture that does not stain sheets and rinses off easily. Moisturising formula enriched with ORGANIC beeswax. Made in France, Bio Organic certified. No mineral oil, parabens, phenoxyethanol, palm oil or colourants. Rated 100/100 on Yuka. 100 ml pump bottle.",
+  "de": "Essbares BIO-Massageöl Zuckerwatte, sinnlich und erotisch, für Paarmassagen gedacht. Flüssige, nicht fettende Textur, hinterlässt keine Flecken auf der Bettwäsche, leicht abzuspülen. Feuchtigkeitsspendende Formel mit BIO-Bienenwachs. Hergestellt in Frankreich, Bio Organic zertifiziert. Ohne Mineralöl, Parabene, Phenoxyethanol, Palmöl und Farbstoffe. Bei Yuka mit 100/100 bewertet. Pumpflasche 100 ml.",
+  "es": "Aceite de masaje de algodón de azúcar BIO comestible, sensual y erótico, pensado para los masajes en pareja. Textura fluida y no grasa, no mancha las sábanas y se aclara fácilmente. Fórmula hidratante enriquecida con cera de abeja BIO. Fabricado en Francia, certificado Bio Organic. Sin aceite mineral, parabenos, fenoxietanol, aceite de palma ni colorantes. Puntuación de 100/100 en Yuka. Frasco con bomba de 100 ml.",
+  "it": "Olio da massaggio allo zucchero filato BIO commestibile, sensuale ed erotico, pensato per i massaggi di coppia. Texture fluida e non grassa, non macchia le lenzuola, si risciacqua facilmente. Formula idratante arricchita con cera d'api BIO. Prodotto in Francia, certificato Bio Organic. Senza olio minerale, parabeni, fenossietanolo, olio di palma né coloranti. Valutato 100/100 su Yuka. Flacone con pompa da 100 ml.",
+  "pt": "Óleo de massagem de algodão-doce BIO comestível, sensual e erótico, pensado para massagens a dois. Textura fluida e não oleosa, não mancha os lençóis e enxagua-se facilmente. Fórmula hidratante enriquecida com cera de abelha BIO. Fabricado em França, certificado Bio Organic. Sem óleo mineral, parabenos, fenoxietanol, óleo de palma nem corantes. Classificação de 100/100 no Yuka. Frasco com bomba de 100 ml."
+ },
+ "Huiles de Massage Bio": {
+  "en": "Organic Massage Oils",
+  "de": "Bio-Massageöle",
+  "es": "Aceites de masaje bio",
+  "it": "Oli da massaggio bio",
+  "pt": "Óleos de massagem bio"
+ },
+ "Huile de massage fruit de la passion BIO comestible, sensuelle et érotique, pensée pour les massages en couple. Texture fluide et non grasse, ne tache pas les draps, facile à rincer. Formule hydratante enrichie en huile de fruit de la passion BIO. Fabriquée en France, certifiée Bio Organic. Sans huile minérale, sans paraben, sans phénoxyéthanol, sans huile de palme, sans colorant. Notée 100/100 sur Yuka. Flacon pompe 100 ml.": {
+  "en": "Edible ORGANIC passion fruit massage oil, sensual and erotic, designed for couples massage. Fluid, non-greasy texture that does not stain sheets and rinses off easily. Moisturising formula enriched with ORGANIC passion fruit oil. Made in France, Bio Organic certified. No mineral oil, parabens, phenoxyethanol, palm oil or colourants. Rated 100/100 on Yuka. 100 ml pump bottle.",
+  "de": "Essbares BIO-Massageöl Passionsfrucht, sinnlich und erotisch, für Paarmassagen gedacht. Flüssige, nicht fettende Textur, hinterlässt keine Flecken auf der Bettwäsche, leicht abzuspülen. Feuchtigkeitsspendende Formel mit BIO-Passionsfruchtöl. Hergestellt in Frankreich, Bio Organic zertifiziert. Ohne Mineralöl, Parabene, Phenoxyethanol, Palmöl und Farbstoffe. Bei Yuka mit 100/100 bewertet. Pumpflasche 100 ml.",
+  "es": "Aceite de masaje de fruta de la pasión BIO comestible, sensual y erótico, pensado para los masajes en pareja. Textura fluida y no grasa, no mancha las sábanas y se aclara fácilmente. Fórmula hidratante enriquecida con aceite de fruta de la pasión BIO. Fabricado en Francia, certificado Bio Organic. Sin aceite mineral, parabenos, fenoxietanol, aceite de palma ni colorantes. Puntuación de 100/100 en Yuka. Frasco con bomba de 100 ml.",
+  "it": "Olio da massaggio al frutto della passione BIO commestibile, sensuale ed erotico, pensato per i massaggi di coppia. Texture fluida e non grassa, non macchia le lenzuola, si risciacqua facilmente. Formula idratante arricchita con olio di frutto della passione BIO. Prodotto in Francia, certificato Bio Organic. Senza olio minerale, parabeni, fenossietanolo, olio di palma né coloranti. Valutato 100/100 su Yuka. Flacone con pompa da 100 ml.",
+  "pt": "Óleo de massagem de maracujá BIO comestível, sensual e erótico, pensado para massagens a dois. Textura fluida e não oleosa, não mancha os lençóis e enxagua-se facilmente. Fórmula hidratante enriquecida com óleo de maracujá BIO. Fabricado em França, certificado Bio Organic. Sem óleo mineral, parabenos, fenoxietanol, óleo de palma nem corantes. Classificação de 100/100 no Yuka. Frasco com bomba de 100 ml."
+ },
+ "Huile de massage Monoï BIO comestible, sensuelle et érotique, pensée pour les massages en couple. Texture fluide et non grasse, ne tache pas les draps, facile à rincer. Formule hydratante enrichie en huile d'argan. Fabriquée en France, labellisée Nature et Progrès. Sans huile minérale, sans paraben, sans phénoxyéthanol, sans huile de palme, sans colorant. Notée 100/100 sur Yuka. Flacon pompe 100 ml.": {
+  "en": "Edible ORGANIC monoï massage oil, sensual and erotic, designed for couples massage. Fluid, non-greasy texture that does not stain sheets and rinses off easily. Moisturising formula enriched with argan oil. Made in France, Nature et Progrès label. No mineral oil, parabens, phenoxyethanol, palm oil or colourants. Rated 100/100 on Yuka. 100 ml pump bottle.",
+  "de": "Essbares BIO-Massageöl Monoï, sinnlich und erotisch, für Paarmassagen gedacht. Flüssige, nicht fettende Textur, hinterlässt keine Flecken auf der Bettwäsche, leicht abzuspülen. Feuchtigkeitsspendende Formel mit Arganöl. Hergestellt in Frankreich, mit dem Label Nature et Progrès. Ohne Mineralöl, Parabene, Phenoxyethanol, Palmöl und Farbstoffe. Bei Yuka mit 100/100 bewertet. Pumpflasche 100 ml.",
+  "es": "Aceite de masaje de monoï BIO comestible, sensual y erótico, pensado para los masajes en pareja. Textura fluida y no grasa, no mancha las sábanas y se aclara fácilmente. Fórmula hidratante enriquecida con aceite de argán. Fabricado en Francia, con el sello Nature et Progrès. Sin aceite mineral, parabenos, fenoxietanol, aceite de palma ni colorantes. Puntuación de 100/100 en Yuka. Frasco con bomba de 100 ml.",
+  "it": "Olio da massaggio al monoï BIO commestibile, sensuale ed erotico, pensato per i massaggi di coppia. Texture fluida e non grassa, non macchia le lenzuola, si risciacqua facilmente. Formula idratante arricchita con olio di argan. Prodotto in Francia, con marchio Nature et Progrès. Senza olio minerale, parabeni, fenossietanolo, olio di palma né coloranti. Valutato 100/100 su Yuka. Flacone con pompa da 100 ml.",
+  "pt": "Óleo de massagem de monoï BIO comestível, sensual e erótico, pensado para massagens a dois. Textura fluida e não oleosa, não mancha os lençóis e enxagua-se facilmente. Fórmula hidratante enriquecida com óleo de argão. Fabricado em França, com o selo Nature et Progrès. Sem óleo mineral, parabenos, fenoxietanol, óleo de palma nem corantes. Classificação de 100/100 no Yuka. Frasco com bomba de 100 ml."
+ },
+ "Huile de massage noix de coco BIO comestible, sensuelle et érotique, pensée pour les massages en couple. Texture fluide et non grasse, ne tache pas les draps, facile à rincer. Formule hydratante enrichie en huile de noix de coco BIO. Fabriquée en France, certifiée Bio Organic. Sans huile minérale, sans paraben, sans phénoxyéthanol, sans huile de palme, sans colorant. Notée 100/100 sur Yuka. Flacon pompe 100 ml.": {
+  "en": "Edible ORGANIC coconut massage oil, sensual and erotic, designed for couples massage. Fluid, non-greasy texture that does not stain sheets and rinses off easily. Moisturising formula enriched with ORGANIC coconut oil. Made in France, Bio Organic certified. No mineral oil, parabens, phenoxyethanol, palm oil or colourants. Rated 100/100 on Yuka. 100 ml pump bottle.",
+  "de": "Essbares BIO-Massageöl Kokos, sinnlich und erotisch, für Paarmassagen gedacht. Flüssige, nicht fettende Textur, hinterlässt keine Flecken auf der Bettwäsche, leicht abzuspülen. Feuchtigkeitsspendende Formel mit BIO-Kokosöl. Hergestellt in Frankreich, Bio Organic zertifiziert. Ohne Mineralöl, Parabene, Phenoxyethanol, Palmöl und Farbstoffe. Bei Yuka mit 100/100 bewertet. Pumpflasche 100 ml.",
+  "es": "Aceite de masaje de coco BIO comestible, sensual y erótico, pensado para los masajes en pareja. Textura fluida y no grasa, no mancha las sábanas y se aclara fácilmente. Fórmula hidratante enriquecida con aceite de coco BIO. Fabricado en Francia, certificado Bio Organic. Sin aceite mineral, parabenos, fenoxietanol, aceite de palma ni colorantes. Puntuación de 100/100 en Yuka. Frasco con bomba de 100 ml.",
+  "it": "Olio da massaggio al cocco BIO commestibile, sensuale ed erotico, pensato per i massaggi di coppia. Texture fluida e non grassa, non macchia le lenzuola, si risciacqua facilmente. Formula idratante arricchita con olio di cocco BIO. Prodotto in Francia, certificato Bio Organic. Senza olio minerale, parabeni, fenossietanolo, olio di palma né coloranti. Valutato 100/100 su Yuka. Flacone con pompa da 100 ml.",
+  "pt": "Óleo de massagem de coco BIO comestível, sensual e erótico, pensado para massagens a dois. Textura fluida e não oleosa, não mancha os lençóis e enxagua-se facilmente. Fórmula hidratante enriquecida com óleo de coco BIO. Fabricado em França, certificado Bio Organic. Sem óleo mineral, parabenos, fenoxietanol, óleo de palma nem corantes. Classificação de 100/100 no Yuka. Frasco com bomba de 100 ml."
+ },
+ "Huile de massage pêche blanche BIO comestible, sensuelle et érotique, pensée pour les massages en couple. Texture fluide et non grasse, ne tache pas les draps, facile à rincer. Formule hydratante enrichie en huile de pêche blanche BIO. Fabriquée en France, certifiée Bio Organic. Sans huile minérale, sans paraben, sans phénoxyéthanol, sans huile de palme, sans colorant. Notée 100/100 sur Yuka. Flacon pompe 100 ml.": {
+  "en": "Edible ORGANIC white peach massage oil, sensual and erotic, designed for couples massage. Fluid, non-greasy texture that does not stain sheets and rinses off easily. Moisturising formula enriched with ORGANIC white peach oil. Made in France, Bio Organic certified. No mineral oil, parabens, phenoxyethanol, palm oil or colourants. Rated 100/100 on Yuka. 100 ml pump bottle.",
+  "de": "Essbares BIO-Massageöl Weißer Pfirsich, sinnlich und erotisch, für Paarmassagen gedacht. Flüssige, nicht fettende Textur, hinterlässt keine Flecken auf der Bettwäsche, leicht abzuspülen. Feuchtigkeitsspendende Formel mit BIO-Pfirsichöl. Hergestellt in Frankreich, Bio Organic zertifiziert. Ohne Mineralöl, Parabene, Phenoxyethanol, Palmöl und Farbstoffe. Bei Yuka mit 100/100 bewertet. Pumpflasche 100 ml.",
+  "es": "Aceite de masaje de melocotón blanco BIO comestible, sensual y erótico, pensado para los masajes en pareja. Textura fluida y no grasa, no mancha las sábanas y se aclara fácilmente. Fórmula hidratante enriquecida con aceite de melocotón blanco BIO. Fabricado en Francia, certificado Bio Organic. Sin aceite mineral, parabenos, fenoxietanol, aceite de palma ni colorantes. Puntuación de 100/100 en Yuka. Frasco con bomba de 100 ml.",
+  "it": "Olio da massaggio alla pesca bianca BIO commestibile, sensuale ed erotico, pensato per i massaggi di coppia. Texture fluida e non grassa, non macchia le lenzuola, si risciacqua facilmente. Formula idratante arricchita con olio di pesca bianca BIO. Prodotto in Francia, certificato Bio Organic. Senza olio minerale, parabeni, fenossietanolo, olio di palma né coloranti. Valutato 100/100 su Yuka. Flacone con pompa da 100 ml.",
+  "pt": "Óleo de massagem de pêssego branco BIO comestível, sensual e erótico, pensado para massagens a dois. Textura fluida e não oleosa, não mancha os lençóis e enxagua-se facilmente. Fórmula hidratante enriquecida com óleo de pêssego branco BIO. Fabricado em França, certificado Bio Organic. Sem óleo mineral, parabenos, fenoxietanol, óleo de palma nem corantes. Classificação de 100/100 no Yuka. Frasco com bomba de 100 ml."
+ }
+}

@@ -1,3 +1,10 @@
+/* >>> Textes du panier et du bloc d'infos produit, par langue >>> */
+var __LJE_CX = {"fr": {"sub": "Sous-total", "ship": "Livraison", "free": "Offerts", "more1": "Plus que ", "more2": " € pour la livraison offerte", "total": "Total à payer", "first": "Si c'est votre <strong>1re commande</strong>, une remise de <strong>-10 %</strong> est appliquée automatiquement à l'étape de paiement sécurisé Stripe. Sinon, le total ci-dessus est le prix final.", "pay": "PAYER", "errpay": "Erreur paiement : ", "retry": "Réessayez", "errsrv": "Erreur serveur – veuillez réessayer", "mail": "Merci d'indiquer un e-mail valide pour finaliser la commande.", "mlabel": "E-mail (pour votre commande)", "mph": "Votre e-mail pour votre commande", "stripe": "Paiement sécurisé Stripe", "neutral": "Colis neutre et discret : aucune mention du contenu ni de la boutique sur l'emballage.", "cgv1": "En cliquant sur PAYER, vous acceptez nos ", "cgv2": "conditions générales de vente", "r": [["Disponibilité", "Vendu dans la limite des stocks disponibles."], ["Livraison", "France métropolitaine et Monaco : 3 à 7 jours ouvrés. Union européenne : 5 à 14 jours ouvrés. Frais 6,90 €, offerts dès 75 € d'achat."], ["Discrétion", "Colis neutre et discret, sans aucune mention du contenu ni du nom de la boutique."], ["Paiement", "Paiement sécurisé Stripe — VISA et Mastercard."], ["Garantie", "Garantie légale de conformité et garantie des vices cachés."], ["Retour", "Rétractation sous 14 jours ; les biens scellés descellés après livraison ne sont pas repris (art. L.221-28 6° du Code de la consommation)."]], "lliv": "Livraison et retours", "lcgv": "Conditions générales de vente"}, "en": {"sub": "Subtotal", "ship": "Shipping", "free": "Free", "more1": "Only €", "more2": " more for free shipping", "total": "Total to pay", "first": "If this is your <strong>first order</strong>, a <strong>10% discount</strong> is applied automatically at the secure Stripe payment step. Otherwise, the total above is the final price.", "pay": "PAY", "errpay": "Payment error: ", "retry": "Please try again", "errsrv": "Server error – please try again", "mail": "Please enter a valid email address to complete your order.", "mlabel": "Email (for your order)", "mph": "Your email for your order", "stripe": "Secure payment by Stripe", "neutral": "Plain, discreet parcel: no mention of the contents or the shop on the packaging.", "cgv1": "By clicking PAY, you accept our ", "cgv2": "terms of sale", "r": [["Availability", "Sold while stocks last."], ["Delivery", "Mainland France and Monaco: 3 to 7 working days. European Union: 5 to 14 working days. Shipping €6.90, free from €75."], ["Discretion", "Plain, discreet parcel, with no mention of the contents or the shop name."], ["Payment", "Secure Stripe payment — VISA and Mastercard."], ["Guarantee", "Legal guarantee of conformity and guarantee against hidden defects."], ["Returns", "14-day right of withdrawal; sealed goods unsealed after delivery cannot be taken back (art. L.221-28 6° of the French Consumer Code)."]], "lliv": "Delivery and returns", "lcgv": "Terms of sale"}, "de": {"sub": "Zwischensumme", "ship": "Versand", "free": "Kostenlos", "more1": "Nur noch ", "more2": " € bis zum kostenlosen Versand", "total": "Zu zahlender Betrag", "first": "Bei Ihrer <strong>ersten Bestellung</strong> wird beim sicheren Bezahlschritt mit Stripe automatisch ein Rabatt von <strong>-10 %</strong> abgezogen. Andernfalls ist der obige Betrag der Endpreis.", "pay": "BEZAHLEN", "errpay": "Zahlungsfehler: ", "retry": "Bitte erneut versuchen", "errsrv": "Serverfehler – bitte erneut versuchen", "mail": "Bitte geben Sie eine gültige E-Mail-Adresse ein, um die Bestellung abzuschließen.", "mlabel": "E-Mail (für Ihre Bestellung)", "mph": "Ihre E-Mail für Ihre Bestellung", "stripe": "Sichere Zahlung mit Stripe", "neutral": "Neutrales, diskretes Paket: kein Hinweis auf Inhalt oder Shop auf der Verpackung.", "cgv1": "Mit Klick auf BEZAHLEN akzeptieren Sie unsere ", "cgv2": "Allgemeinen Geschäftsbedingungen", "r": [["Verfügbarkeit", "Verkauf solange der Vorrat reicht."], ["Versand", "Französisches Festland und Monaco: 3 bis 7 Werktage. Europäische Union: 5 bis 14 Werktage. Versand 6,90 €, kostenlos ab 75 €."], ["Diskretion", "Neutrales, diskretes Paket ohne Hinweis auf Inhalt oder Shopnamen."], ["Zahlung", "Sichere Zahlung mit Stripe — VISA und Mastercard."], ["Garantie", "Gesetzliche Konformitätsgarantie und Gewährleistung für versteckte Mängel."], ["Rückgabe", "Widerruf innerhalb von 14 Tagen; versiegelte Waren, die nach der Lieferung geöffnet wurden, werden nicht zurückgenommen (Art. L.221-28 6° des frz. Verbrauchergesetzbuchs)."]], "lliv": "Versand und Rücksendungen", "lcgv": "Allgemeine Geschäftsbedingungen"}, "es": {"sub": "Subtotal", "ship": "Envío", "free": "Gratis", "more1": "Solo faltan ", "more2": " € para el envío gratis", "total": "Total a pagar", "first": "Si es su <strong>primer pedido</strong>, se aplica automáticamente un descuento del <strong>-10 %</strong> en el paso de pago seguro de Stripe. Si no, el total anterior es el precio final.", "pay": "PAGAR", "errpay": "Error de pago: ", "retry": "Inténtelo de nuevo", "errsrv": "Error del servidor – inténtelo de nuevo", "mail": "Indique un correo electrónico válido para finalizar el pedido.", "mlabel": "Correo electrónico (para su pedido)", "mph": "Su correo electrónico para su pedido", "stripe": "Pago seguro con Stripe", "neutral": "Paquete neutro y discreto: ninguna mención del contenido ni de la tienda en el embalaje.", "cgv1": "Al hacer clic en PAGAR, acepta nuestras ", "cgv2": "condiciones generales de venta", "r": [["Disponibilidad", "Venta hasta agotar existencias."], ["Envío", "Francia metropolitana y Mónaco: de 3 a 7 días hábiles. Unión Europea: de 5 a 14 días hábiles. Gastos 6,90 €, gratis desde 75 €."], ["Discreción", "Paquete neutro y discreto, sin ninguna mención del contenido ni del nombre de la tienda."], ["Pago", "Pago seguro con Stripe — VISA y Mastercard."], ["Garantía", "Garantía legal de conformidad y garantía por vicios ocultos."], ["Devolución", "Desistimiento en 14 días; los bienes precintados desprecintados tras la entrega no se aceptan (art. L.221-28 6° del Código de Consumo francés)."]], "lliv": "Envío y devoluciones", "lcgv": "Condiciones generales de venta"}, "it": {"sub": "Subtotale", "ship": "Spedizione", "free": "Gratuita", "more1": "Mancano solo ", "more2": " € per la spedizione gratuita", "total": "Totale da pagare", "first": "Se è il tuo <strong>primo ordine</strong>, uno sconto del <strong>-10 %</strong> viene applicato automaticamente al pagamento sicuro Stripe. Altrimenti, il totale qui sopra è il prezzo finale.", "pay": "PAGA", "errpay": "Errore di pagamento: ", "retry": "Riprova", "errsrv": "Errore del server – riprova", "mail": "Inserisci un'e-mail valida per completare l'ordine.", "mlabel": "E-mail (per il tuo ordine)", "mph": "La tua e-mail per l'ordine", "stripe": "Pagamento sicuro Stripe", "neutral": "Pacco neutro e discreto: nessuna indicazione del contenuto né del negozio sull'imballaggio.", "cgv1": "Cliccando su PAGA, accetti le nostre ", "cgv2": "condizioni generali di vendita", "r": [["Disponibilità", "Venduto fino a esaurimento scorte."], ["Spedizione", "Francia metropolitana e Monaco: da 3 a 7 giorni lavorativi. Unione Europea: da 5 a 14 giorni lavorativi. Spese 6,90 €, gratuite da 75 €."], ["Discrezione", "Pacco neutro e discreto, senza alcuna indicazione del contenuto né del nome del negozio."], ["Pagamento", "Pagamento sicuro Stripe — VISA e Mastercard."], ["Garanzia", "Garanzia legale di conformità e garanzia per vizi occulti."], ["Reso", "Recesso entro 14 giorni; i beni sigillati aperti dopo la consegna non vengono ripresi (art. L.221-28 6° del Codice del consumo francese)."]], "lliv": "Spedizione e resi", "lcgv": "Condizioni generali di vendita"}, "pt": {"sub": "Subtotal", "ship": "Entrega", "free": "Grátis", "more1": "Faltam apenas ", "more2": " € para a entrega grátis", "total": "Total a pagar", "first": "Se for a sua <strong>primeira encomenda</strong>, é aplicado automaticamente um desconto de <strong>-10 %</strong> no passo de pagamento seguro Stripe. Caso contrário, o total acima é o preço final.", "pay": "PAGAR", "errpay": "Erro de pagamento: ", "retry": "Tente novamente", "errsrv": "Erro do servidor – tente novamente", "mail": "Indique um e-mail válido para finalizar a encomenda.", "mlabel": "E-mail (para a sua encomenda)", "mph": "O seu e-mail para a sua encomenda", "stripe": "Pagamento seguro Stripe", "neutral": "Embalagem neutra e discreta: nenhuma menção do conteúdo nem da loja na embalagem.", "cgv1": "Ao clicar em PAGAR, aceita as nossas ", "cgv2": "condições gerais de venda", "r": [["Disponibilidade", "Vendido até ao esgotamento do stock."], ["Entrega", "França metropolitana e Mónaco: 3 a 7 dias úteis. União Europeia: 5 a 14 dias úteis. Portes 6,90 €, grátis a partir de 75 €."], ["Discrição", "Embalagem neutra e discreta, sem qualquer menção do conteúdo nem do nome da loja."], ["Pagamento", "Pagamento seguro Stripe — VISA e Mastercard."], ["Garantia", "Garantia legal de conformidade e garantia contra vícios ocultos."], ["Devolução", "Livre resolução em 14 dias; os bens selados abertos após a entrega não são aceites (art. L.221-28 6° do Código do Consumo francês)."]], "lliv": "Entrega e devoluções", "lcgv": "Condições gerais de venda"}};
+function __ljeCxLang(){try{var m=location.pathname.match(/^\/(pt|es|de|it|en)(\/|$)/);if(m)return m[1];var st='';try{st=localStorage.getItem('lang')||'';}catch(e){}var l=(st||document.documentElement.lang||'fr').slice(0,2).toLowerCase();return __LJE_CX[l]?l:'fr';}catch(e){return 'fr';}}
+function __ljeCx(k){var l=__ljeCxLang();var d=__LJE_CX[l]||__LJE_CX.fr;return (d[k]!=null)?d[k]:__LJE_CX.fr[k];}
+function __ljeHref(p){var l=__ljeCxLang();return l==='fr'?p:'/'+l+p;}
+/* <<< fin textes panier <<< */
+
 /* >>> Theme clair global : charge theme-clair.css sur toutes les pages >>> */
 (function () {
   try {
@@ -13,7 +20,7 @@
 
 /* >>> Chargeur i18n par section (optimise: commun + section de la page, fallback i18n.js complet) >>> */
 (function () {
-  var I18N_VER = "20261220b"; // bump ce numero pour forcer le rechargement des fichiers i18n (contourne le cache CDN/navigateur)
+  var I18N_VER = "20261220c"; // bump ce numero pour forcer le rechargement des fichiers i18n (contourne le cache CDN/navigateur)
   function runI18n() {
     try { if (typeof initI18n === 'function') initI18n(); } catch (e) {}
     try { if (typeof window.applyTranslations === 'function') window.applyTranslations(); } catch (e) {}
@@ -265,22 +272,22 @@ cartTotal.textContent = total.toFixed(2);
       var _shipping = _shipFree ? 0 : SHIP_FEE;
       var _total = _subtotal + _shipping;
       var _shipLabel = _shipFree
-        ? '<span style="color:#2d7a30;">Offerts</span>'
+        ? '<span style="color:#2d7a30;">' + __ljeCx('free') + '</span>'
         : SHIP_FEE.toFixed(2).replace('.', ',') + ' €';
       _summaryEl.innerHTML =
         '<div style="display:flex;justify-content:space-between;">' +
-          '<span>Sous-total</span><span>' + _subtotal.toFixed(2).replace('.', ',') + ' €</span></div>' +
+          '<span>' + __ljeCx('sub') + '</span><span>' + _subtotal.toFixed(2).replace('.', ',') + ' €</span></div>' +
         '<div style="display:flex;justify-content:space-between;">' +
-          '<span>Livraison</span><span>' + _shipLabel + '</span></div>' +
+          '<span>' + __ljeCx('ship') + '</span><span>' + _shipLabel + '</span></div>' +
         (_shipFree ? '' :
-          '<div style="font-size:12px;opacity:.8;">Plus que ' +
+          '<div style="font-size:12px;opacity:.8;">' + __ljeCx('more1') +
           (FREE_SHIP - _subtotal).toFixed(2).replace('.', ',') +
-          ' € pour la livraison offerte</div>') +
+          __ljeCx('more2') + '</div>') +
         '<hr style="border:none;border-top:1px solid #caa86a;margin:8px 0;" />' +
         '<div style="display:flex;justify-content:space-between;font-weight:bold;">' +
-          '<span>Total à payer</span><span>' + _total.toFixed(2).replace('.', ',') + ' €</span></div>' +
+          '<span>' + __ljeCx('total') + '</span><span>' + _total.toFixed(2).replace('.', ',') + ' €</span></div>' +
         '<div style="font-size:12px;opacity:.85;margin-top:8px;line-height:1.5;">' +
-          'Si c\'est votre <strong>1re commande</strong>, une remise de <strong>-10 %</strong> est appliquée automatiquement à l\'étape de paiement sécurisé Stripe. Sinon, le total ci-dessus est le prix final.</div>';
+          __ljeCx('first') + '</div>';
     }
   } catch (e) { /* affichage récap non bloquant */ }
 
@@ -313,7 +320,7 @@ async function checkout() {
   var emailField = document.getElementById("cart-email");
   var email = emailField ? emailField.value.trim() : "";
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-    showToast("Merci d'indiquer un e-mail valide pour finaliser la commande.");
+    showToast(__ljeCx('mail'));
     if (emailField) emailField.focus();
     return;
   }
@@ -339,13 +346,13 @@ const data = await res.json();
 if (data.url) {
 window.location.href = data.url;
 } else {
-showToast("Erreur paiement : " + (data.error || "Réessayez"));
-if (btn) { btn.textContent = "PAYER"; btn.disabled = false; }
+showToast(__ljeCx('errpay') + (data.error || __ljeCx('retry')));
+if (btn) { btn.textContent = __ljeCx('pay'); btn.disabled = false; }
 }
 } catch (err) {
 console.error(err);
-showToast("Erreur serveur – veuillez réessayer");
-if (btn) { btn.textContent = "PAYER"; btn.disabled = false; }
+showToast(__ljeCx('errsrv'));
+if (btn) { btn.textContent = __ljeCx('pay'); btn.disabled = false; }
 }
 }
 
@@ -406,12 +413,12 @@ function injectCartExtras() {
     wrap.style.cssText = 'margin:10px 0;';
     var label = document.createElement('div');
     label.style.cssText = 'font-family:Georgia,serif;font-size:12px;color:#caa86a;margin-bottom:6px;';
-    label.textContent = 'E-mail (pour votre commande)';
+    label.textContent = __ljeCx('mlabel');
     var input = document.createElement('input');
     input.id = 'cart-email';
     input.type = 'email';
     input.required = true;
-    input.placeholder = 'Votre e-mail pour votre commande';
+    input.placeholder = __ljeCx('mph');
     input.style.cssText = 'width:100%;padding:10px 12px;margin:0;border:1px solid #caa86a;border-radius:6px;background:transparent;color:inherit;font-family:Georgia,serif;box-sizing:border-box;';
     wrap.appendChild(label);
     wrap.appendChild(input);
@@ -428,11 +435,11 @@ function injectCartExtras() {
       '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">' +
         '<span style="' + badge + '">VISA</span>' +
         '<span style="' + badge + '">MASTERCARD</span>' +
-        '<span style="' + badge + '">Paiement sécurisé Stripe</span>' +
+        '<span style="' + badge + '">' + __ljeCx('stripe') + '</span>' +
       '</div>' +
-      '<div>Colis neutre et discret : aucune mention du contenu ni de la boutique sur l\'emballage.</div>' +
-      '<div style="margin-top:4px;">En cliquant sur PAYER, vous acceptez nos ' +
-        '<a href="/cgv" style="color:#caa86a;text-decoration:underline;">conditions générales de vente</a>.</div>';
+      '<div>' + __ljeCx('neutral') + '</div>' +
+      '<div style="margin-top:4px;">' + __ljeCx('cgv1') +
+        '<a href="' + __ljeHref('/cgv') + '" style="color:#caa86a;text-decoration:underline;">' + __ljeCx('cgv2') + '</a>.</div>';
     checkoutBtn.parentNode.insertBefore(trust, checkoutBtn);
   }
 
@@ -530,14 +537,7 @@ function buildProductInfo() {
 if (document.getElementById('product-info')) return;
 var btn = document.querySelector('.product-details > .add-to-cart[data-product-id]');
 if (!btn || !btn.parentNode) return;
-var rows = [
-['Disponibilité', 'Vendu dans la limite des stocks disponibles.'],
-['Livraison', 'France métropolitaine et Monaco : 3 à 7 jours ouvrés. Union européenne : 5 à 14 jours ouvrés. Frais 6,90 €, offerts dès 75 € d\'achat.'],
-['Discrétion', 'Colis neutre et discret, sans aucune mention du contenu ni du nom de la boutique.'],
-['Paiement', 'Paiement sécurisé Stripe — VISA et Mastercard.'],
-['Garantie', 'Garantie légale de conformité et garantie des vices cachés.'],
-['Retour', 'Rétractation sous 14 jours ; les biens scellés descellés après livraison ne sont pas repris (art. L.221-28 6° du Code de la consommation).']
-];
+var rows = __ljeCx('r');
 var box = document.createElement('div');
 box.id = 'product-info';
 box.style.cssText = 'font-family:Georgia,serif;font-size:13px;line-height:1.7;opacity:.92;margin:22px auto 0;padding:16px 18px;border:1px solid rgba(202,168,106,0.35);border-radius:6px;text-align:left;max-width:520px;';
@@ -545,8 +545,8 @@ box.innerHTML = rows.map(function (r) {
 return '<div style="margin:0 0 8px;"><strong style="color:#caa86a;letter-spacing:1px;">' + r[0] + '</strong> — ' + r[1] + '</div>';
 }).join('') +
 '<div style="margin-top:10px;font-size:12px;opacity:.85;">' +
-'<a href="/livraison" style="color:#caa86a;">Livraison et retours</a> · ' +
-'<a href="/cgv" style="color:#caa86a;">Conditions générales de vente</a></div>';
+'<a href="' + __ljeHref('/livraison') + '" style="color:#caa86a;">' + __ljeCx('lliv') + '</a> · ' +
+'<a href="' + __ljeHref('/cgv') + '" style="color:#caa86a;">' + __ljeCx('lcgv') + '</a></div>';
 // Le bloc est sorti de la colonne de droite : on le pose apres la section
 // produit (.product-page) pour qu'il soit centre au milieu de la page.
 var wrap = btn.closest ? btn.closest('.product-page') : null;

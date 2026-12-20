@@ -455,5 +455,71 @@
       "title": "Sex Toy Cleaning Wipes x25 | Les Jardins Enchantés",
       "description": "25 EasyGlide cleaning wipes for sex toys and intimate accessories, gentle aloe vera formula, resealable pack. €8.99."
     }
+  },
+  "blog-entretien-nettoyage-sextoys.html": {
+    "en": {
+      "title": "Sex Toy Care and Cleaning: The Complete Guide",
+      "description": "How to clean a sex toy by material (silicone, ABS, TPE, glass), products to avoid, drying, storage, the right lubricant and when to replace it."
+    },
+    "de": {
+      "title": "Pflege und Reinigung von Sextoys: der Leitfaden",
+      "description": "Sextoys je nach Material reinigen (Silikon, ABS, TPE, Glas), zu meidende Produkte, Trocknen, Aufbewahrung, das richtige Gleitmittel und wann ersetzen."
+    },
+    "es": {
+      "title": "Limpieza de juguetes íntimos: la guía completa",
+      "description": "Cómo limpiar un juguete íntimo según su material (silicona, ABS, TPE, vidrio), productos a evitar, secado, almacenamiento y cuándo sustituirlo."
+    },
+    "it": {
+      "title": "Pulizia dei sex toys: la guida completa",
+      "description": "Come pulire un sex toy secondo il materiale (silicone, ABS, TPE, vetro), prodotti da evitare, asciugatura, conservazione e quando sostituirlo."
+    },
+    "pt": {
+      "title": "Limpeza dos brinquedos íntimos: o guia completo",
+      "description": "Como limpar um brinquedo íntimo segundo o material (silicone, ABS, TPE, vidro), produtos a evitar, secagem, arrumação e quando o substituir."
+    }
+  },
+  "blog-raviver-complicite-couple.html": {
+    "en": {
+      "title": "Rekindling Intimacy as a Couple: 7 Simple Ideas",
+      "description": "Seven concrete ideas to bring back closeness as a couple: time together, talking, touch, organic oil massage, novelty and comfort, with no pressure."
+    },
+    "de": {
+      "title": "Vertrautheit in der Partnerschaft: 7 einfache Ideen",
+      "description": "Sieben konkrete Ideen für mehr Vertrautheit zu zweit: gemeinsame Zeit, Gespräche, Berührung, Massage mit Bio-Öl, Neues und Komfort, ohne Druck."
+    },
+    "es": {
+      "title": "Reavivar la complicidad en pareja: 7 ideas",
+      "description": "Siete pistas concretas para recuperar la complicidad en pareja: tiempo juntos, diálogo, tacto, masaje con aceite bio, novedad y confort, sin presión."
+    },
+    "it": {
+      "title": "Ravvivare l'intesa di coppia: 7 idee semplici",
+      "description": "Sette spunti concreti per ritrovare l'intesa di coppia: tempo a due, dialogo, contatto, massaggio con olio bio, novità e comfort, senza pressione."
+    },
+    "pt": {
+      "title": "Reavivar a cumplicidade no casal: 7 ideias",
+      "description": "Sete pistas concretas para recuperar a cumplicidade no casal: tempo a dois, diálogo, toque, massagem com óleo bio, novidade e conforto, sem pressão."
+    }
+  },
+  "blog-lire-etiquette-lubrifiant-bio.html": {
+    "en": {
+      "title": "Organic Lubricant: Reading the Label and Ingredients",
+      "description": "Decode an organic lubricant's INCI list, spot ingredients to avoid, understand labels and tell at a glance whether the formula is condom compatible."
+    },
+    "de": {
+      "title": "Bio-Gleitmittel: Etikett und Zusammensetzung lesen",
+      "description": "Die INCI-Liste eines Bio-Gleitmittels entschlüsseln, zu meidende Inhaltsstoffe erkennen, Siegel verstehen und Kondomverträglichkeit sofort sehen."
+    },
+    "es": {
+      "title": "Lubricante bio: leer la etiqueta y la composición",
+      "description": "Descifrar la lista INCI de un lubricante bio, detectar los ingredientes a evitar, entender los sellos y saber si la fórmula es compatible con preservativos."
+    },
+    "it": {
+      "title": "Lubrificante bio: leggere etichetta e composizione",
+      "description": "Decifrare la lista INCI di un lubrificante bio, individuare gli ingredienti da evitare, capire i marchi e sapere se la formula è compatibile con i preservativi."
+    },
+    "pt": {
+      "title": "Lubrificante bio: ler o rótulo e a composição",
+      "description": "Descodificar a lista INCI de um lubrificante bio, identificar os ingredientes a evitar, compreender os selos e saber se a fórmula é compatível com preservativos."
+    }
   }
 }

@@ -439,4 +439,16 @@ i18n-core.js : `en` ajouté au sélecteur et aux libellés Contact/Livraison/FAQ
 SEO / GEO : hreflang `en` réciproque sur toutes les pages (FR + 4 langues + EN), sitemap 398 URL (65 en anglais), meta title/description EN dans tools/meta-i18n.json, llms.txt : ligne « Version anglaise » + section « English version » avec questions/réponses en anglais.
 Cache : I18N_VER et `cart.js?v=` passés à 20261220b sur toutes les pages. getLang() fait désormais confiance à la langue du chemin (/en/, /de/…) même avant le chargement du dictionnaire, et applyTranslations() ne réapplique plus le français sur une page prérendue dans ce cas (bug constaté en ligne : html lang repassait à « fr » et menus « CATÉGORIES / LANGUE » en français).
 
+🌍 Chantier n°31 (20/12/2026) — traduction des éléments restants (en, de, es, it, pt)
+Ce qui a été fait
+
+Le site complet (73 pages) existe désormais dans les 6 langues. Aucun texte français modifié.
+Pages écrites à la main (jamais écrasées par le build) dans les 5 langues : coffret-bien-etre-intime-bio, gel_lubrifiant_bio_neutre_sans_parfum_divine_xtases, contact, livraison, faq.
+Blog : 3 articles (entretien des sextoys, complicité de couple, étiquette du lubrifiant bio) traduits via i18n-blog.js (203 clés × 5 langues), générés par le build ; meta title/description dans tools/meta-i18n.json.
+tools/phrases-de|es|it|pt.json : les corrections faites à la main dans /de/ /es/ /it/ /pt/ sont désormais capturées ; le build complet (`node tools/build-static-i18n.js`) peut être relancé sans les perdre (vérifié : aucune régression, résidus français −40 %).
+cart.js : bloc d'infos sous « Ajouter au panier » (disponibilité, livraison, discrétion, paiement, garantie, retour + liens), récapitulatif du panier (sous-total, livraison, −10 % 1re commande, total), réassurance (colis neutre, acceptation des CGV), champ e-mail et messages d'erreur traduits selon la langue de la page (dictionnaire `__LJE_CX`) ; liens /livraison et /cgv vers la bonne langue.
+JSON-LD : localizeJsonLd() traduit maintenant les textes des données structurées (FAQ, produits, articles, fil d'Ariane « Accueil ») à partir des dictionnaires, des phrases et de tools/ld-i18n.json ; tools/localize-ld-manual.js fait de même pour les pages écrites à la main.
+Sitemap 438 URL, hreflang réciproques, llms.txt mis à jour. Cache : I18N_VER et `cart.js?v=` passés à 20261220c.
+Ordre de build : `node tools/build-i18n.js` → `node tools/build-static-i18n.js` → `node tools/localize-ld-manual.js`.
+
 Reste à faire (existant dans toutes les langues, pas propre à l'anglais) : le bloc « Disponibilité / Livraison / Garantie » ajouté par cart.js sous le bouton panier et le JSON-LD produit restent en français ; les pages coffret, gel sans parfum, contact, livraison, faq et 3 articles de blog n'existent qu'en français.

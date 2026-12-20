@@ -340,7 +340,80 @@ function setMeta($, name, value, isProperty) {
   else $("head").append(`\n<meta ${isProperty ? "property" : "name"}="${name}" content="${$("<div>").text(value).html()}">`);
 }
 
-function localizeJsonLd($, file, lang) {
+const CRUMB_HOME = { en: "Home", de: "Startseite", es: "Inicio", it: "Home", pt: "Início" };
+const _ldMapCache = {};
+function normLd(s) {
+  return stripTags(s).replace(/[’‘]/g, "'").replace(/\u00a0/g, " ").trim();
+}
+/* Table FR -> langue pour les textes des donnees structurees : valeurs du
+   dictionnaire (balises retirees) + phrases-<lang>.json. */
+function ldMap(T, lang) {
+  if (_ldMapCache[lang]) return _ldMapCache[lang];
+  const m = new Map();
+  const fr = T.fr || {}, tr = T[lang] || {};
+  for (const k of Object.keys(fr)) {
+    if (tr[k] == null) continue;
+    const a = normLd(fr[k]), b = stripTags(tr[k]);
+    if (a && b && a !== b) m.set(a, b);
+  }
+  const ldp = path.join(__dirname, "ld-i18n.json");
+  if (fs.existsSync(ldp)) {
+    const ld = JSON.parse(fs.readFileSync(ldp, "utf8"));
+    for (const k of Object.keys(ld)) if (k !== "_readme" && ld[k][lang]) m.set(normLd(k), ld[k][lang]);
+  }
+  const ph = loadPhrases(lang) || {};
+  for (const k of Object.keys(ph)) {
+    if (k === "_readme" || k.startsWith("@alt:")) continue;
+    const a = normLd(k), b = stripTags(ph[k]);
+    if (a && b && a !== b) m.set(a, b);
+  }
+  return (_ldMapCache[lang] = m);
+}
+
+/* Reponses FAQ du JSON-LD legerement differentes du texte affiche : on prend
+   le texte de la page le plus proche (mots communs >= 75 %). */
+function ldWords(s) {
+  return new Set(s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").match(/[a-z0-9]{3,}/g) || []);
+}
+function fuzzyLd(map, n) {
+  const w = ldWords(n);
+  if (w.size < 4) return null;
+  let best = null, bestScore = 0;
+  for (const [fr, tr] of map) {
+    if (fr.length < 20) continue;
+    const v = ldWords(fr);
+    let inter = 0;
+    for (const x of w) if (v.has(x)) inter++;
+    const score = inter / Math.max(w.size, v.size);
+    if (score > bestScore) { bestScore = score; best = tr; }
+  }
+  return bestScore >= 0.75 ? best : null;
+}
+
+function localizeJsonLd($, file, lang, T, fr) {
+  const map = T ? ldMap(T, lang) : new Map();
+  const extra = new Map();
+  if (fr) {
+    const h1 = normLd($("h1").first().html() || "");
+    if (fr.h1 && h1 && normLd(fr.h1) !== h1) extra.set(normLd(fr.h1), h1);
+    const t = $("head title").first().text();
+    if (fr.title && t && normLd(fr.title) !== normLd(t)) extra.set(normLd(fr.title), t);
+    const d = $('meta[name="description"]').attr("content");
+    if (fr.desc && d && normLd(fr.desc) !== normLd(d)) extra.set(normLd(fr.desc), d);
+  }
+  if (CRUMB_HOME[lang]) extra.set("Accueil", CRUMB_HOME[lang]);
+  const MAIN_TYPES = /^(Product|Article|BlogPosting|WebPage|CollectionPage|HowTo)$/;
+  let fallback = null;
+  if (fr) {
+    const d = $('meta[name="description"]').attr("content") || "";
+    const h1 = stripTags($("h1").first().html() || "");
+    fallback = {
+      desc: d && normLd(d) !== normLd(fr.desc) ? d : "",
+      h1: h1 && normLd(h1) !== normLd(fr.h1) ? h1 : "",
+    };
+  }
+  const SKIP = new Set(["@context", "@type", "@id", "url", "image", "logo", "sameAs", "priceCurrency",
+    "availability", "itemCondition", "sku", "gtin", "gtin13", "mpn", "email", "telephone"]);
   $('script[type="application/ld+json"]').each((i, el) => {
     const raw = $(el).contents().text();
     let data;
@@ -351,8 +424,24 @@ function localizeJsonLd($, file, lang) {
       if (Array.isArray(o)) return o.forEach(walk);
       if (!o || typeof o !== "object") return;
       for (const k of Object.keys(o)) {
-        if (typeof o[k] === "string" && o[k] === frUrl) o[k] = langUrl;
-        else walk(o[k]);
+        const v = o[k];
+        if (typeof v === "string") {
+          if (v === frUrl) { o[k] = langUrl; continue; }
+          if (SKIP.has(k) || /^https?:/.test(v)) continue;
+          const n = normLd(v);
+          if (extra.has(n)) o[k] = extra.get(n);
+          else if (map.has(n)) o[k] = map.get(n);
+          else if (/^(Answer|Question)$/.test(String(o["@type"] || "")) && (k === "text" || k === "name")) {
+            const hit = fuzzyLd(map, n);
+            if (hit) o[k] = hit;
+          }
+          else if (fallback && MAIN_TYPES.test(String(o["@type"] || ""))) {
+            /* Texte propre au JSON-LD (non present sur la page) : on reprend
+               la meta description / le H1 deja traduits de la page. */
+            if (k === "description" && fallback.desc) o[k] = fallback.desc;
+            else if ((k === "name" || k === "headline") && fallback.h1 && !/Jardins Enchant/.test(v)) o[k] = fallback.h1;
+          }
+        } else walk(v);
       }
     };
     walk(data);
@@ -364,6 +453,11 @@ function localizeJsonLd($, file, lang) {
 function buildPage(srcHtml, file, lang, T, overrides, availableLangs, generatedForLang) {
   const $ = cheerio.load(srcHtml, { decodeEntities: false });
   const dict = T[lang] || T.fr;
+  const frVals = {
+    h1: $("h1").first().html() || "",
+    title: $("head title").first().text(),
+    desc: $('meta[name="description"]').attr("content") || "",
+  };
 
   $("html").attr("lang", lang);
   applyDict($, dict, T.fr);
@@ -396,7 +490,7 @@ function buildPage(srcHtml, file, lang, T, overrides, availableLangs, generatedF
   /* keywords francais : inutile et trompeur sur une page traduite. */
   $('meta[name="keywords"]').remove();
 
-  localizeJsonLd($, file, lang);
+  localizeJsonLd($, file, lang, T, frVals);
   setLangSwitchActive($, lang);
   rewriteLinks($, lang, generatedForLang);
 
