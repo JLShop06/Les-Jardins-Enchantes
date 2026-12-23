@@ -66,13 +66,13 @@ function translateProduct() {
   const fr = TRANSLATIONS.fr;
   // bouton AJOUTER AU PANIER
   document.querySelectorAll(".add-to-cart").forEach(b => {
-    if (b.textContent.trim() === fr.prod_add && dict.prod_add) b.textContent = dict.prod_add;
+    if (b.textContent.trim() === fr.prod_add && dict.prod_add && dict.prod_add !== fr.prod_add) b.textContent = dict.prod_add;
   });
   // titres de section Description / Caractéristiques
   document.querySelectorAll(".section-title").forEach(h => {
     const t = h.textContent.trim();
-    if (t === fr.prod_desc && dict.prod_desc) h.textContent = dict.prod_desc;
-    else if (t === fr.prod_feat && dict.prod_feat) h.textContent = dict.prod_feat;
+    if (t === fr.prod_desc && dict.prod_desc && dict.prod_desc !== fr.prod_desc) h.textContent = dict.prod_desc;
+    else if (t === fr.prod_feat && dict.prod_feat && dict.prod_feat !== fr.prod_feat) h.textContent = dict.prod_feat;
   });
 }
 
