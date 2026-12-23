@@ -1,6 +1,14 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {"source": "/orgie-pinacolada", "destination": "/gel-lubrifiant", "permanent": true},
+    {"source": "/:lang(en|de|es|it|pt)/orgie-pinacolada", "destination": "/:lang", "permanent": true},
+    {"source": "/hemp-intense-orgasm", "destination": "/gel-lubrifiant", "permanent": true},
+    {"source": "/:lang(en|de|es|it|pt)/hemp-intense-orgasm", "destination": "/:lang", "permanent": true},
+    {"source": "/dual-vibe-sex-on-the-beach", "destination": "/gel-lubrifiant", "permanent": true},
+    {"source": "/:lang(en|de|es|it|pt)/dual-vibe-sex-on-the-beach", "destination": "/:lang", "permanent": true}
+  ],
   "crons": [
     {
       "path": "/api/veille/scraper",

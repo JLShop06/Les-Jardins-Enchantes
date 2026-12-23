@@ -43,9 +43,11 @@ module.exports = async (req, res) => {
       return res.status(400).json({ error: "Valid email required" });
     }
 
+    // Produits retirés du site : plus commandables.
+    const RETIRED_PRICES = new Set(["price_1TWocqF9c1lWA0HyXDKAxWve", "price_1TWbxDF9c1lWA0HyaphZNA1T", "price_1TWc1DF9c1lWA0HyfxJ6Hs71"]);
     // On ne garde que les articles ayant un priceId Stripe valide.
     const validItems = cart.filter(
-      (item) => item && typeof item.priceId === "string"
+      (item) => item && typeof item.priceId === "string" && !RETIRED_PRICES.has(item.priceId)
     );
     if (validItems.length === 0) {
       return res.status(400).json({ error: "No valid products in cart" });
