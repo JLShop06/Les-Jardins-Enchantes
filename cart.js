@@ -610,6 +610,9 @@ buildProductInfo();
       var name = document.createElement('span');
       name.className = 'related-card__name';
       name.textContent = label;
+      // La cle i18n passe du lien au libelle : sinon applyTranslations() efface la photo
+      var key = a.getAttribute('data-i18n');
+      if (key) { a.removeAttribute('data-i18n'); name.setAttribute('data-i18n', key); }
       a.appendChild(frame);
       a.appendChild(name);
       done++;
