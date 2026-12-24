@@ -460,3 +460,8 @@ Contrôle : plus aucun texte français identique à la page FR dans les pages tr
 Cache : cart.js, gallery.js et compliance.js versionnés 20261220d sur toutes les pages.
 
 Reste à faire (existant dans toutes les langues, pas propre à l'anglais) : le bloc « Disponibilité / Livraison / Garantie » ajouté par cart.js sous le bouton panier et le JSON-LD produit restent en français ; les pages coffret, gel sans parfum, contact, livraison, faq et 3 articles de blog n'existent qu'en français.
+
+### 24/12/2026 — 4 gels sexe oral bio Divine Xtases (FR)
+
+Fiches `gel-sexe-oral-{barbe-a-papa,noix-de-coco,fraise,fruit-de-la-passion}-bio-divine-xtases.html`, 14,90 €, 50 ml. Section dédiée sur l'accueil (`#gels-sexe-oral-bio`) et sur `/gel-lubrifiant` (`#sexe-oral`), sitemap et llms.txt à jour.
+Composition vérifiée sur divinextases.fr : Glycerin, Aroma (sans huile), compatible préservatifs et sextoys, contrairement aux gels bio 100 ml. Pages en français uniquement. `feed.xml` volontairement non modifié (Merchant Center en examen).
