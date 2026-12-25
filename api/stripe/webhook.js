@@ -12,6 +12,7 @@
 //  - Aucune donnée sensible n'est exposée.
 
 const stripe = require("stripe")(process.env.STRIPE_SECRET_KEY);
+const { programmerInvitation } = require("../../lib/avis");
 
 // Désactive le parsing automatique du body : Stripe exige le corps brut
 // pour vérifier la signature du webhook.
@@ -80,6 +81,11 @@ module.exports = async (req, res) => {
           });
         }
       }
+    }
+
+    // Demande d'avis programmée 14 jours après l'achat (ne bloque jamais le paiement)
+    if (event.type === "checkout.session.completed") {
+      await programmerInvitation(event.data.object);
     }
 
     // On répond 200 pour accuser réception à Stripe

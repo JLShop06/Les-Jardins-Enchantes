@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="favicon.webp">
+<link rel="apple-touch-icon" href="favicon.webp">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#caa86a">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avis Clients Vérifiés | Les Jardins Enchantés</title>
+<meta name="description" content="Les avis des clients des Jardins Enchantés, déposés uniquement après un achat vérifié sur la boutique, et leurs règles de publication.">
+<link rel="canonical" href="https://les-jardins-enchantes.com/avis-clients">
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<script src="avis.js?v=20261225a" defer></script>
+<script src="avis-clients.js?v=20261225a" defer></script>
+<script src="cart.js?v=20261224d" defer></script>
+</head>
+
+<body>
+    <script src="compliance.js?v=20261220d"></script>
+
+<header class="lux-header">
+<a href="index.html" style="text-decoration:none;">
+<div class="lux-logo">Les Jardins Enchantés</div>
+</a>
+<nav class="cat-nav" aria-label="Catégories">
+<a href="index.html" class="cat-nav__link" data-i18n="menu_tous">TOUS</a>
+<a href="index.html#gel-lubrifiant-bio" class="cat-nav__link" data-i18n="menu_gels_bio">GELS LUBRIFIANTS BIO</a>
+<a href="index.html#huiles-massage-bio" class="cat-nav__link" data-i18n="menu_huiles_massage">HUILES DE MASSAGE BIO</a>
+<a href="index.html#lingettes-intimes" class="cat-nav__link" data-i18n="menu_lingettes">LINGETTES INTIMES</a>
+<a href="index.html#modes" class="cat-nav__link" data-i18n="menu_modes">MODES</a>
+<a href="index.html#gels-lubrifiants" class="cat-nav__link" data-i18n="menu_gels">GELS LUBRIFIANTS</a>
+<a href="index.html#sextoys" class="cat-nav__link" data-i18n="menu_sextoys">SEXTOYS</a>
+<a href="index.html#deguisements" class="cat-nav__link" data-i18n="menu_deguisements">DÉGUISEMENTS</a>
+<a href="index.html#cockrings" class="cat-nav__link" data-i18n="menu_cockrings">COCKRINGS</a>
+</nav>
+<button class="lux-cart" onclick="showCart()">
+<span data-i18n="panier">PANIER</span> (<span id="cartCount">0</span>)
+</button>
+</header>
+
+<section class="legal-page avis-page">
+<h1>Avis clients vérifiés</h1>
+<div id="avis-zone" aria-live="polite"><p>Chargement des avis…</p></div>
+<noscript><p>Activez JavaScript pour lire ou déposer un avis.</p></noscript>
+
+<h2>Comment les avis sont vérifiés</h2>
+<ul>
+<li>Seuls les clients qui ont acheté sur ce site peuvent déposer un avis, avec un lien personnel lié à leur commande.</li>
+<li>Un seul avis est possible par produit et par commande.</li>
+<li>Aucun avis n'est rémunéré ni récompensé.</li>
+<li>Chaque avis est relu avant publication, en général sous 7 jours. Une mauvaise note n'est jamais un motif de refus.</li>
+<li>Un avis est refusé s'il est hors sujet, injurieux, explicite ou illicite, s'il contient des informations personnelles ou s'il attribue au produit un effet médical. Le client est informé du motif.</li>
+<li>Les avis sont classés du plus récent au plus ancien, avec la date d'achat et la date de l'avis. La note affichée est la moyenne de tous les avis publiés.</li>
+</ul>
+
+<h2>Vos données</h2>
+<p>Nous conservons le prénom ou le pseudonyme choisi, la note, le texte, les dates et le numéro de paiement qui prouve l'achat. Votre e-mail n'est jamais affiché. Les avis sont conservés 3 ans au maximum. Pour modifier ou supprimer le vôtre, écrivez à <a href="mailto:lesjardinsenchantes06@gmail.com">lesjardinsenchantes06@gmail.com</a>. Vos autres droits sont détaillés dans notre <a href="/confidentialite">politique de confidentialité</a>.</p>
+</section>
+
+<!-- MODAL PANIER -->
+<div id="cart-modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.7); z-index:3000; align-items:center; justify-content:center;">
+<div style="background:#0c0c0c; border:1px solid rgba(202,168,106,0.3); padding:40px; min-width:360px; max-width:500px; width:90%; max-height:80vh; overflow-y:auto;">
+<h2 data-i18n="cart_title" style="color:#caa86a; letter-spacing:3px; font-weight:200; font-size:18px; margin-bottom:24px;">VOTRE PANIER</h2>
+<ul id="cart-items" style="padding:0; margin:0 0 20px;"></ul>
+<p style="text-align:right; color:#caa86a; font-size:14px; letter-spacing:2px; margin-bottom:24px;">
+Total : <span id="cart-total">0.00</span> €
+</p>
+<button id="checkout-btn" onclick="checkout()" style="width:100%; margin-bottom:10px; background:none; border:1px solid #caa86a; color:#caa86a; padding:14px; letter-spacing:4px; font-size:11px; cursor:pointer; transition:0.3s;">PAYER</button>
+<button onclick="clearCart()" style="width:100%; background:none; border:1px solid rgba(255,255,255,0.1); color:#9c9c9c; padding:10px; letter-spacing:3px; font-size:10px; cursor:pointer; transition:0.3s;">VIDER LE PANIER</button>
+<button onclick="closeCart()" style="position:absolute; top:20px; right:24px; background:none; border:none; color:#9c9c9c; font-size:20px; cursor:pointer; line-height:1;">✕</button>
+</div>
+</div>
+
+<footer class="footer">
+© Les Jardins Enchantés – Boutique Luxe Intime<br>
+<a href="cgv.html" data-i18n="footer_cgv">CGV</a>
+<a href="confidentialite.html" data-i18n="footer_confid">Confidentialité</a>
+<a href="cookies.html" data-i18n="footer_cookies">Cookies</a>
+<a href="mentions-legales.html" data-i18n="footer_mentions">Mentions légales</a>
+</footer>
+
+</body>
+</html>
