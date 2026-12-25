@@ -1,5 +1,6 @@
 const Stripe = require("stripe");
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
+const { langueValide } = require("../../lib/avis-textes");
 
 /**
  * API Checkout Stripe — Les Jardins Enchantés
@@ -246,6 +247,8 @@ module.exports = async (req, res) => {
         {
           welcome_discount_applied: welcomeDiscountEligible ? "true" : "false",
           customer_email: email,
+          // Langue du site au moment de l'achat (e-mail de demande d'avis).
+          langue: langueValide(body.lang),
         },
         articlesMetadata
       ),

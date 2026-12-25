@@ -345,7 +345,7 @@ try {
 const res = await fetch("/api/stripe/checkout", {
 method: "POST",
 headers: { "Content-Type": "application/json" },
-body: JSON.stringify({ cart, email })
+body: JSON.stringify({ cart, email, lang: __ljeCxLang() })
 });
 
 const data = await res.json();

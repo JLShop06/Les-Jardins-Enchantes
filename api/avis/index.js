@@ -6,12 +6,7 @@
 //   POST action=decision (formulaire du marchand)  publication ou refus motivé
 const A = require("../../lib/avis");
 
-const MOTIFS = {
-  hors_sujet: "Le texte ne concerne pas le produit (livraison, autre sujet, texte illisible).",
-  donnees: "Le texte contient des informations personnelles (nom complet, adresse, téléphone).",
-  illicite: "Le texte contient des propos injurieux, explicites ou contraires à la loi.",
-  sante: "Le texte attribue au produit un effet médical, ce que la loi interdit de publier.",
-};
+const MOTIFS = A.TEXTES.fr.motifs;
 
 // Un avis publié reste en ligne sans limite de durée. Un avis non publié (en attente ou
 // refusé) est effacé 3 ans après son dépôt, comme annoncé sur /avis-clients.
@@ -54,9 +49,9 @@ function lienValide(body) {
 
 const idAvis = (sessionId, slug) => A.signer("avis:" + sessionId + ":" + slug).slice(0, 24);
 
-function versionPublique(r) {
-  return { fiche: r.fiche, produit: A.produits.fiches[r.fiche] || r.produit, note: r.note, texte: r.texte,
-    prenom: r.prenom, dateAvis: r.dateAvis, dateAchat: r.dateAchat };
+function versionPublique(r, langue) {
+  return { fiche: r.fiche, produit: A.nomProduit(r.fiche, langue) || r.produit, note: r.note, texte: r.texte,
+    prenom: r.prenom, langue: r.langue || "fr", dateAvis: r.dateAvis, dateAchat: r.dateAchat };
 }
 
 async function liste(req, res, kv) {
@@ -75,22 +70,23 @@ async function liste(req, res, kv) {
   const moyenne = total ? Math.round((avis.reduce((s, r) => s + r.note, 0) / total) * 10) / 10 : null;
   res.setHeader("Cache-Control", "public, s-maxage=60, stale-while-revalidate=300");
   res.setHeader("X-Robots-Tag", "noindex");
-  return res.status(200).json({ total, moyenne, avis: avis.slice(0, 100).map(versionPublique) });
+  return res.status(200).json({ total, moyenne, avis: avis.slice(0, 100).map((r) => versionPublique(r, A.langueValide(req.query.lang))) });
 }
 
 async function commande(body, res, kv) {
-  if (!lienValide(body)) return res.status(403).json({ error: "Ce lien n'est pas valide." });
+  if (!lienValide(body)) return res.status(403).json({ code: "lien", error: "Ce lien n'est pas valide." });
   const c = await lireCommande(body.s);
-  if (!c) return res.status(403).json({ error: "Cette commande n'est pas payée." });
+  if (!c) return res.status(403).json({ code: "lien", error: "Cette commande n'est pas payée." });
+  const langue = A.langueValide(body.lang);
   const restants = [];
   for (const slug of c.fiches) {
-    if (!(await kv.exists("avis:item:" + idAvis(body.s, slug)))) restants.push({ fiche: slug, nom: A.produits.fiches[slug] });
+    if (!(await kv.exists("avis:item:" + idAvis(body.s, slug)))) restants.push({ fiche: slug, nom: A.nomProduit(slug, langue) });
   }
   return res.status(200).json({ produits: restants, dejaDeposes: c.fiches.length - restants.length });
 }
 
 async function deposer(body, res, kv) {
-  if (!lienValide(body)) return res.status(403).json({ error: "Ce lien n'est pas valide." });
+  if (!lienValide(body)) return res.status(403).json({ code: "lien", error: "Ce lien n'est pas valide." });
   const saisis = Array.isArray(body.avis) ? body.avis.slice(0, 50) : [];
   const prenom = texteCourt(body.prenom, 30);
   if (!prenom) return res.status(400).json({ error: "Indiquez un prénom ou un pseudonyme." });
@@ -101,7 +97,7 @@ async function deposer(body, res, kv) {
     if (texteCourt(a.texte, 1500).length < 10) return res.status(400).json({ error: "Écrivez au moins 10 caractères par avis." });
   }
   const c = await lireCommande(body.s);
-  if (!c) return res.status(403).json({ error: "Cette commande n'est pas payée." });
+  if (!c) return res.status(403).json({ code: "lien", error: "Cette commande n'est pas payée." });
   if (saisis.some((a) => !c.fiches.includes(a.fiche))) return res.status(400).json({ error: "Ce produit ne fait pas partie de votre commande." });
 
   let recus = 0;
@@ -111,7 +107,7 @@ async function deposer(body, res, kv) {
     const r = {
       id, fiche: a.fiche, produit: A.produits.fiches[a.fiche], note: a.note, texte: texteCourt(a.texte, 1500), prenom,
       dateAvis: new Date().toISOString(), dateAchat: new Date(c.session.created * 1000).toISOString(),
-      session: body.s, statut: "attente",
+      langue: A.langueValide(body.lang), session: body.s, statut: "attente",
     };
     // nx : un seul avis par produit et par commande.
     if (!(await kv.set("avis:item:" + id, r, { nx: true, ex: CONSERVATION_S }))) continue;
@@ -122,7 +118,7 @@ async function deposer(body, res, kv) {
       to: A.MARCHAND_EMAIL,
       subject: "Nouvel avis client à relire (" + r.note + "/5)",
       html: A.gabarit("Nouvel avis à relire",
-        "<p>" + A.escapeHtml(r.produit) + "<br>" + r.note + "/5, par " + A.escapeHtml(r.prenom) + "</p><blockquote>" +
+        "<p>" + A.escapeHtml(r.produit) + "<br>" + r.note + "/5, par " + A.escapeHtml(r.prenom) + "<br>Langue : " + A.NOMS[r.langue] + "</p><blockquote>" +
         A.escapeHtml(r.texte).replace(/\n/g, "<br>") + "</blockquote>" + A.bouton(lien, "Publier ou refuser")),
     });
     if (mail.sent) notifies++;
@@ -149,7 +145,7 @@ async function moderer(req, res, kv) {
   const caches = '<input type="hidden" name="action" value="decision"><input type="hidden" name="id" value="' + A.escapeHtml(id) + '"><input type="hidden" name="t" value="' + A.escapeHtml(t) + '">';
   const etat = { attente: "En attente", publie: "Déjà en ligne", refuse: "Refusé" }[r.statut];
   return pageHtml(res, 200, "Avis client",
-    "<p>" + A.escapeHtml(r.produit) + "<br>" + r.note + "/5, par " + A.escapeHtml(r.prenom) + "<br>" + etat + "</p><blockquote>" + A.escapeHtml(r.texte) + "</blockquote>" +
+    "<p>" + A.escapeHtml(r.produit) + "<br>" + r.note + "/5, par " + A.escapeHtml(r.prenom) + "<br>Langue : " + A.NOMS[A.langueValide(r.langue)] + "<br>" + etat + "</p><blockquote>" + A.escapeHtml(r.texte) + "</blockquote>" +
     (r.statut === "publie" ? "" : '<form method="post" action="/api/avis">' + caches + '<input type="hidden" name="choix" value="publier"><button class="ok">Publier cet avis</button></form>') +
     (r.statut === "refuse" ? "" : '<form method="post" action="/api/avis">' + caches + '<input type="hidden" name="choix" value="refuser"><label for="motif">Refuser, pour ce motif :</label><select id="motif" name="motif">' +
       Object.entries(MOTIFS).map(([k, v]) => '<option value="' + k + '">' + A.escapeHtml(v) + "</option>").join("") +
@@ -180,9 +176,10 @@ async function decision(body, res, kv) {
   try {
     const c = await lireCommande(r.session);
     const email = c && c.session.customer_details && c.session.customer_details.email;
+    const T = A.TEXTES[A.langueValide(r.langue)];
     if (email) prevenu = (await A.envoyerEmail({
-      to: email, subject: "Votre avis n'a pas été publié",
-      html: A.gabarit("Votre avis n'a pas été publié", "<p>Bonjour,</p><p>Motif : " + A.escapeHtml(MOTIFS[body.motif]) + "</p><p>Vous pouvez répondre à cet e-mail pour nous écrire.</p>"),
+      to: email, subject: T.refusObjet,
+      html: A.gabarit(T.refusObjet, "<p>" + A.escapeHtml(T.bonjour) + "</p><p>" + A.escapeHtml(T.motif + " " + T.motifs[body.motif]) + "</p><p>" + A.escapeHtml(T.refusFin) + "</p>"),
     })).sent;
   } catch (e) { console.error("Refus avis, e-mail:", e.message); }
   return pageHtml(res, 200, "Avis refusé", prevenu ? "<p>Le client a été prévenu du motif.</p>" : "<p>Le client n'a pas pu être prévenu automatiquement. Écrivez-lui pour lui donner le motif.</p>");

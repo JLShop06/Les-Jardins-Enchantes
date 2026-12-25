@@ -22,5 +22,15 @@ for (const f of fs.readdirSync(ROOT).filter((n) => n.endsWith(".html") && !EXCLU
     else prix[id] = slug;
   }
 }
-fs.writeFileSync(path.join(ROOT, "lib/avis-produits.json"), JSON.stringify({ prix, fiches }, null, 2) + "\n");
+const traductions = {};
+for (const l of ["en", "de", "es", "it", "pt"]) {
+  traductions[l] = {};
+  for (const slug of Object.keys(fiches)) {
+    const p = [path.join(ROOT, l, slug + ".html"), path.join(ROOT, l, slug.normalize("NFD") + ".html")].find(fs.existsSync);
+    const h1 = p && fs.readFileSync(p, "utf8").match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
+    if (h1) traductions[l][slug] = decode(h1[1].replace(/<[^>]+>/g, " "));
+    else console.warn("Fiche non traduite :", l, slug);
+  }
+}
+fs.writeFileSync(path.join(ROOT, "lib/avis-produits.json"), JSON.stringify({ prix, fiches, traductions }, null, 2) + "\n");
 console.log(Object.keys(fiches).length + " fiches, " + Object.keys(prix).length + " prix");
