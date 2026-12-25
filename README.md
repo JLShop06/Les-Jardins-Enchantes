@@ -468,6 +468,10 @@ Composition vérifiée sur divinextases.fr : Glycerin, Aroma (sans huile), compa
 
 Traduction (24/12) : 4 fiches × 5 langues (/en /de /es /it /pt), écrites en dur sans clés data-i18n (jamais écrasées par le build), section ajoutée aux 5 accueils traduits, textes repris dans `tools/phrases-*.json` et `tools/residue-i18n.json`. Cache `cart.js?v=20261224d` (vignettes « Vous aimerez aussi » : photos rétablies sur les pages traduites, 4 photos manquantes ajoutées). Attention : ne pas lancer `build-static-i18n.js` complet sans relire le diff, il ajoute la phrase FR « À voir aussi » (gel-lubrifiant) dans les blogs traduits et crée des /xx/gel-lubrifiant à moitié en français.
 
+### 25/12/2026 — Google Analytics déclaré
+
+Pages Cookies et confidentialité (6 langues) : Google Analytics chargé après accord seulement, bouton « Modifier mon choix » sur la page Cookies (clés `cookies_39` à `cookies_54`, `confid_60` à `confid_65`). `cart.js?v=20261225c`, `I18N_VER` 20261225b.
+
 ### 25/12/2026 — Avis clients en 6 langues
 
 Langue du site au moment de l'achat : `cart.js` → `/api/stripe/checkout` (metadata `langue`) → e-mail, page `/xx/avis-clients`, message de refus (`lib/avis-textes.js`). `avis.js` affiche les avis sur les fiches des 6 langues, texte dans la langue du client. Pages `/xx/avis-clients` écrites en dur (pas générées par `build-static-i18n.js`). Cache : `cart.js`, `avis.js`, `avis-clients.js` en `v=20261225b`.
