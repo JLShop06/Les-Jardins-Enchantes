@@ -13,7 +13,8 @@ const MOTIFS = {
   sante: "Le texte attribue au produit un effet médical, ce que la loi interdit de publier.",
 };
 
-// Conservation limitée à 3 ans à partir de la date de l'avis (promesse de /avis-clients).
+// Un avis publié reste en ligne sans limite de durée. Un avis non publié (en attente ou
+// refusé) est effacé 3 ans après son dépôt, comme annoncé sur /avis-clients.
 const CONSERVATION_S = 3 * 365 * 86400;
 const expireDans = (r) => Math.floor((Date.parse(r.dateAvis) + CONSERVATION_S * 1000 - Date.now()) / 1000);
 
@@ -59,10 +60,7 @@ function versionPublique(r) {
 }
 
 async function liste(req, res, kv) {
-  const enregistres = Object.values((await kv.hgetall("avis:publies")) || {});
-  const perimes = enregistres.filter((r) => expireDans(r) <= 0);
-  if (perimes.length) await kv.hdel("avis:publies", ...perimes.map((r) => r.id));
-  const tous = enregistres.filter((r) => expireDans(r) > 0);
+  const tous = Object.values((await kv.hgetall("avis:publies")) || {});
   let avis = tous;
   if (req.query.fiche) {
     const f = String(req.query.fiche).normalize("NFC");
@@ -167,7 +165,7 @@ async function decision(body, res, kv) {
   if (body.choix === "publier") {
     r.statut = "publie";
     await kv.hset("avis:publies", { [id]: r });
-    await kv.set("avis:item:" + id, r, { ex: Math.max(1, expireDans(r)) });
+    await kv.set("avis:item:" + id, r);
     await kv.srem("avis:attente", id);
     return pageHtml(res, 200, "Avis publié", "<p>Il apparaîtra sur la fiche produit d'ici quelques minutes.</p>");
   }
