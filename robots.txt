@@ -9,6 +9,9 @@ Disallow: /success.html
 Disallow: /cancel.html
 Disallow: /erreur.html
 Disallow: /api/
+# Avis clients publiés : lisibles pour que Google voie les avis affichés sur les fiches
+Allow: /api/avis?fiche=
+Allow: /api/avis?prix=
 
 # Page interne (veille concurrentielle) : ne pas indexer
 Disallow: /veille-concurrents.html

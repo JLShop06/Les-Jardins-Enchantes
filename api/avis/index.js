@@ -69,6 +69,7 @@ async function liste(req, res, kv) {
   const total = avis.length;
   const moyenne = total ? Math.round((avis.reduce((s, r) => s + r.note, 0) / total) * 10) / 10 : null;
   res.setHeader("Cache-Control", "public, s-maxage=60, stale-while-revalidate=300");
+  res.setHeader("X-Robots-Tag", "noindex");
   return res.status(200).json({ total, moyenne, avis: avis.slice(0, 100).map(versionPublique) });
 }
 
