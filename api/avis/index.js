@@ -13,6 +13,10 @@ const MOTIFS = {
   sante: "Le texte attribue au produit un effet médical, ce que la loi interdit de publier.",
 };
 
+// Conservation limitée à 3 ans à partir de la date de l'avis (promesse de /avis-clients).
+const CONSERVATION_S = 3 * 365 * 86400;
+const expireDans = (r) => Math.floor((Date.parse(r.dateAvis) + CONSERVATION_S * 1000 - Date.now()) / 1000);
+
 let kvCache;
 function getKV() {
   if (kvCache === undefined) {
@@ -55,7 +59,10 @@ function versionPublique(r) {
 }
 
 async function liste(req, res, kv) {
-  const tous = Object.values((await kv.hgetall("avis:publies")) || {});
+  const enregistres = Object.values((await kv.hgetall("avis:publies")) || {});
+  const perimes = enregistres.filter((r) => expireDans(r) <= 0);
+  if (perimes.length) await kv.hdel("avis:publies", ...perimes.map((r) => r.id));
+  const tous = enregistres.filter((r) => expireDans(r) > 0);
   let avis = tous;
   if (req.query.fiche) {
     const f = String(req.query.fiche).normalize("NFC");
@@ -109,7 +116,7 @@ async function deposer(body, res, kv) {
       session: body.s, statut: "attente",
     };
     // nx : un seul avis par produit et par commande.
-    if (!(await kv.set("avis:item:" + id, r, { nx: true }))) continue;
+    if (!(await kv.set("avis:item:" + id, r, { nx: true, ex: CONSERVATION_S }))) continue;
     recus++;
     await kv.sadd("avis:attente", id);
     const lien = A.SITE + "/api/avis?action=moderer&id=" + id + "&t=" + A.signer("moderer:" + id);
@@ -160,7 +167,7 @@ async function decision(body, res, kv) {
   if (body.choix === "publier") {
     r.statut = "publie";
     await kv.hset("avis:publies", { [id]: r });
-    await kv.set("avis:item:" + id, r);
+    await kv.set("avis:item:" + id, r, { ex: Math.max(1, expireDans(r)) });
     await kv.srem("avis:attente", id);
     return pageHtml(res, 200, "Avis publié", "<p>Il apparaîtra sur la fiche produit d'ici quelques minutes.</p>");
   }
@@ -168,7 +175,7 @@ async function decision(body, res, kv) {
   r.statut = "refuse";
   r.motif = body.motif;
   await kv.hdel("avis:publies", id);
-  await kv.set("avis:item:" + id, r);
+  await kv.set("avis:item:" + id, r, { ex: Math.max(1, expireDans(r)) });
   await kv.srem("avis:attente", id);
   // Le client doit connaître le motif du refus (Code de la consommation).
   let prevenu = false;
