@@ -465,6 +465,10 @@ Reste à faire (existant dans toutes les langues, pas propre à l'anglais) : le 
 
 `blog-meilleur-lubrifiant-intime`, `blog-lubrifiant-intime-naturel`, `blog-lubrifiant-intime-femme` : clés `mlc_`, `nat_`, `fem_` et cartes `blog_c24` à `blog_c26` dans `i18n-blog.js`, titres et descriptions dans `tools/meta-i18n.json`. Sitemap et llms.txt à jour. Seules ces pages et les 6 `blog.html` ont été générées (pas de build complet). Aucun texte existant modifié.
 
+### 27/12/2026 — Relecture complète du blog (26 articles, 6 langues)
+
+Corrections de faits : prix Pink Star Sangria (14,95 €), pH OMS usage anal (5,5 à 7), âge de la ménopause (45 à 55 ans), « naturel » (repère DGCCRF), gel sans parfum (seul de la gamme Divine Xtases, pas de toute la boutique), taches des huiles, conseil mycoses, lecture de « Aqua ». Les FAQ des données structurées reprennent maintenant exactement le texte affiché dans chaque langue. Cache : `I18N_VER` et `cart.js?v=` des pages blog en 20261227b.
+
 ### 24/12/2026 — 4 gels sexe oral bio Divine Xtases (FR)
 
 Fiches `gel-sexe-oral-{barbe-a-papa,noix-de-coco,fraise,fruit-de-la-passion}-bio-divine-xtases.html`, 14,90 €, 50 ml. Section dédiée sur l'accueil (`#gels-sexe-oral-bio`) et sur `/gel-lubrifiant` (`#sexe-oral`), sitemap et llms.txt à jour.
