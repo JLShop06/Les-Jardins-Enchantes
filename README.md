@@ -461,6 +461,10 @@ Cache : cart.js, gallery.js et compliance.js versionnés 20261220d sur toutes le
 
 Reste à faire (existant dans toutes les langues, pas propre à l'anglais) : le bloc « Disponibilité / Livraison / Garantie » ajouté par cart.js sous le bouton panier et le JSON-LD produit restent en français ; les pages coffret, gel sans parfum, contact, livraison, faq et 3 articles de blog n'existent qu'en français.
 
+### 27/12/2026 — 3 articles de blog issus de l'analyse Google Trends (6 langues)
+
+`blog-meilleur-lubrifiant-intime`, `blog-lubrifiant-intime-naturel`, `blog-lubrifiant-intime-femme` : clés `mlc_`, `nat_`, `fem_` et cartes `blog_c24` à `blog_c26` dans `i18n-blog.js`, titres et descriptions dans `tools/meta-i18n.json`. Sitemap et llms.txt à jour. Seules ces pages et les 6 `blog.html` ont été générées (pas de build complet). Aucun texte existant modifié.
+
 ### 24/12/2026 — 4 gels sexe oral bio Divine Xtases (FR)
 
 Fiches `gel-sexe-oral-{barbe-a-papa,noix-de-coco,fraise,fruit-de-la-passion}-bio-divine-xtases.html`, 14,90 €, 50 ml. Section dédiée sur l'accueil (`#gels-sexe-oral-bio`) et sur `/gel-lubrifiant` (`#sexe-oral`), sitemap et llms.txt à jour.
