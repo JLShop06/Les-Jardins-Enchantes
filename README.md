@@ -489,3 +489,7 @@ Langue du site au moment de l'achat : `cart.js` → `/api/stripe/checkout` (meta
 Avis : le webhook Stripe programme (Resend, 14 jours après paiement) un e-mail avec un lien personnel signé vers `/avis-clients`. Le dépôt passe par `/api/avis` (KV), le marchand reçoit un lien Publier / Refuser, `avis.js` affiche les avis publiés sur les fiches FR et `/gel-lubrifiant`. Avis publiés : sans limite de durée. Avis non publiés : effacés après 3 ans. Après l'ajout d'un produit, relancer `node tools/build-avis-produits.js`.
 `/gel-lubrifiant` vise « gel lubrifiant intime ». `feed.xml` : 44 produits, EAN des gels et huiles bio. `priceValidUntil` : 2027-12-31.
 Politique de confidentialité complétée dans les 6 langues (clés `confid_53` à `confid_59`). Cache : `cart.js?v=20261225a`, `I18N_VER` 20261225a.
+
+### 28/12/2026 — Questions fréquentes sur 13 fiches de gels (6 langues)
+
+Source : `tools/faq-gels.json`, insertion par `python3 tools/add-faq-gels.py` puis `node tools/build-i18n.js` (bloc `faq-gels` dans les pages et `i18n-product.js`, JSON-LD FAQPage). Badge « Sans Parfum » retiré des gels vanille et framboise, mentions « netto » retirées. `cart.js?v=20261228a`, `I18N_VER` 20261228a.
