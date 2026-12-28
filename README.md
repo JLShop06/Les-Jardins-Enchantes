@@ -495,3 +495,7 @@ Politique de confidentialité complétée dans les 6 langues (clés `confid_53` 
 Source : `tools/faq-gels.json`, insertion par `python3 tools/add-faq-gels.py` puis `node tools/build-i18n.js` (bloc `faq-gels` dans les pages et `i18n-product.js`, JSON-LD FAQPage). Badge « Sans Parfum » retiré des gels vanille et framboise, mentions « netto » retirées. `cart.js?v=20261228b`, `I18N_VER` 20261228b.
 
 Même jour : pages /de /es /it /pt des gels bio caramel, framboise, monoï, vanille corrigées (matières de sextoys sans latex, « sans odeur et neutre » retiré).
+
+### 28/12/2026 — Adresse du gel coco, adresses JSON-LD, 2 articles
+
+`gel_lubrifiant_bio_neutre_divine_xtases` devient `gel-lubrifiant-bio-coco` (6 langues, redirections 308 dans `vercel.json`, flux, sitemap, llms.txt et avis à jour). JSON-LD : plus aucune adresse en `.html`, adresses des pages traduites pointant vers leur langue. Articles `blog-secheresse-intime-stress-fatigue-pilule` (clés `stp_`, carte c27) et `blog-gel-lubrifiant-ou-huile-de-massage` (clés `gho_`, carte c28). Cache 20261228c.

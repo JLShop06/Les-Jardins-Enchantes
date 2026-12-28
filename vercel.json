@@ -2,6 +2,8 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    {"source": "/gel_lubrifiant_bio_neutre_divine_xtases", "destination": "/gel-lubrifiant-bio-coco", "permanent": true},
+    {"source": "/:lang(en|de|es|it|pt)/gel_lubrifiant_bio_neutre_divine_xtases", "destination": "/:lang/gel-lubrifiant-bio-coco", "permanent": true},
     {"source": "/orgie-pinacolada", "destination": "/gel-lubrifiant", "permanent": true},
     {"source": "/:lang(en|de|es|it|pt)/orgie-pinacolada", "destination": "/:lang", "permanent": true},
     {"source": "/hemp-intense-orgasm", "destination": "/gel-lubrifiant", "permanent": true},
