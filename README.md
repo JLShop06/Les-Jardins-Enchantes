@@ -492,4 +492,6 @@ Politique de confidentialité complétée dans les 6 langues (clés `confid_53` 
 
 ### 28/12/2026 — Questions fréquentes sur 13 fiches de gels (6 langues)
 
-Source : `tools/faq-gels.json`, insertion par `python3 tools/add-faq-gels.py` puis `node tools/build-i18n.js` (bloc `faq-gels` dans les pages et `i18n-product.js`, JSON-LD FAQPage). Badge « Sans Parfum » retiré des gels vanille et framboise, mentions « netto » retirées. `cart.js?v=20261228a`, `I18N_VER` 20261228a.
+Source : `tools/faq-gels.json`, insertion par `python3 tools/add-faq-gels.py` puis `node tools/build-i18n.js` (bloc `faq-gels` dans les pages et `i18n-product.js`, JSON-LD FAQPage). Badge « Sans Parfum » retiré des gels vanille et framboise, mentions « netto » retirées. `cart.js?v=20261228b`, `I18N_VER` 20261228b.
+
+Même jour : pages /de /es /it /pt des gels bio caramel, framboise, monoï, vanille corrigées (matières de sextoys sans latex, « sans odeur et neutre » retiré).
