@@ -85,5 +85,31 @@
     <a href="cookies.html">Cookies</a>
   </footer>
   <script>localStorage.removeItem("cart");</script>
+  <script>
+  /* Suivi des achats Google Analytics (événement purchase).
+     Les montants viennent de Stripe (serveur), jamais du navigateur.
+     Envoyé seulement si le visiteur a accepté les cookies, une seule fois par commande. */
+  (function () {
+    var id = new URLSearchParams(location.search).get("session_id");
+    if (!id || !/^cs_[A-Za-z0-9_]+$/.test(id)) return;
+    var key = "lje_ga_purchase_" + id;
+    try { if (localStorage.getItem(key)) return; } catch (e) {}
+    fetch("/api/stripe/session?session_id=" + encodeURIComponent(id))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.transaction_id) return;
+        var essais = 0;
+        (function envoyer() {
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "purchase", d);
+            try { localStorage.setItem(key, "1"); } catch (e) {}
+          } else if (essais++ < 60) {
+            setTimeout(envoyer, 1000);
+          }
+        })();
+      })
+      .catch(function () {});
+  })();
+  </script>
 </body>
 </html>

@@ -252,7 +252,7 @@ module.exports = async (req, res) => {
         },
         articlesMetadata
       ),
-      success_url: `${origin}/success.html`,
+      success_url: `${origin}/success?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${origin}/cancel.html`,
     });
 
